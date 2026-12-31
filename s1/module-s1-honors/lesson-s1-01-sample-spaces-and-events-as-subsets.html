@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson S1.01 Sample Spaces and Events as Subsets</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module Semester 1 Honors</div>
+        <div style="font-size: 13px; color: #666;">Probability</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">S1.01</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Probability</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">S1.01</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Sample Spaces and Events as Subsets</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p class="vocab-entry"><strong>Element:</strong> A single member of a set; each individual outcome in a sample space is an element, and membership is indicated using the symbol \( \in \) (e.g., \( 3 \in \{1, 2, 3\} \)).</p>
+<p class="vocab-entry"><strong>Event:</strong> Any subset of a sample space; a collection of one or more outcomes that share a characteristic or satisfy a condition of interest in a probability experiment.</p>
+<p class="vocab-entry"><strong>Outcome:</strong> A single possible result of a probability experiment; each outcome is one element of the sample space.</p>
+<p class="vocab-entry"><strong>Set Notation:</strong> A way of writing a set by listing all of its elements explicitly inside curly braces, separated by commas (e.g., \( \{1, 2, 3, 4\} \)).</p>
+<p class="vocab-entry"><strong>Sample Space:</strong> The set of all possible outcomes of a probability experiment, typically denoted \( S \); every event in the experiment is a subset of \( S \).</p>
+<p class="vocab-entry"><strong>Set:</strong> A well-defined collection of distinct objects or outcomes; in probability, sets are used to organize and describe events within a sample space.</p>
+<p class="vocab-entry"><strong>Subset:</strong> A set whose elements all belong to another set; event \( A \) is a subset of sample space \( S \), written \( A \subseteq S \), when every outcome in \( A \) is also in \( S \).</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In this lesson, you will build the foundational language of probability by learning how to describe the complete set of possible outcomes for any experiment and how to organize those outcomes into meaningful groups. Before you can calculate the probability of any event, you need a precise way to list what can happen and identify which outcomes belong together. You will learn to define a <strong>sample space</strong>, recognize individual <strong>outcomes</strong>, describe collections of outcomes called <strong>events</strong>, and write all of this using <strong>set notation</strong> — the mathematical language that makes probability precise and efficient. By the end of this lesson, you will be able to write a sample space in set notation, describe events as subsets defined by shared characteristics, and use the subset symbol \( \subseteq \) to express the relationship between an event and its sample space.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>What Is a Sample Space?</strong></h4>
+<p>Any time you perform an action whose result is uncertain — flipping a coin, rolling a die, drawing a card, or spinning a spinner — you are conducting a <strong>probability experiment</strong>. Each individual result that could occur is called an <strong>outcome</strong>. The complete collection of all possible outcomes is called the <strong>sample space</strong>, and it is typically labeled with the letter \( S \).</p>
+<p>Think of the sample space as the full universe of everything that could possibly happen in your experiment. Nothing outside \( S \) can occur, and every outcome that can occur is somewhere inside \( S \). This makes \( S \) the starting point for all probability work — you cannot reason carefully about what is likely or unlikely until you know all the possibilities.</p>
+<div style="padding: 15px; margin: 10px 0px; border: 3px solid #003366;">
+<p><strong>Key Idea — Sample Space and Outcomes</strong></p>
+<p>A <strong>sample space</strong> \( S \) is the set of all possible outcomes of a probability experiment. Each individual result is called an <strong>outcome</strong> and is one element of \( S \). The sample space must be complete — it includes every outcome that could occur, with nothing missing and nothing repeated.</p>
+</div>
+<h4><strong><br>Simple Experiment</strong></h4>
+<p>Write the sample space for rolling a standard six-sided die.</p>
+<p>A standard die has six faces, numbered 1 through 6. Each face is a different possible result. Listing all of them gives:</p>
+<p class="indent">\( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \)</p>
+<p>There are 6 outcomes in this sample space.</p>
+<h4><strong><br>Repeated Experiment</strong></h4>
+<p>Write the sample space for flipping a coin twice.</p>
+<p>Each flip produces either Heads (H) or Tails (T). Because there are two flips, each outcome records the result of the first flip followed by the result of the second flip.</p>
+<p>Sample Tree Showing Outcomes</p>
+<p><img id="1406242" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11MS01L01IMGRepeatedOutcomes.png" alt="MAT11MS01L01IMGRepeatedOutcomes.png" width="202" height="168" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1406242" data-api-returntype="File" loading="lazy"></p>
+<p>Listing all combinations:</p>
+<p class="indent">\( S = \{\text{HH},\ \text{HT},\ \text{TH},\ \text{TT}\} \)</p>
+<p>There are 4 outcomes. Notice that HT and TH are different outcomes — the order of the flips matters because the first flip and the second flip are separate events.</p>
+</div>
+<div style="background-color: #fff4e6; padding: 15px; margin: 10px 0px; border: 3px solid #cc6600;">
+<h4><strong>Writing a Sample Space — Set Notation</strong></h4>
+<p>The standard way to write a sample space (or any set) is <strong>set notation</strong>: list every element inside curly braces \( \{ \} \), separated by commas. Every element appears exactly once. Order does not matter mathematically, but listing outcomes systematically (e.g., in numerical or alphabetical order) helps ensure you do not miss any.</p>
+<p>Example: &nbsp; \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \) &nbsp; is the sample space for one roll of a six-sided die.</p>
+</div>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>What Is an Event?</strong></h4>
+<p>Once you have a sample space, you can describe groups of outcomes that share something in common. An <strong>event</strong> is any collection of outcomes from the sample space that you are interested in. Events are typically named with capital letters such as \( A \), \( B \), or \( C \).</p>
+<p>Because an event is always a collection drawn from the sample space, every outcome in the event must also be in \( S \). This means every event is a <strong>subset</strong> of the sample space. A subset is simply a set whose elements all come from a larger set. We write \( A \subseteq S \) to say that event \( A \) is a subset of sample space \( S \) — every outcome in \( A \) is also in \( S \).</p>
+<div style="padding: 15px; margin: 10px 0px; border: 3px solid #003366;">
+<p><strong>Key Idea — Events as Subsets</strong></p>
+<p>An <strong>event</strong> is any subset of a sample space. It is a collection of outcomes that share a characteristic or satisfy some condition you care about. Because every outcome in an event must come from the sample space, we always have \( A \subseteq S \). You can describe an event by stating the characteristic that all its outcomes share, then listing those outcomes in set notation.</p>
+</div>
+<h4><strong><br>Simple Experiment</strong></h4>
+<p>The sample space for rolling a six-sided die is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \). Define event \( A \) as rolling an even number, and event \( B \) as rolling a number greater than 4. Write each event in set notation.</p>
+<p><strong>Event \( A \) — rolling an even number:</strong></p>
+<p class="indent">The even numbers in \( S \) are 2, 4, and 6.</p>
+<p class="indent">\( A = \{2,\ 4,\ 6\} \)</p>
+<p><strong>Event \( B \) — rolling a number greater than 4:</strong></p>
+<p class="indent">The numbers in \( S \) that are greater than 4 are 5 and 6.</p>
+<p class="indent">\( B = \{5,\ 6\} \)</p>
+<p>Both \( A \) and \( B \) are subsets of \( S \): every element of \( A \) and every element of \( B \) appears in \( S \). We write \( A \subseteq S \) and \( B \subseteq S \).</p>
+<p>&nbsp;</p>
+<div style="background-color: #eaf8ec; padding: 15px; margin: 10px 0px; border: 3px solid #3c8c4c;">
+<h4><strong>Strategy — Identifying Outcomes That Belong to an Event</strong></h4>
+<p>To build an event from a sample space, work through these steps:</p>
+<ol>
+<li>Read the description of the event carefully and identify the characteristic or condition.</li>
+<li>Go through every outcome in \( S \) one by one.</li>
+<li>Ask: does this outcome satisfy the condition? If yes, include it. If no, skip it.</li>
+<li>Write the outcomes that passed the check inside curly braces in set notation.</li>
+</ol>
+<p>This systematic approach ensures you do not accidentally include an outcome that does not belong or leave out one that does.</p>
+</div>
+</div>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Describing Events Using Characteristics and Categories</strong></h4>
+<p>Events are most useful when they are defined by a clear characteristic — a property that every outcome in the event shares and that separates those outcomes from the rest of the sample space. Characteristics can be numerical (outcomes greater than 3, outcomes that are multiples of 2), categorical (outcomes that are red, outcomes that are vowels), or based on any condition that applies to some outcomes and not others.</p>
+<p>When the sample space involves objects with multiple attributes — such as a deck of cards where each card has both a suit and a rank, or a bag of tiles where each tile has both a color and a number — you can define events based on either attribute, and different events will capture different subsets of the same sample space.</p>
+<h4><strong><br>Characteristic Events</strong></h4>
+<p>A bag contains the following colored tiles, each labeled with a number: a red 1, a red 2, a blue 1, a blue 2, a blue 3, and a green 3. One tile is drawn at random. Write the sample space and define three different events — one based on color, one based on number, and one based on a combination of both.</p>
+<p><strong>Sample space:</strong> &nbsp; Each tile is a unique outcome described by its color and number.</p>
+<p class="indent">\( S = \{\text{R1},\ \text{R2},\ \text{B1},\ \text{B2},\ \text{B3},\ \text{G3}\} \)</p>
+<p><strong>Event \( A \) — drawing a blue tile (characteristic: color):</strong></p>
+<p class="indent">\( A = \{\text{B1},\ \text{B2},\ \text{B3}\} \)</p>
+<p><strong>Event \( B \) — drawing a tile labeled 3 (characteristic: number):</strong></p>
+<p class="indent">\( B = \{\text{B3},\ \text{G3}\} \)</p>
+<p><strong>Event \( C \) — drawing a red tile labeled with an even number (combination of both):</strong></p>
+<p class="indent">Red tiles: R1 and R2. Of those, the even-numbered one is R2 only.</p>
+<p class="indent">\( C = \{\text{R2}\} \)</p>
+<p>All three events are subsets of \( S \): \( A \subseteq S \), \( B \subseteq S \), and \( C \subseteq S \).</p>
+<p>&nbsp;</p>
+<div style="padding: 15px; margin: 10px 0px; border: 3px solid #003366;">
+<h4><strong>Special Cases — One-Outcome Events and the Whole Sample Space</strong></h4>
+<p>An event with exactly one outcome, like \( C = \{\text{R2}\} \) above, is called a <strong>simple event</strong>. It is still a valid subset of \( S \). At the other extreme, the entire sample space \( S \) is also technically an event — it represents the certain event that some outcome occurs. Both extremes are valid subsets and follow all the same rules.</p>
+</div>
+</div>
+<p><br><br></p>
+<p>&nbsp;</p>
+<div style="background-color: #fff4e6; padding: 15px; margin: 10px 0px; border: 3px solid #cc6600;">
+<h4><span style="color: #cf4a00;">Set Notation Summary</span></h4>
+<p>Set notation gives you a compact and precise way to write sample spaces and events. The table below summarizes the notation used in this lesson.</p>
+<p><strong><br>Set Notation Used in This Lesson</strong></p>
+<p>\( S \) &nbsp;—&nbsp; the sample space; the set of all possible outcomes</p>
+<p>\( A \), \( B \), \( C \) &nbsp;—&nbsp; names for events (subsets of \( S \))</p>
+<p>\( \{ \} \) &nbsp;—&nbsp; curly braces used to list the elements of a set in set notation</p>
+<p>\( \in \) &nbsp;—&nbsp; "is an element of"; e.g., \( 4 \in A \) means 4 is an outcome in event \( A \)</p>
+<p>\( \notin \) &nbsp;—&nbsp; "is not an element of"; e.g., \( 3 \notin A \) means 3 is not in event \( A \)</p>
+<p>\( \subseteq \) &nbsp;—&nbsp; "is a subset of"; \( A \subseteq S \) means every outcome in \( A \) is also in \( S \)</p>
+<p><strong><br>Example:</strong> &nbsp; The sample space for rolling a six-sided die is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \) and event \( A = \{2,\ 4,\ 6\} \). Use set notation to make four true statements about individual outcomes and the relationship between \( A \) and \( S \).</p>
+<p class="indent">\( 4 \in A \) &nbsp;&nbsp; because 4 is an even number and belongs to event \( A \)</p>
+<p class="indent">\( 3 \notin A \) &nbsp;&nbsp; because 3 is odd and does not belong to event \( A \)</p>
+<p class="indent">\( 4 \in S \) &nbsp;&nbsp; because 4 is a possible outcome on a six-sided die</p>
+<p class="indent">\( A \subseteq S \) &nbsp;&nbsp; because every element of \( A \) — namely 2, 4, and 6 — is also in \( S \)</p>
+</div>
+<h4 class="prob-header"><span style="color: #f48b08;">Example 1 &nbsp;—&nbsp; Writing a Sample Space</span></h4>
+<p>A spinner is divided into five equal sections labeled 1, 2, 3, 4, and 5. One spin is recorded.</p>
+<p>(a) Write the sample space \( S \) in set notation.</p>
+<p>(b) How many outcomes are in \( S \)?</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a):</strong> Each section of the spinner is a distinct outcome. Listing all five:</p>
+<p class="indent">\( S = \{1,\ 2,\ 3,\ 4,\ 5\} \)</p>
+<p><strong>Part (b):</strong> Count the elements listed in \( S \).</p>
+<p class="indent">There are <strong>5 outcomes</strong> in \( S \).</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answers:</strong></span></p>
+<p>(a) &nbsp; \( S = \{1,\ 2,\ 3,\ 4,\ 5\} \)</p>
+<p>(b) &nbsp; 5 outcomes</p>
+</details>
+<p><br><br></p>
+<h4 class="prob-header"><span style="color: #f48b08;">Example 2 &nbsp;—&nbsp; Identifying Events as Subsets</span></h4>
+<p>Use the spinner from Problem 1. The sample space is \( S = \{1,\ 2,\ 3,\ 4,\ 5\} \).</p>
+<p>(a) Let event \( A \) be spinning an odd number. Write \( A \) in set notation.</p>
+<p>(b) Let event \( B \) be spinning a number less than 3. Write \( B \) in set notation.</p>
+<p>(c) Write a true subset statement for each event using the symbol \( \subseteq \).</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a) — Event \( A \), odd numbers:</strong></p>
+<p class="indent">Check each outcome in \( S \): 1 is odd ✓, 2 is even ✗, 3 is odd ✓, 4 is even ✗, 5 is odd ✓.</p>
+<p class="indent">\( A = \{1,\ 3,\ 5\} \)</p>
+<p><strong>Part (b) — Event \( B \), numbers less than 3:</strong></p>
+<p class="indent">Check each outcome in \( S \): 1 &lt; 3 ✓, 2 &lt; 3 ✓, 3 is not less than 3 ✗, 4 ✗, 5 ✗.</p>
+<p class="indent">\( B = \{1,\ 2\} \)</p>
+<p><strong>Part (c) — Subset statements:</strong></p>
+<p class="indent">\( A \subseteq S \) &nbsp; because every element of \( A \) — 1, 3, and 5 — is in \( S \).</p>
+<p class="indent">\( B \subseteq S \) &nbsp; because every element of \( B \) — 1 and 2 — is in \( S \).</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answers:</strong></span></p>
+<p>(a) &nbsp; \( A = \{1,\ 3,\ 5\} \)</p>
+<p>(b) &nbsp; \( B = \{1,\ 2\} \)</p>
+<p>(c) &nbsp; \( A \subseteq S \) &nbsp; and &nbsp; \( B \subseteq S \)</p>
+</details>
+<p><br><br></p>
+<h4 class="prob-header"><span style="color: #f48b08;">Example 3 &nbsp;—&nbsp; Multi-Attribute Sample Space</span></h4>
+<p>A box contains four cards. Each card has a shape and a color: a red circle, a red square, a blue circle, and a blue triangle. One card is drawn at random.</p>
+<p>(a) Write the sample space \( S \) in set notation using abbreviations (e.g., RC for red circle).</p>
+<p>(b) Let event \( A \) be drawing a red card. Write \( A \) in set notation.</p>
+<p>(c) Let event \( B \) be drawing a circle. Write \( B \) in set notation.</p>
+<p>(d) Is the outcome "blue square" in event \( A \)? Write a true statement using \( \in \) or \( \notin \) to show this.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a) — Sample space:</strong></p>
+<p class="indent">\( S = \{\text{RC},\ \text{RS},\ \text{BC},\ \text{BT}\} \)</p>
+<p><strong>Part (b) — Event \( A \), red cards:</strong></p>
+<p class="indent">Red cards in \( S \): RC and RS.</p>
+<p class="indent">\( A = \{\text{RC},\ \text{RS}\} \)</p>
+<p><strong>Part (c) — Event \( B \), circles:</strong></p>
+<p class="indent">Circles in \( S \): RC and BC.</p>
+<p class="indent">\( B = \{\text{RC},\ \text{BC}\} \)</p>
+<p><strong>Part (d) — Is BT in event \( A \)?</strong></p>
+<p class="indent">Event \( A \) contains only red cards. BT is a blue triangle — not red — so it does not belong to \( A \).</p>
+<p class="indent">\( \text{BT} \notin A \)</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answers:</strong></span></p>
+<p>(a) &nbsp; \( S = \{\text{RC},\ \text{RS},\ \text{BC},\ \text{BT}\} \)</p>
+<p>(b) &nbsp; \( A = \{\text{RC},\ \text{RS}\} \)</p>
+<p>(c) &nbsp; \( B = \{\text{RC},\ \text{BC}\} \)</p>
+<p>(d) &nbsp; \( \text{BT} \notin A \) &nbsp; — the blue square is not a red card.</p>
+</details>
+<p><br><br></p>
+<h4 class="prob-header"><span style="color: #f48b08;">Example 4 &nbsp;—&nbsp; Two-Step Experiment</span></h4>
+<p>A coin is flipped and then a four-sided die (faces labeled 1, 2, 3, 4) is rolled. The outcome is recorded as an ordered pair (flip result, die result).</p>
+<p>(a) Write the complete sample space \( S \) in set notation.</p>
+<p>(b) Let event \( A \) be outcomes where the coin lands heads. Write \( A \) in set notation and verify \( A \subseteq S \).</p>
+<p>(c) Let event \( B \) be outcomes where the die shows an even number. Write \( B \) in set notation.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a) — Sample space:</strong></p>
+<p class="indent">The coin can land H or T. The die can show 1, 2, 3, or 4. Each combination is one outcome.</p>
+<p class="indent">\( S = \{(\text{H},1),\ (\text{H},2),\ (\text{H},3),\ (\text{H},4),\ (\text{T},1),\ (\text{T},2),\ (\text{T},3),\ (\text{T},4)\} \)</p>
+<p>There are \( 2 \times 4 = 8 \) outcomes in \( S \).</p>
+<p><strong>Part (b) — Event \( A \), coin lands heads:</strong></p>
+<p class="indent">Keep all outcomes whose first component is H.</p>
+<p class="indent">\( A = \{(\text{H},1),\ (\text{H},2),\ (\text{H},3),\ (\text{H},4)\} \)</p>
+<p class="indent">Every element of \( A \) appears in \( S \), so \( A \subseteq S \). ✓</p>
+<p><strong>Part (c) — Event \( B \), die shows an even number:</strong></p>
+<p class="indent">Keep all outcomes whose second component is 2 or 4.</p>
+<p class="indent">\( B = \{(\text{H},2),\ (\text{H},4),\ (\text{T},2),\ (\text{T},4)\} \)</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answers:</strong></span></p>
+<p>(a) &nbsp; \( S = \{(\text{H},1),\ (\text{H},2),\ (\text{H},3),\ (\text{H},4),\ (\text{T},1),\ (\text{T},2),\ (\text{T},3),\ (\text{T},4)\} \) &nbsp; — 8 outcomes</p>
+<p>(b) &nbsp; \( A = \{(\text{H},1),\ (\text{H},2),\ (\text{H},3),\ (\text{H},4)\} \) &nbsp; and &nbsp; \( A \subseteq S \)</p>
+<p>(c) &nbsp; \( B = \{(\text{H},2),\ (\text{H},4),\ (\text{T},2),\ (\text{T},4)\} \)</p>
+</details>
+<h4><br><br><strong>Conclusion</strong></h4>
+<p>In this lesson, you established the foundational vocabulary and notation of probability. You learned that a <strong>sample space</strong> \( S \) is the complete set of all possible outcomes for a probability experiment, written in set notation by listing every outcome inside curly braces. You saw that an <strong>event</strong> is any subset of the sample space — a collection of outcomes that share a characteristic or satisfy some condition — and that the relationship between an event and its sample space is always expressed as \( A \subseteq S \). You practiced using the element symbols \( \in \) and \( \notin \) to make precise statements about whether individual outcomes belong to an event, and you built sample spaces and events for a variety of experiment types, including single-step experiments, two-step experiments, and experiments with multi-attribute outcomes. These tools — sample space, event, subset, and set notation — form the precise language on which all further probability work is built.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is a sample space, and why is it important to identify all possible outcomes before analyzing any particular event?</p>
+<p>2. How does thinking of an event as a subset of a sample space — defined by shared characteristics of its outcomes — help you organize and describe probability situations?</p>
+<p>3. How does set notation give you a precise and efficient way to list and communicate events within a sample space?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">S1.01 &middot; Sample Spaces and Events as Subsets</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

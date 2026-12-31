@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson S1.02 Unions, Intersections, and Complements</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module Semester 1 Honors</div>
+        <div style="font-size: 13px; color: #666;">Probability</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">S1.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Probability</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">S1.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Unions, Intersections, and Complements</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p class="vocab-entry"><strong>Complement of an Event:</strong><span>&nbsp;</span>The set of all outcomes in the sample space<span> \(S\)</span><span>&nbsp;</span>that are<span>&nbsp;</span><em>not</em><span>&nbsp;</span>in event<span> \(A\)</span>; written<span> \(A'\)</span><span>&nbsp;</span>and read "not A," it contains every outcome in<span> \(S\)</span><span>&nbsp;</span>that<span> \(A\)</span><span>&nbsp;</span>does not include.</p>
+<p class="vocab-entry"><strong>Compound Event:</strong><span>&nbsp;</span>An event formed by combining two or more simple events using union, intersection, or complement; compound events are described using the operations<span> \(\cup \)</span>,<span> \(\cap \)</span>, and<span> \( '\)</span>.</p>
+<p class="vocab-entry"><strong>Empty Set:</strong><span>&nbsp;</span>A set containing no elements, written<span> \( \emptyset \)</span><span>&nbsp;</span>or<span> \( \{ \} \)</span>; the intersection of two mutually exclusive events is the empty set because they share no outcomes.</p>
+<p class="vocab-entry"><strong>Intersection of Events:</strong><span>&nbsp;</span>The set of all outcomes that belong to both event<span> \(A\)</span><span>&nbsp;</span>and event<span> \(B\)</span><span>&nbsp;</span>at the same time; written<span> \(A \cap B\)</span><span>&nbsp;</span>and read "A and B."</p>
+<p class="vocab-entry"><strong>Mutually Exclusive Events:</strong><span>&nbsp;</span>Two events that share no outcomes and therefore cannot occur simultaneously; their intersection is the empty set,<span> \( A \cap B = \emptyset \)</span>.</p>
+<p class="vocab-entry"><strong>Union of Events:</strong><span>&nbsp;</span>The set of all outcomes that belong to event<span> \(A\)</span>, event<span> \(B\)</span>, or both; written<span> \( A \cup B \)</span><span>&nbsp;</span>and read "A or B."</p>
+<p class="vocab-entry"><strong>Venn Diagram:</strong><span>&nbsp;</span>A visual representation using overlapping circles to show the relationships among events within a sample space; the overlapping region represents<span> \( A \cap B \)</span>, the full combined region represents<span> \( A \cup B \)</span>, and everything outside a circle represents its complement.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In the previous lesson, you learned how to write a sample space and describe individual events as subsets of that sample space. In this lesson, you will learn how to combine and modify events to build more complex descriptions — called&nbsp;</span><strong>compound events</strong><span>. Just as the word "or" in everyday conversation means you are open to more than one option, and "and" means both conditions must be true at the same time, these same ideas have precise mathematical counterparts in probability. You will learn three operations on events: the&nbsp;</span><strong>union</strong><span>&nbsp;(or), the&nbsp;</span><strong>intersection</strong><span>&nbsp;(and), and the&nbsp;</span><strong>complement</strong><span>&nbsp;(not). For each operation, you will see the formal set notation, translate between everyday language and that notation, and practice identifying exactly which outcomes from a sample space belong to the compound event. These three tools, together with the sample space and subset ideas from the previous lesson, give you the complete language needed to describe any probability situation precisely.</span></p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Union&nbsp;— "A or B"</strong></h4>
+<p>The first way to combine two events is to ask: which outcomes belong to<span>&nbsp;</span><em>at least one</em><span>&nbsp;</span>of the two events? This combined collection is called the<span>&nbsp;</span><strong>union</strong><span>&nbsp;</span>of \( A \) and \( B \), written \( A \cup B \) and read aloud as "A or B." An outcome belongs to \( A \cup B \) if it is in \( A \), in \( B \), or in both. The word "or" in mathematics is always<span>&nbsp;</span><strong>inclusive</strong><span>&nbsp;</span>— it does not mean one or the other but not both.</p>
+<p>To build \( A \cup B \) from a sample space, collect every outcome that appears in either event. If an outcome appears in both \( A \) and \( B \), you still list it only once — a set never repeats elements.</p>
+<p><strong>Remember</strong></p>
+<p>From the previous lesson</p>
+<p><img class="equation_image" title="\in" src="https://optimadomi.instructure.com/equation_images/%255Cin?scale=1" alt="LaTeX: \in" data-equation-content="\in" data-ignore-a11y-check="" loading="lazy"> means belongs to - used if an element belongs to a set</p>
+<p><img class="equation_image" title="\notin" src="https://optimadomi.instructure.com/equation_images/%255Cnotin?scale=1" alt="LaTeX: \notin" data-equation-content="\notin" data-ignore-a11y-check="" loading="lazy"> means does NOT belong to - used if an element does not belong to a set</p>
+<br>
+<div style="background-color: #fff4e6; padding: 15px; margin: 10px 0px; border-radius: 8px; border: 3px solid #cc6600;">
+<p><strong>Key Idea — Union</strong></p>
+<p>\( A \cup B \) is the set of all outcomes that belong to event \( A \), event \( B \), or both.</p>
+<p>Read as: &nbsp; "A<span>&nbsp;</span><strong>or</strong><span>&nbsp;</span>B"</p>
+<p>An outcome is in \( A \cup B \) if it passes<span>&nbsp;</span><em>at least one</em><span>&nbsp;</span>of the two conditions.</p>
+<p>Everyday translation: &nbsp; "The result was A or B" means the result satisfied at least one of those descriptions.</p>
+</div>
+<h4><strong><br><br>Finding a Union</strong></h4>
+<p>A standard six-sided die is rolled. The sample space is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \). Let \( A = \{2,\ 4,\ 6\} \) (even numbers) and \( B = \{4,\ 5,\ 6\} \) (numbers greater than 3).</p>
+<p>Find \( A \cup B \) and describe it in words.<br><br></p>
+<p><strong>Step 1 — List all outcomes in \( A \): </strong>\(2, 4, 6 \)</p>
+<p><strong>Step 2 — List all outcomes in \( B \):&nbsp;</strong>\(4, 5, 6\)</p>
+<p><strong>Step 3 — Combine, keeping each outcome once:</strong></p>
+<p class="indent">Start with \( A \): \(2, 4, 6 \)</p>
+<p class="indent">Add outcomes from \( B \) not already listed: \(5\)</p>
+<p class="indent">(4 and 6 are already included; do not repeat them.)</p>
+<p><strong>Step 4 — Write the result:</strong></p>
+<p class="indent">\( A \cup B = \{2,\ 4,\ 5,\ 6\} \)</p>
+<p><strong>In words:</strong><span>&nbsp;</span>&nbsp; \( A \cup B \) is the event of rolling a number that is even<span>&nbsp;</span><em>or</em><span>&nbsp;</span>greater than 3 (or both). The outcomes 4 and 6 satisfy both conditions; 2 satisfies only the even condition; 5 satisfies only the greater-than-3 condition.</p>
+<p>\( A \cup B = \{2,\ 4,\ 5,\ 6\} \) &nbsp;—&nbsp; rolling a number that is even or greater than 3.</p>
+</div>
+<h4><span style="color: #f48b08;">Example 1</span></h4>
+<p>A spinner has eight equal sections labeled 1 through 8. The sample space is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8\} \).</p>
+<p>Let \( A = \{1,\ 2,\ 3\} \) (numbers less than 4) and \( B = \{2,\ 4,\ 6,\ 8\} \) (even numbers).</p>
+<p>(a) Find \( A \cup B \) and write it in roster notation.</p>
+<p>(b) Describe \( A \cup B \) in a complete sentence using the word "or."</p>
+<p>(c) Write a true statement using \( \in \) to show that 3 belongs to \( A \cup B \), and a true statement using \( \notin \) to show that 5 does not.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a):</strong></p>
+<p class="indent">Start with \( A \): 1, 2, 3</p>
+<p class="indent">Add outcomes from \( B \) not already listed: 4, 6, 8&nbsp; (2 is already included)</p>
+<p class="indent">\( A \cup B = \{1,\ 2,\ 3,\ 4,\ 6,\ 8\} \)</p>
+<p><strong>Part (b):</strong></p>
+<p class="indent">\( A \cup B \) is the event of spinning a number that is less than 4 or even (or both).</p>
+<p><strong>Part (c):</strong></p>
+<p class="indent">\( 3 \in A \cup B \) because 3 &lt; 4, so it belongs to \( A \), and therefore to the union.</p>
+<p class="indent">\( 5 \notin A \cup B \) because 5 is not less than 4 and 5 is not even, so it belongs to neither \( A \) nor \( B \).</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( A \cup B = \{1,\ 2,\ 3,\ 4,\ 6,\ 8\} \)</p>
+<p>(b) &nbsp; The event of spinning a number that is less than 4 or even.</p>
+<p>(c) &nbsp; \( 3 \in A \cup B \) and \( 5 \notin A \cup B \)</p>
+</details>
+<h4><span style="color: #f48b08;"><br><br>Example 2</span></h4>
+<p>A single card is drawn from a standard deck. Let \( R \) be the event of drawing a red card and let \( F \) be the event of drawing a face card (jack, queen, or king).</p>
+<p>(a) Write the event "the card drawn is red or a face card" in set notation.</p>
+<p>(b) A student says, "The queen of hearts is in \( R \cup F \), but the two of clubs is not." Is the student correct? Explain using \( \in \) and \( \notin \) notation.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a):</strong></p>
+<p class="indent">"Red or a face card" translates directly to the union: \( R \cup F \)</p>
+<p><strong>Part (b):</strong></p>
+<p class="indent">The queen of hearts is red (belongs to \( R \)) and is a face card (belongs to \( F \)). It belongs to at least one event, so \( \text{queen of hearts} \in R \cup F \). ✓</p>
+<p class="indent">The two of clubs is not red and is not a face card. It belongs to neither \( R \) nor \( F \), so \( \text{two of clubs} \notin R \cup F \). ✓</p>
+<p class="indent">The student is correct.</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( R \cup F \)</p>
+<p>(b) &nbsp; The student is correct. \( \text{queen of hearts} \in R \cup F \) and \( \text{two of clubs} \notin R \cup F \).</p>
+</details>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Intersection&nbsp;— "A and B"</strong></h4>
+<p>The second way to combine two events is stricter: which outcomes belong to<span>&nbsp;</span><em>both</em><span>&nbsp;</span>events at the same time? This shared collection is called the<span>&nbsp;</span><strong>intersection</strong><span>&nbsp;</span>of \( A \) and \( B \), written \( A \cap B \) and read aloud as "A and B." An outcome belongs to \( A \cap B \) only if it satisfies both conditions simultaneously — it must be in \( A \)<span>&nbsp;</span><em>and</em><span>&nbsp;</span>it must also be in \( B \).</p>
+<p>Because intersection requires membership in both events, \( A \cap B \) is never larger than either \( A \) or \( B \) alone — it can only be the same size or smaller. In some cases, two events share no outcomes at all. When \( A \cap B \) contains no elements, it equals the<span>&nbsp;</span><strong>empty set</strong>, written \( \emptyset \), and the events are called<span>&nbsp;</span><strong>mutually exclusive</strong>.</p>
+<br>
+<div style="background-color: #fff4e6; padding: 15px; margin: 10px 0px; border-radius: 8px; border: 3px solid #cc6600;">
+<p><strong>Key Idea — Intersection</strong></p>
+<p>\( A \cap B \) is the set of all outcomes that belong to<span>&nbsp;</span><em>both</em><span>&nbsp;</span>event \( A \)<span>&nbsp;</span><em>and</em><span>&nbsp;</span>event \( B \).</p>
+<p>Read as: &nbsp; "A<span>&nbsp;</span><strong>and</strong><span>&nbsp;</span>B"</p>
+<p>An outcome is in \( A \cap B \) only if it passes<span>&nbsp;</span><em>both</em><span>&nbsp;</span>conditions at the same time.</p>
+<p>Everyday translation: &nbsp; "The result was A and B" means the result satisfied both descriptions simultaneously.</p>
+<p>If no outcome satisfies both conditions: &nbsp; \( A \cap B = \emptyset \) &nbsp; (mutually exclusive events).</p>
+</div>
+<h4><strong><br><br>Finding an Intersection</strong></h4>
+<p>Using the same die experiment: \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \), \( A = \{2,\ 4,\ 6\} \) (even), \( B = \{4,\ 5,\ 6\} \) (greater than 3).</p>
+<p>Find \( A \cap B \) and describe it in words.<br><br></p>
+<p><strong>Step 1 — Identify outcomes in \( A \):</strong> 2, 4, 6</p>
+<p><strong>Step 2 — Check each against \( B = \{4,\ 5,\ 6\} \):</strong></p>
+<p class="indent">2: &nbsp; Is \( 2 \in B \)? No (2 is not greater than 3). &nbsp; ✗</p>
+<p class="indent">4: &nbsp; Is \( 4 \in B \)? Yes. &nbsp; ✓</p>
+<p class="indent">6: &nbsp; Is \( 6 \in B \)? Yes. &nbsp; ✓</p>
+<p><strong>Step 3 — Write the result:</strong></p>
+<p class="indent">\( A \cap B = \{4,\ 6\} \)</p>
+<p><strong>In words:</strong><span>&nbsp;</span>&nbsp; \( A \cap B \) is the event of rolling a number that is both even<span>&nbsp;</span><em>and</em><span>&nbsp;</span>greater than 3. Only 4 and 6 satisfy both conditions at the same time.</p>
+<p>\( A \cap B = \{4,\ 6\} \) &nbsp;—&nbsp; rolling a number that is even and greater than 3.</p>
+<h4><strong><br><br>Finding Mutually Exclusive Events</strong></h4>
+<p>Using the same sample space, let \( C = \{1,\ 3,\ 5\} \) (odd numbers) and \( D = \{2,\ 4,\ 6\} \) (even numbers).</p>
+<p>Find \( C \cap D \).<br><br></p>
+<p><strong>Step 1 — Check each outcome in \( C \) against \( D \):</strong></p>
+<p class="indent">1: &nbsp; Is \( 1 \in D \)? No. &nbsp; ✗</p>
+<p class="indent">3: &nbsp; Is \( 3 \in D \)? No. &nbsp; ✗</p>
+<p class="indent">5: &nbsp; Is \( 5 \in D \)? No. &nbsp; ✗</p>
+<p><strong>Step 2 — No outcome belongs to both:</strong></p>
+<p class="indent">\( C \cap D = \emptyset \)</p>
+<p>A number cannot be both odd and even at the same time. \( C \) and \( D \) are mutually exclusive — they share no outcomes.</p>
+<p>\( C \cap D = \emptyset \) &nbsp;—&nbsp; odd and even are mutually exclusive events on a six-sided die.</p>
+</div>
+<h4><span style="color: #f48b08;">Example 3</span></h4>
+<p>A spinner has eight equal sections labeled 1 through 8. The sample space is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8\} \).</p>
+<p>Let \( A = \{1,\ 2,\ 3\} \) (numbers less than 4) and \( B = \{2,\ 4,\ 6,\ 8\} \) (even numbers).</p>
+<p>(a) Find \( A \cap B \) and write it in roster notation.</p>
+<p>(b) Describe \( A \cap B \) in a complete sentence using the word "and."</p>
+<p>(c) Let \( C = \{5,\ 7\} \) (odd numbers greater than 4). Find \( B \cap C \) and explain what the result tells you about events \( B \) and \( C \).</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a):</strong></p>
+<p class="indent">Check each outcome in \( A = \{1,\ 2,\ 3\} \) against \( B = \{2,\ 4,\ 6,\ 8\} \):</p>
+<p class="indent">1: not in \( B \) ✗ &nbsp;&nbsp; 2: in \( B \) ✓ &nbsp;&nbsp; 3: not in \( B \) ✗</p>
+<p class="indent">\( A \cap B = \{2\} \)</p>
+<p><strong>Part (b):</strong></p>
+<p class="indent">\( A \cap B \) is the event of spinning a number that is less than 4 and even — only 2 satisfies both conditions.</p>
+<p><strong>Part (c):</strong></p>
+<p class="indent">Check each outcome in \( C = \{5,\ 7\} \) against \( B = \{2,\ 4,\ 6,\ 8\} \):</p>
+<p class="indent">5: not in \( B \) ✗ &nbsp;&nbsp; 7: not in \( B \) ✗</p>
+<p class="indent">\( B \cap C = \emptyset \)</p>
+<p class="indent">Events \( B \) and \( C \) are mutually exclusive — a number cannot be both even and an odd number greater than 4 at the same time.</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( A \cap B = \{2\} \)</p>
+<p>(b) &nbsp; The event of spinning a number that is less than 4 and even.</p>
+<p>(c) &nbsp; \( B \cap C = \emptyset \) &nbsp;—&nbsp; \( B \) and \( C \) are mutually exclusive.</p>
+</details>
+<h4><span style="color: #f48b08;"><br><br>Example 4</span></h4>
+<p>A bag contains 10 tiles numbered 1 through 10. Let \( M = \{2,\ 4,\ 6,\ 8,\ 10\} \) (multiples of 2) and \( T = \{3,\ 6,\ 9\} \) (multiples of 3).</p>
+<p>(a) Write the event "the tile drawn is a multiple of 2 and a multiple of 3" in set notation.</p>
+<p>(b) Find the outcomes in that event by listing the elements of \( M \cap T \).</p>
+<p>(c) A student claims: "The outcome 9 belongs to \( M \cap T \)." Is the student correct? Write a statement using \( \in \) or \( \notin \) to support your answer.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a):</strong></p>
+<p class="indent">"Multiple of 2 and multiple of 3" translates to the intersection: \( M \cap T \)</p>
+<p><strong>Part (b):</strong></p>
+<p class="indent">Check each outcome in \( M = \{2,\ 4,\ 6,\ 8,\ 10\} \) against \( T = \{3,\ 6,\ 9\} \):</p>
+<p class="indent">2 ✗, &nbsp; 4 ✗, &nbsp; 6 ✓, &nbsp; 8 ✗, &nbsp; 10 ✗</p>
+<p class="indent">\( M \cap T = \{6\} \)</p>
+<p>Only 6 is a multiple of both 2 and 3 among the numbers 1–10.</p>
+<p><strong>Part (c):</strong></p>
+<p class="indent">9 is a multiple of 3 (it is in \( T \)), but 9 is odd — it is not a multiple of 2, so it is not in \( M \). To belong to \( M \cap T \), an outcome must be in both. The student is incorrect.</p>
+<p class="indent">\( 9 \notin M \cap T \)</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( M \cap T \)</p>
+<p>(b) &nbsp; \( M \cap T = \{6\} \)</p>
+<p>(c) &nbsp; The student is incorrect. \( 9 \notin M \cap T \) because 9 is not a multiple of 2.</p>
+</details>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Complement — "Not A"</strong></h4>
+<p>Two important facts always hold for any event \( A \) and its complement \( A' \). First, \( A \) and \( A' \) together account for the entire sample space — every outcome is in one or the other. Second, \( A \) and \( A' \) share no outcomes — no outcome can simultaneously be in \( A \) and not in \( A \). These two facts mean \( A \) and \( A' \) are always mutually exclusive and together exhaustive.</p>
+<br>
+<div style="background-color: #fff4e6; padding: 15px; margin: 10px 0px; border-radius: 8px; border: 3px solid #cc6600;">
+<p><strong>Key Idea — Complement</strong></p>
+<p>\( A' \) is the set of all outcomes in \( S \) that are <em>not</em> in event \( A \).</p>
+<p>Read as: "<strong>not</strong> A" or "A complement"</p>
+<p>An outcome is in \( A' \) if and only if it is <em>not</em> in \( A \).</p>
+<p>Everyday translation: "The result was not A" means none of the outcomes in \( A \) occurred.</p>
+<p>Key facts: \( A \) and \( A' \) share no outcomes, and together they make up all of \( S \).</p>
+</div>
+<h4><strong><br><br>Finding a Complement</strong></h4>
+<p>A six-sided die is rolled. \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6\} \). Let \( A = \{2,\ 4,\ 6\} \) (even numbers).</p>
+<p>Find \( A' \) and describe it in words.<br><br></p>
+<p><strong>Step 1 — List all outcomes in \( S \):</strong> 1, 2, 3, 4, 5, 6</p>
+<p><strong>Step 2 — Remove the outcomes that are in \( A = \{2,\ 4,\ 6\} \):</strong></p>
+<p class="indent">Remaining outcomes: 1, 3, 5</p>
+<p><strong>Step 3 — Write the result:</strong></p>
+<p class="indent">\( A' = \{1,\ 3,\ 5\} \)</p>
+<p><strong>Check:</strong> \( A = \{2,\ 4,\ 6\} \) and \( A' = \{1,\ 3,\ 5\} \) share no outcomes and together list all six elements of \( S \). ✓</p>
+<p><strong>In words:</strong> \( A' \) is the event of rolling a number that is <em>not</em> even — equivalently, rolling an odd number.</p>
+<p>\( A' = \{1,\ 3,\ 5\} \) &nbsp;—&nbsp; rolling a number that is not even (i.e., rolling an odd number).</p>
+<br>
+<div style="padding: 15px; margin: 10px 0px; border-radius: 8px; border: 3px solid #003366;">
+<h4><span style="color: #0e68b3;"><strong>Finding a Complement — Step-by-Step</strong></span></h4>
+<ol>
+<li>Write the full sample space \( S \).</li>
+<li>Write event \( A \) in roster notation.</li>
+<li>Go through \( S \) and keep only the outcomes that do <em>not</em> appear in \( A \).</li>
+<li>Write those remaining outcomes as \( A' \) in roster notation.</li>
+<li>Check: every outcome in \( S \) should appear in exactly one of \( A \) or \( A' \).</li>
+</ol>
+</div>
+</div>
+<h4><span style="color: #f48b08;">Example 5</span></h4>
+<p>A spinner has eight equal sections labeled 1 through 8. The sample space is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8\} \).</p>
+<p>Let \( B = \{2,\ 4,\ 6,\ 8\} \) (even numbers).</p>
+<p>(a) Find \( B' \) and write it in roster notation.</p>
+<p>(b) Describe \( B' \) in a complete sentence using the phrase "not."</p>
+<p>(c) Verify that \( B \) and \( B' \) together account for all outcomes in \( S \) and share no outcomes.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a):</strong></p>
+<p class="indent">Remove the outcomes in \( B = \{2,\ 4,\ 6,\ 8\} \) from \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8\} \).</p>
+<p class="indent">Remaining: 1, 3, 5, 7</p>
+<p class="indent">\( B' = \{1,\ 3,\ 5,\ 7\} \)</p>
+<p><strong>Part (b):</strong></p>
+<p class="indent">\( B' \) is the event of spinning a number that is not even — that is, spinning an odd number.</p>
+<p><strong>Part (c):</strong></p>
+<p class="indent">Together: \( B \cup B' = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8\} = S \) ✓ &nbsp; All 8 outcomes are accounted for.</p>
+<p class="indent">Shared outcomes: \( B \cap B' = \emptyset \) ✓ &nbsp; No outcome is both even and odd.</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( B' = \{1,\ 3,\ 5,\ 7\} \)</p>
+<p>(b) &nbsp; The event of spinning a number that is not even.</p>
+<p>(c) &nbsp; \( B \cup B' = S \) and \( B \cap B' = \emptyset \) — they cover all of \( S \) with no overlap. ✓</p>
+</details>
+<h4><span style="color: #f48b08;"><br><br>Example 6</span></h4>
+<p>A bag contains 10 tiles numbered 1 through 10. Let \( P = \{2,\ 3,\ 5,\ 7\} \) (prime numbers from 1 to 10).</p>
+<p>(a) Write the event "the tile drawn is not a prime number" in set notation.</p>
+<p>(b) Find \( P' \) by listing its elements from \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8,\ 9,\ 10\} \).</p>
+<p>(c) Is the outcome 9 in \( P' \)? Write a true statement using \( \in \) or \( \notin \).</p>
+<details>
+<summary>Show Solution</summary>
+<p><strong>Part (a):</strong></p>
+<p class="indent">"Not a prime number" translates to the complement: &nbsp; \( P' \)</p>
+<p><strong>Part (b):</strong></p>
+<p class="indent">Remove \( P = \{2,\ 3,\ 5,\ 7\} \) from \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8,\ 9,\ 10\} \).</p>
+<p class="indent">Remaining: &nbsp; 1, 4, 6, 8, 9, 10</p>
+<p class="indent">\( P' = \{1,\ 4,\ 6,\ 8,\ 9,\ 10\} \)</p>
+<p><strong>Part (c):</strong></p>
+<p class="indent">9 is not a prime number (it equals \( 3 \times 3 \)), so it is not in \( P \), which means it is in \( P' \).</p>
+<p class="indent">\( 9 \in P' \)</p>
+<p>(a) &nbsp; \( P' \)</p>
+<p>(b) &nbsp; \( P' = \{1,\ 4,\ 6,\ 8,\ 9,\ 10\} \)</p>
+<p>(c) &nbsp; \( 9 \in P' \)</p>
+</details>
+<h4><span style="color: #0e68b3;"><strong><br><br>Putting It Together — All Three Operations</strong></span></h4>
+<p>Now that you have worked with each operation individually, it is important to practice using all three together from a single sample space. When you are given a sample space and two events, you should be able to find \( A \cup B \), \( A \cap B \), \( A' \), and \( B' \) and translate each one between set notation and plain language. The following problems ask you to do all of this in one setting.</p>
+<h4><span style="color: #f48b08;">Example 7</span></h4>
+<p>A card is drawn at random from a set of 12 cards numbered 1 through 12. The sample space is \( S = \{1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8,\ 9,\ 10,\ 11,\ 12\} \).</p>
+<p>Let \( A = \{3,\ 6,\ 9,\ 12\} \) (multiples of 3) and \( B = \{2,\ 4,\ 6,\ 8,\ 10,\ 12\} \) (even numbers).</p>
+<p>(a) Find \( A \cup B \). Describe it in words.</p>
+<p>(b) Find \( A \cap B \). Describe it in words.</p>
+<p>(c) Find \( A' \). Describe it in words.</p>
+<p>(d) Is the outcome 6 in all three of \( A \cup B \), \( A \cap B \), and \( A' \)? Explain using \( \in \) or \( \notin \) for each.</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a) — Union:</strong></p>
+<p class="indent">Start with \( A \): 3, 6, 9, 12</p>
+<p class="indent">Add from \( B \) not already listed: 2, 4, 8, 10 &nbsp; (6 and 12 already included)</p>
+<p class="indent">\( A \cup B = \{2,\ 3,\ 4,\ 6,\ 8,\ 9,\ 10,\ 12\} \)</p>
+<p class="indent">In words: drawing a number that is a multiple of 3 or even (or both).</p>
+<p><strong>Part (b) — Intersection:</strong></p>
+<p class="indent">Check \( A = \{3,\ 6,\ 9,\ 12\} \) against \( B = \{2,\ 4,\ 6,\ 8,\ 10,\ 12\} \):</p>
+<p class="indent">3 ✗, &nbsp; 6 ✓, &nbsp; 9 ✗, &nbsp; 12 ✓</p>
+<p class="indent">\( A \cap B = \{6,\ 12\} \)</p>
+<p class="indent">In words: drawing a number that is both a multiple of 3 and even — equivalently, a multiple of 6.</p>
+<p><strong>Part (c) — Complement of \( A \):</strong></p>
+<p class="indent">Remove \( A = \{3,\ 6,\ 9,\ 12\} \) from \( S \).</p>
+<p class="indent">\( A' = \{1,\ 2,\ 4,\ 5,\ 7,\ 8,\ 10,\ 11\} \)</p>
+<p class="indent">In words: drawing a number that is not a multiple of 3.</p>
+<p><strong>Part (d):</strong></p>
+<p class="indent">\( 6 \in A \cup B \) ✓ &nbsp; (6 is in \( A \) and in \( B \), so it is in their union)</p>
+<p class="indent">\( 6 \in A \cap B \) ✓ &nbsp; (6 is in both \( A \) and \( B \))</p>
+<p class="indent">\( 6 \notin A' \) &nbsp; (6 is in \( A \), so it cannot be in \( A' \))</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( A \cup B = \{2,\ 3,\ 4,\ 6,\ 8,\ 9,\ 10,\ 12\} \) &nbsp;—&nbsp; a multiple of 3 or even.</p>
+<p>(b) &nbsp; \( A \cap B = \{6,\ 12\} \) &nbsp;—&nbsp; a multiple of 3 and even.</p>
+<p>(c) &nbsp; \( A' = \{1,\ 2,\ 4,\ 5,\ 7,\ 8,\ 10,\ 11\} \) &nbsp;—&nbsp; not a multiple of 3.</p>
+<p>(d) &nbsp; \( 6 \in A \cup B \), &nbsp; \( 6 \in A \cap B \), &nbsp; \( 6 \notin A' \).</p>
+</details>
+<h4><span style="color: #f48b08;"><br><br>Example 8</span></h4>
+<p>A single card is drawn from the 12-card set from Problem 7. \( A = \{3,\ 6,\ 9,\ 12\} \) (multiples of 3) and \( B = \{2,\ 4,\ 6,\ 8,\ 10,\ 12\} \) (even numbers).</p>
+<p>For each description below, write the corresponding set notation and list the outcomes.</p>
+<p>(a) "The card drawn is a multiple of 3 or an even number."</p>
+<p>(b) "The card drawn is not even."</p>
+<p>(c) "The card drawn is a multiple of 3 and an even number."</p>
+<p>(d) "The card drawn is neither a multiple of 3 nor an even number."</p>
+<details>
+<summary><span style="color: #e62429;"><strong>Show Solution</strong></span></summary>
+<p><strong>Part (a) — "multiple of 3 or even":</strong></p>
+<p class="indent">This is a union: \( A \cup B = \{2,\ 3,\ 4,\ 6,\ 8,\ 9,\ 10,\ 12\} \) &nbsp; (from Problem 7)</p>
+<p><strong>Part (b) — "not even":</strong></p>
+<p class="indent">This is the complement of \( B \): \( B' \)</p>
+<p class="indent">Remove \( B = \{2,\ 4,\ 6,\ 8,\ 10,\ 12\} \) from \( S \): remaining are 1, 3, 5, 7, 9, 11</p>
+<p class="indent">\( B' = \{1,\ 3,\ 5,\ 7,\ 9,\ 11\} \)</p>
+<p><strong>Part (c) — "multiple of 3 and even":</strong></p>
+<p class="indent">This is an intersection: &nbsp; \( A \cap B = \{6,\ 12\} \) &nbsp; (from Problem 7)</p>
+<p><strong>Part (d) — "neither a multiple of 3 nor even":</strong></p>
+<p class="indent">"Neither A nor B" means the outcome is not in \( A \) and not in \( B \). This is the complement of the union: \( (A \cup B)' \)</p>
+<p class="indent">Remove \( A \cup B = \{2,\ 3,\ 4,\ 6,\ 8,\ 9,\ 10,\ 12\} \) from \( S \): remaining are 1, 5, 7, 11</p>
+<p class="indent">\( (A \cup B)' = \{1,\ 5,\ 7,\ 11\} \)</p>
+<p class="indent"><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>(a) &nbsp; \( A \cup B = \{2,\ 3,\ 4,\ 6,\ 8,\ 9,\ 10,\ 12\} \)</p>
+<p>(b) &nbsp; \( B' = \{1,\ 3,\ 5,\ 7,\ 9,\ 11\} \)</p>
+<p>(c) &nbsp; \( A \cap B = \{6,\ 12\} \)</p>
+<p>(d) &nbsp; \( (A \cup B)' = \{1,\ 5,\ 7,\ 11\} \)</p>
+</details>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, you extended your probability vocabulary by learning three operations that allow you to build compound events from simpler ones. The<span>&nbsp;</span><strong>union</strong><span>&nbsp;</span>\( A \cup B \) collects every outcome that belongs to \( A \) or \( B \) or both, corresponding to the everyday word "or." The<span>&nbsp;</span><strong>intersection</strong><span>&nbsp;</span>\( A \cap B \) keeps only the outcomes that belong to both events at the same time, corresponding to the word "and." The<span>&nbsp;</span><strong>complement</strong><span>&nbsp;</span>\( A' \) flips a single event by collecting every outcome in the sample space that is not in \( A \), corresponding to the word "not." You practiced translating between everyday language and formal set notation in both directions, and you identified the specific outcomes belonging to each compound event by working systematically through a sample space. When two events share no outcomes their intersection is the empty set \( \emptyset \), and they are called mutually exclusive. Together, the union, intersection, and complement operations — combined with the sample space and subset notation from the previous lesson — give you a complete and precise language for describing any probability situation.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How do the words "or," "and," and "not" in everyday language connect to the mathematical operations of union, intersection, and complement, and why does precision in language matter when describing events?</p>
+<p>2. What does it mean for an outcome to belong to a compound event, and how can you systematically determine which outcomes satisfy the conditions of a union, intersection, or complement?</p>
+<p>3. How does set notation allow you to build more complex event descriptions from simpler ones, and what does each compound event tell you about the structure of a sample space?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">S1.02 &middot; Unions, Intersections, and Complements</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>
