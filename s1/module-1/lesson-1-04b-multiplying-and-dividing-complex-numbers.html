@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.04b Multiplying and Dividing Complex Numbers</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Square Roots &amp; Complex Numbers</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.04b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Square Roots &amp; Complex Numbers</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.04b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Multiplying and Dividing Complex Numbers</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="0" data-end="10">a + bi</strong>: The standard form of a complex number where <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> is the real part and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> is the imaginary part written with the imaginary unit <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="146" data-end="164">Complex Number</strong>: A number written in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, where <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> are real numbers and <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> is the imaginary unit representing <img class="equation_image" title="\sqrt{-1}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-1%257D?scale=1" alt="LaTeX: \sqrt{-1}" data-equation-content="\sqrt{-1}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="292" data-end="305">Conjugate</strong>: A complex number with the same real part but the opposite imaginary part; the conjugate of <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy"> is <img class="equation_image" title="a-bi" src="https://optimadomi.instructure.com/equation_images/a-bi?scale=1" alt="LaTeX: a-bi" data-equation-content="a-bi" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="422" data-end="447">Distributive Property</strong>: A property used to multiply a number or expression across terms in parentheses, such as <img class="equation_image" title="a(b+c)=ab+ac" src="https://optimadomi.instructure.com/equation_images/a(b%252Bc)%253Dab%252Bac?scale=1" alt="LaTeX: a(b+c)=ab+ac" data-equation-content="a(b+c)=ab+ac" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="561" data-end="566">i</strong>: The imaginary unit defined as <img class="equation_image" title="\sqrt{-1}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-1%257D?scale=1" alt="LaTeX: \sqrt{-1}" data-equation-content="\sqrt{-1}" data-ignore-a11y-check="" loading="lazy">, used to represent the square root of negative numbers.</p>
+<p><strong data-start="662" data-end="668">i²</strong>: Equal to -1; a property used to simplify expressions involving imaginary numbers.</p>
+<p><strong data-start="754" data-end="774">Imaginary Number</strong>: A number that includes the square root of a negative number, written as a real multiple of <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="874" data-end="889">Real Number</strong>: A value that can be found on the number line and does not include <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="964" data-end="976">Simplify</strong>: To rewrite an expression in a cleaner or more standard form, often by combining like terms.</p>
+<p><strong data-start="1072" data-end="1108">Square Root of a Negative Number</strong>: A number like <img class="equation_image" title="\sqrt{-b}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-b%257D?scale=1" alt="LaTeX: \sqrt{-b}" data-equation-content="\sqrt{-b}" data-ignore-a11y-check="" loading="lazy">, which is rewritten using the imaginary unit <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> as <img class="equation_image" title="i\sqrt{b}" src="https://optimadomi.instructure.com/equation_images/i%255Csqrt%257Bb%257D?scale=1" alt="LaTeX: i\sqrt{b}" data-equation-content="i\sqrt{b}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1191" data-end="1208">Standard Form</strong>: The form of a complex number written as <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, with <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> as real numbers and <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> as the imaginary unit.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p class="" data-start="66" data-end="768">In today’s lesson, we will explore how to multiply and divide complex numbers. You already know that a complex number is written in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, where <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> is the real part and <img class="equation_image" title="bi" src="https://optimadomi.instructure.com/equation_images/bi?scale=1" alt="LaTeX: bi" data-equation-content="bi" data-ignore-a11y-check="" loading="lazy"> is the imaginary part. Multiplying and dividing these numbers might look complicated at first, but you’ll find that it builds directly on skills you’ve already learned—like the distributive property, combining like terms, and simplifying expressions using <img class="equation_image" title="i^2=-1" src="https://optimadomi.instructure.com/equation_images/i%255E2%253D-1?scale=1" alt="LaTeX: i^2=-1" data-equation-content="i^2=-1" data-ignore-a11y-check="" loading="lazy">. You’ll also learn about an important tool called the <strong data-start="592" data-end="605">conjugate</strong>, which helps you divide complex numbers. By the end of this lesson, you’ll be able to multiply and divide complex numbers and write your answers in standard form.</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Multiplying Complex Numbers</strong></h4>
+<p>To multiply two complex numbers, you'll use the&nbsp;<strong>distributive property</strong> (just like when multiplying binomials).</p>
+<p>Remember: <img class="equation_image" title="i^2=-1" src="https://optimadomi.instructure.com/equation_images/i%255E2%253D-1?scale=1" alt="LaTeX: i^2=-1" data-equation-content="i^2=-1" data-ignore-a11y-check="" loading="lazy"></p>
+<p><strong>Steps to Multiply <img class="equation_image" title="(a+bi)(c+di)" src="https://optimadomi.instructure.com/equation_images/(a%252Bbi)(c%252Bdi)?scale=1" alt="LaTeX: (a+bi)(c+di)" data-equation-content="(a+bi)(c+di)" data-ignore-a11y-check="" loading="lazy">:</strong></p>
+<p>1. Use the distributive property:</p>
+<p><img id="689939" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L03bDistributiveProperty.png" alt="MAT11M01L03bDistributiveProperty.png" width="252" height="133" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/689939" data-api-returntype="File" loading="lazy"></p>
+<p>2. Combine like terms.</p>
+<p>3. Replace <img class="equation_image" title="i^2" src="https://optimadomi.instructure.com/equation_images/i%255E2?scale=1" alt="LaTeX: i^2" data-equation-content="i^2" data-ignore-a11y-check="" loading="lazy"> with <img class="equation_image" title="-1" src="https://optimadomi.instructure.com/equation_images/-1?scale=1" alt="LaTeX: -1" data-equation-content="-1" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>4. Simplify and write in standard form: <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">.</p>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>Multiply <img class="equation_image" title="(2+3i)(4+i)" src="https://optimadomi.instructure.com/equation_images/(2%252B3i)(4%252Bi)?scale=1" alt="LaTeX: (2+3i)(4+i)" data-equation-content="(2+3i)(4+i)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ol style="list-style-type: decimal;">
+<li>Distribute each term in the first parenthesis to each term in the second one.
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="2\cdot 4+2\cdot i+3i\cdot 4+3i\cdot i" src="https://optimadomi.instructure.com/equation_images/2%255Ccdot%25204%252B2%255Ccdot%2520i%252B3i%255Ccdot%25204%252B3i%255Ccdot%2520i?scale=1" alt="LaTeX: 2\cdot 4+2\cdot i+3i\cdot 4+3i\cdot i" data-equation-content="2\cdot 4+2\cdot i+3i\cdot 4+3i\cdot i" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="8+2i+12i+3i^2" src="https://optimadomi.instructure.com/equation_images/8%252B2i%252B12i%252B3i%255E2?scale=1" alt="LaTeX: 8+2i+12i+3i^2" data-equation-content="8+2i+12i+3i^2" data-ignore-a11y-check="" loading="lazy"> - Note that <img class="equation_image" title="i\cdot i=i^2" src="https://optimadomi.instructure.com/equation_images/i%255Ccdot%2520i%253Di%255E2?scale=1" alt="LaTeX: i\cdot i=i^2" data-equation-content="i\cdot i=i^2" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="i^2=-1" src="https://optimadomi.instructure.com/equation_images/i%255E2%253D-1?scale=1" alt="LaTeX: i^2=-1" data-equation-content="i^2=-1" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Combine Like Terms
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="8+(2+12)i+3i^2" src="https://optimadomi.instructure.com/equation_images/8%252B(2%252B12)i%252B3i%255E2?scale=1" alt="LaTeX: 8+(2+12)i+3i^2" data-equation-content="8+(2+12)i+3i^2" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="8+14i+3i^2" src="https://optimadomi.instructure.com/equation_images/8%252B14i%252B3i%255E2?scale=1" alt="LaTeX: 8+14i+3i^2" data-equation-content="8+14i+3i^2" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Replace <img class="equation_image" title="i^2" src="https://optimadomi.instructure.com/equation_images/i%255E2?scale=1" alt="LaTeX: i^2" data-equation-content="i^2" data-ignore-a11y-check="" loading="lazy"> with <img class="equation_image" title="-1" src="https://optimadomi.instructure.com/equation_images/-1?scale=1" alt="LaTeX: -1" data-equation-content="-1" data-ignore-a11y-check="" loading="lazy">
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="8+14i+3(-1)" src="https://optimadomi.instructure.com/equation_images/8%252B14i%252B3(-1)?scale=1" alt="LaTeX: 8+14i+3(-1)" data-equation-content="8+14i+3(-1)" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="8+14i-3" src="https://optimadomi.instructure.com/equation_images/8%252B14i-3?scale=1" alt="LaTeX: 8+14i-3" data-equation-content="8+14i-3" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Combine like terms again to simplify
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="8-3+14i" src="https://optimadomi.instructure.com/equation_images/8-3%252B14i?scale=1" alt="LaTeX: 8-3+14i" data-equation-content="8-3+14i" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="5+14i" src="https://optimadomi.instructure.com/equation_images/5%252B14i?scale=1" alt="LaTeX: 5+14i" data-equation-content="5+14i" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Write in standard form</li>
+</ol>
+<p>Answer: <img class="equation_image" title="5+14i" src="https://optimadomi.instructure.com/equation_images/5%252B14i?scale=1" alt="LaTeX: 5+14i" data-equation-content="5+14i" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Multiply <img class="equation_image" title="(1-2i)(3+5i)" src="https://optimadomi.instructure.com/equation_images/(1-2i)(3%252B5i)?scale=1" alt="LaTeX: (1-2i)(3+5i)" data-equation-content="(1-2i)(3+5i)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ol style="list-style-type: decimal;">
+<li>Distribute each term in the first parenthesis to each term in the second one.
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="1\cdot 3+1\cdot 5i+-2i\cdot 3+-2i\cdot 5i" src="https://optimadomi.instructure.com/equation_images/1%255Ccdot%25203%252B1%255Ccdot%25205i%252B-2i%255Ccdot%25203%252B-2i%255Ccdot%25205i?scale=1" alt="LaTeX: 1\cdot 3+1\cdot 5i+-2i\cdot 3+-2i\cdot 5i" data-equation-content="1\cdot 3+1\cdot 5i+-2i\cdot 3+-2i\cdot 5i" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="3+5i-6i-10i^2" src="https://optimadomi.instructure.com/equation_images/3%252B5i-6i-10i%255E2?scale=1" alt="LaTeX: 3+5i-6i-10i^2" data-equation-content="3+5i-6i-10i^2" data-ignore-a11y-check="" loading="lazy"> - Note that <img class="equation_image" title="i\cdot i=i^2" src="https://optimadomi.instructure.com/equation_images/i%255Ccdot%2520i%253Di%255E2?scale=1" alt="LaTeX: i\cdot i=i^2" data-equation-content="i\cdot i=i^2" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="i^2=-1" src="https://optimadomi.instructure.com/equation_images/i%255E2%253D-1?scale=1" alt="LaTeX: i^2=-1" data-equation-content="i^2=-1" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Combine Like Terms
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="3+(5-6)i-10i^2" src="https://optimadomi.instructure.com/equation_images/3%252B(5-6)i-10i%255E2?scale=1" alt="LaTeX: 3+(5-6)i-10i^2" data-equation-content="3+(5-6)i-10i^2" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="3-i-10i^2" src="https://optimadomi.instructure.com/equation_images/3-i-10i%255E2?scale=1" alt="LaTeX: 3-i-10i^2" data-equation-content="3-i-10i^2" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Replace <img class="equation_image" title="i^2" src="https://optimadomi.instructure.com/equation_images/i%255E2?scale=1" alt="LaTeX: i^2" data-equation-content="i^2" data-ignore-a11y-check="" loading="lazy"> with <img class="equation_image" title="-1" src="https://optimadomi.instructure.com/equation_images/-1?scale=1" alt="LaTeX: -1" data-equation-content="-1" data-ignore-a11y-check="" loading="lazy">
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="3-i-10(-1)" src="https://optimadomi.instructure.com/equation_images/3-i-10(-1)?scale=1" alt="LaTeX: 3-i-10(-1)" data-equation-content="3-i-10(-1)" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="3-i+10" src="https://optimadomi.instructure.com/equation_images/3-i%252B10?scale=1" alt="LaTeX: 3-i+10" data-equation-content="3-i+10" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Combine like terms again to simplify
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="3+10-i" src="https://optimadomi.instructure.com/equation_images/3%252B10-i?scale=1" alt="LaTeX: 3+10-i" data-equation-content="3+10-i" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="13-i" src="https://optimadomi.instructure.com/equation_images/13-i?scale=1" alt="LaTeX: 13-i" data-equation-content="13-i" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Write in standard form</li>
+</ol>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="13-i" src="https://optimadomi.instructure.com/equation_images/13-i?scale=1" alt="LaTeX: 13-i" data-equation-content="13-i" data-ignore-a11y-check="" loading="lazy"></p>
+<p>&nbsp;</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>Dividing Complex Numbers</strong></h4>
+<p data-start="1540" data-end="1767">To divide complex numbers, multiply the numerator and denominator by the <strong data-start="1613" data-end="1626">conjugate</strong> of the denominator.</p>
+<p data-start="1540" data-end="1767">The conjugate of \(a+bi\) is \(a-bi\). This process removes the imaginary part from the denominator so you can simplify.</p>
+<h4 data-start="1769" data-end="1812"><strong data-start="1774" data-end="1812">Steps to Divide \(\Large \frac{a+bi}{c+di}\):</strong></h4>
+<ol data-start="1813" data-end="2062">
+<li data-start="1813" data-end="1882">
+<p data-start="1816" data-end="1882">Identify the conjugate of the denominator \(c+di\implies c-di\).</p>
+</li>
+<li data-start="1883" data-end="1942">
+<p data-start="1886" data-end="1942">Multiply the numerator and denominator by the conjugate.</p>
+</li>
+<li data-start="1943" data-end="2002">
+<p data-start="1946" data-end="2002">Multiply both complex expressions using the steps above.</p>
+</li>
+<li data-start="2003" data-end="2062">
+<p data-start="2006" data-end="2062">Simplify the result and write in standard form \(a+bi\).</p>
+</li>
+</ol>
+</div>
+<h4><br><span style="color: #e67e23;">Example 3</span></h4>
+<p>Divide \(\Large \frac{5+2i}{1-3i}\)</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>1. Identify the conjugate of the denominator: \(1+3i\).</p>
+<p>2. Multiply the numerator by the conjugate of the denominator.</p>
+<ul style="list-style-type: circle;">
+<li>\((5+2i)(1+3i)=5(1)+5(3i)+2i(1)+2i(3i)\)</li>
+<li>\(5+15i+2i+6i^2\)</li>
+<li>\(5+17i+6(-1)\)</li>
+<li>\(5-6+17i\)</li>
+<li>\(-1+17i\)</li>
+</ul>
+<p>3. Multiply the denominator by its conjugate.</p>
+<ul style="list-style-type: circle;">
+<li>\((1-3i)(1+3i)=1(1)+1(3i)+-3i(1)+-3i(3i)\)</li>
+<li>\(1+3i-3i-9i^2=1-9(-1)\)</li>
+<li>\(1+9\)</li>
+<li>\(10\)</li>
+</ul>
+<p>The denominator will always come out as a single integer when multiplying by the conjugate.</p>
+<p>4. Write back in fraction form. Simplify if possible.</p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> \(\Large \frac{-1+17i}{10}\) or \(-\frac{1}{10}+\frac{17}{10}i\)</p>
+<h4><span style="color: #e67e23;"><br><br>Example 4</span></h4>
+<p>Divide \(\Large \frac{4-i}{2+i}\)</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>1. Identify the conjugate of the denominator: \(2-i\).</p>
+<p>2. Multiply the numerator by the conjugate of the denominator.</p>
+<ul style="list-style-type: circle;">
+<li>\((4-i)(2-i)=4(2)+4(-i)+-i(2)+-i(-i)\)</li>
+<li>\(8-4i-2i+i^2\)</li>
+<li>\(8-6i+1(-1)\)</li>
+<li>\(8-1-6i\)</li>
+<li>\(7-6i\)</li>
+</ul>
+<p>3. Multiply the denominator by its conjugate.</p>
+<ul style="list-style-type: circle;">
+<li>\((2+i)(2-i)=2(2)+2(-i)+i(2)+i(-i)\)</li>
+<li>\(4-2i+2i-i^2=4-1(-1)\)</li>
+<li>\(4+1\)</li>
+<li>\(5\)</li>
+</ul>
+<p>The denominator will always come out as a single integer when multiplying by the conjugate.</p>
+<p>4. Write back in fraction form. Simplify if possible.</p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> \(\Large \frac{7-6i}{5}\) or \(\frac{7}{5}-\frac{6}{5}i\)</p>
+<h4><strong data-start="2767" data-end="2781"><br><br>Conclusion</strong></h4>
+<p>In this lesson, you learned how to multiply and divide complex numbers. You saw how multiplication works just like multiplying binomials, with one key difference—you replace \(i^2\) with \(-1\). For division, you learned how to use the conjugate to simplify the expression and eliminate the imaginary part in the denominator. In both operations, your final answer should always be written in standard form, \(a+bi\). With practice, you’ll become more confident working with these expressions, and these skills will help you tackle more advanced problems involving complex numbers in Algebra 2 and beyond.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p class="" data-start="960" data-end="1062">1. What happens when you multiply complex numbers, and how does the identity <img class="equation_image" title="i^2=-1" src="https://optimadomi.instructure.com/equation_images/i%255E2%253D-1?scale=1" alt="LaTeX: i^2=-1" data-equation-content="i^2=-1" data-ignore-a11y-check="" loading="lazy"> affect the result?</p>
+<p class="" data-start="1065" data-end="1121">2. Why is the conjugate used when dividing complex numbers?</p>
+<p class="" data-start="1065" data-end="1121"><span style="font-size: 1rem;">3. How are operations with complex numbers similar to and different from operations with real numbers?</span></p>
+<p class="" data-start="1065" data-end="1121"><span style="font-size: 1rem;">4. In what ways do operations with complex numbers appear in algebraic and real-world contexts?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.04b &middot; Multiplying and Dividing Complex Numbers</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

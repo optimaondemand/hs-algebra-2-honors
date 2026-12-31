@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.01b Multiply and Divide Rational Expressions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Rational Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.01b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.01b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Multiply and Divide Rational Expressions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="40" data-end="63">Common Denominator:</strong> A shared multiple of two or more denominators that allows rational expressions or fractions to be added or subtracted.</p>
+<p><strong data-start="185" data-end="201">Denominator:</strong> The part of a fraction or rational expression below the fraction bar that represents the divisor.</p>
+<p><strong data-start="302" data-end="315">Division:</strong> The mathematical operation of determining how many times one quantity is contained within another or separating a number or expression into equal parts.</p>
+<p><strong data-start="471" data-end="498">Equivalent Expressions:</strong> Expressions that have the same value for all values of the variable(s) in their domains.</p>
+<p><strong data-start="590" data-end="610">Excluded Values:</strong> Values of a variable that make a denominator equal to zero, causing the expression to be undefined.</p>
+<p><strong data-start="713" data-end="727">Factoring:</strong> The process of rewriting an expression as a product of its factors to simplify or solve.</p>
+<p><strong data-start="819" data-end="854">Least Common Denominator (LCD):</strong> The smallest expression that is a common multiple of all denominators in a set of rational expressions.</p>
+<p><strong data-start="961" data-end="974">Monomial:</strong> An algebraic expression with one term that may include numbers, variables, and exponents.</p>
+<p><strong data-start="1067" data-end="1086">Multiplication:</strong> The mathematical operation of combining equal groups or finding the product of two or more quantities.</p>
+<p><strong data-start="1192" data-end="1206">Numerator:</strong> The part of a fraction or rational expression above the fraction bar that represents the dividend.</p>
+<p><strong data-start="1308" data-end="1323">Polynomial:</strong> An algebraic expression made up of one or more terms containing variables with nonnegative integer exponents and real number coefficients.</p>
+<p><strong data-start="1465" data-end="1489">Rational Expression:</strong> A fraction in which the numerator and/or denominator are polynomials.</p>
+<p><strong data-start="1562" data-end="1577">Reciprocal:</strong> The multiplicative inverse of a number or expression, obtained by switching the numerator and denominator.</p>
+<p><strong data-start="1687" data-end="1700">Simplify:</strong> To rewrite an expression in its simplest equivalent form by reducing, factoring, or canceling common factors.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In Algebra 2, you extend your understanding of operations with numbers to algebraic expressions. When you worked with fractions, you learned that you need a common denominator to add or subtract. However, when you multiply or divide fractions, a common denominator is not necessary. The same principle applies to rational algebraic expressions, which are fractions that contain polynomials in their numerators and denominators. This lesson will show you how to multiply and divide rational expressions, simplify them correctly, and identify excluded values.</p>
+<div style="border: 3px solid #6B3FA0; background-color: #e8daf6; padding: 20px; border-radius: 8px;">
+<h4 style="color: #6b3fa0; margin-top: 0;"><strong>Review of Multiplying and Dividing Fractions</strong></h4>
+<p>When you multiply fractions, you simply multiply the numerators together and multiply the denominators together.</p>
+<p>No common denominator needed.</p>
+<p>Example: <img class="equation_image" title="\Large \frac{2}{3} \cdot \frac{4}{5} = \frac{2\cdot4}{3\cdot 5}=\frac{8}{15}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%257D%257B3%257D%2520%255Ccdot%2520%255Cfrac%257B4%257D%257B5%257D%2520%253D%2520%255Cfrac%257B2%255Ccdot4%257D%257B3%255Ccdot%25205%257D%253D%255Cfrac%257B8%257D%257B15%257D?scale=1" alt="LaTeX: \Large \frac{2}{3} \cdot \frac{4}{5} = \frac{2\cdot4}{3\cdot 5}=\frac{8}{15}" data-equation-content="\Large \frac{2}{3} \cdot \frac{4}{5} = \frac{2\cdot4}{3\cdot 5}=\frac{8}{15}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br>When you divide fractions, you multiply by the reciprocal of the second fraction. Common denominators are needed here, either.</p>
+<p>Example: <img class="equation_image" title="\Large \frac{2}{3} \div \frac{4}{5} = \frac{2}{3} \cdot \frac{5}{4} = \frac{10}{12} =\frac{5}{6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%257D%257B3%257D%2520%255Cdiv%2520%255Cfrac%257B4%257D%257B5%257D%2520%253D%2520%255Cfrac%257B2%257D%257B3%257D%2520%255Ccdot%2520%255Cfrac%257B5%257D%257B4%257D%2520%253D%2520%255Cfrac%257B10%257D%257B12%257D%2520%253D%255Cfrac%257B5%257D%257B6%257D?scale=1" alt="LaTeX: \Large \frac{2}{3} \div \frac{4}{5} = \frac{2}{3} \cdot \frac{5}{4} = \frac{10}{12} =\frac{5}{6}" data-equation-content="\Large \frac{2}{3} \div \frac{4}{5} = \frac{2}{3} \cdot \frac{5}{4} = \frac{10}{12} =\frac{5}{6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br>The same steps apply to algebraic rational expressions.</p>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Multiplying Rational Algebraic Expressions</strong></h4>
+<p data-start="3004" data-end="3042">When multiplying rational expressions:</p>
+<ol data-start="3043" data-end="3332">
+<li data-start="3043" data-end="3102">
+<p data-start="3046" data-end="3102"><strong data-start="3046" data-end="3056">Factor</strong> all numerators and denominators completely.</p>
+</li>
+<li data-start="3103" data-end="3188">
+<p data-start="3106" data-end="3188"><strong data-start="3106" data-end="3116">Cancel</strong> any common factors that appear in both a numerator and a denominator.</p>
+</li>
+<li data-start="3189" data-end="3264">
+<p data-start="3192" data-end="3264"><strong data-start="3192" data-end="3204">Multiply</strong> the remaining factors in the numerators and denominators.</p>
+</li>
+<li data-start="3265" data-end="3332">
+<p data-start="3268" data-end="3332"><strong data-start="3268" data-end="3280">Simplify</strong> the final expression and state any excluded values.</p>
+</li>
+</ol>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Find the product.</p>
+<p><img class="equation_image" title="\Large \frac{3x}{4y} \cdot \frac{8y^2}{9x^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3x%257D%257B4y%257D%2520%255Ccdot%2520%255Cfrac%257B8y%255E2%257D%257B9x%255E2%257D?scale=1" alt="LaTeX: \Large \frac{3x}{4y} \cdot \frac{8y^2}{9x^2}" data-equation-content="\Large \frac{3x}{4y} \cdot \frac{8y^2}{9x^2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>You can begin by canceling common factors between the numerators and denominators.</p>
+<p>In the numerator of the first fraction, there is an x. We can cancel that x out with one of the x's in \(x^2\) from the denominator of the second fraction.</p>
+<p>We can also do this y.</p>
+<p>Next, we can look at the coefficients to see if there are any common factors in the numbers that we can cancel out.</p>
+<p>The 3 on top in the first numerator can cancel with a 3 in the 9 of the denominator in the second fraction.</p>
+<p>The 4 in the denominator of the first fraction can cancel with the 4 in the 8 of the numerator of the second fraction.</p>
+<p><img id="1018757" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx1Step1.png" alt="MAT11M06L01bIMGEx1Step1.png" width="130" height="156" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1018757" data-api-returntype="File" loading="lazy"></p>
+<p>This leaves us with <img class="equation_image" title="\Large \frac{1}{1}\cdot \frac{2y}{3x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B1%257D%257B1%257D%255Ccdot%2520%255Cfrac%257B2y%257D%257B3x%257D?scale=1" alt="LaTeX: \Large \frac{1}{1}\cdot \frac{2y}{3x}" data-equation-content="\Large \frac{1}{1}\cdot \frac{2y}{3x}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><img id="1018756" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx1Step2.png" alt="MAT11M06L01bIMGEx1Step2.png" width="218" height="58" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1018756" data-api-returntype="File" loading="lazy"></p>
+<p>The product of <img class="equation_image" title="\Large \frac{3x}{4y} \cdot \frac{8y^2}{9x^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3x%257D%257B4y%257D%2520%255Ccdot%2520%255Cfrac%257B8y%255E2%257D%257B9x%255E2%257D?scale=1" alt="LaTeX: \Large \frac{3x}{4y} \cdot \frac{8y^2}{9x^2}" data-equation-content="\Large \frac{3x}{4y} \cdot \frac{8y^2}{9x^2}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{2y}{3x}\) with excluded value \(x,y\neq 0\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{2y}{3x}\)</p>
+<h4><br><br><span style="color: #f6a50d;">Example 2</span></h4>
+<p>Find the product.</p>
+<p><img class="equation_image" title="\Large \frac{x+3}{x^2-9} \cdot \frac{x-3}{x+5}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B3%257D%257Bx%255E2-9%257D%2520%255Ccdot%2520%255Cfrac%257Bx-3%257D%257Bx%252B5%257D?scale=1" alt="LaTeX: \Large \frac{x+3}{x^2-9} \cdot \frac{x-3}{x+5}" data-equation-content="\Large \frac{x+3}{x^2-9} \cdot \frac{x-3}{x+5}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We begin by factoring the denominator of the first fraction to find its factors. Remember that when addition and subtraction are involved, the factor is the whole expression. Like \(x+3\) is the factor in the numerator.</p>
+<p>To cancel out factors, it must be the entire expression. You CANNOT just cancel out the x since it has something added to it.</p>
+<p>&nbsp;- We see that \(x^2-9\) can factor as \((x+3)(x-3)\).</p>
+<p><img id="1018774" style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx2Step1.png" alt="MAT11M06L01bIMGEx2Step1.png" width="147" height="121" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1018774" data-api-returntype="File" loading="lazy"></p>
+<p>This gives us some common factors \((x+3)\) and \((x-3)\) that we are able to cancel out.</p>
+<p><img id="1018775" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx2Step2.png" alt="MAT11M06L01bIMGEx2Step2.png" width="154" height="63" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1018775" data-api-returntype="File" loading="lazy"></p>
+<p>This leaves us with \(1\) for the first fraction and \(\frac{1}{x+5}\) for the second fraction.</p>
+<p><img id="1018773" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx2Step3.png" alt="MAT11M06L01bIMGEx2Step3.png" width="206" height="52" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1018773" data-api-returntype="File" loading="lazy"></p>
+<p>When we look for the excluded values, we want to be sure to use anything that once was and still is a denominator.</p>
+<p>So, we will use the factors \((x+3)\neq 0,\; (x-3)\neq 0,\; and\; (x+5)\neq 0\) to find the excluded values.</p>
+<p>The product of <img class="equation_image" title="\Large \frac{x+3}{x^2-9} \cdot \frac{x-3}{x+5}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B3%257D%257Bx%255E2-9%257D%2520%255Ccdot%2520%255Cfrac%257Bx-3%257D%257Bx%252B5%257D?scale=1" alt="LaTeX: \Large \frac{x+3}{x^2-9} \cdot \frac{x-3}{x+5}" data-equation-content="\Large \frac{x+3}{x^2-9} \cdot \frac{x-3}{x+5}" data-ignore-a11y-check="" loading="lazy"> is \(\frac{1}{x+5}\) where \(x\neq -3, 3, -5\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\frac{1}{x+5}\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Find the product.</p>
+<p><img class="equation_image" title="\Large \frac{x^2-3x-10}{x^2+3x} \cdot \frac{5x}{3x+6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-3x-10%257D%257Bx%255E2%252B3x%257D%2520%255Ccdot%2520%255Cfrac%257B5x%257D%257B3x%252B6%257D?scale=1" alt="LaTeX: \Large \frac{x^2-3x-10}{x^2+3x} \cdot \frac{5x}{3x+6}" data-equation-content="\Large \frac{x^2-3x-10}{x^2+3x} \cdot \frac{5x}{3x+6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We begin by factoring the numerator and denominator of the first fraction to find its factors. Remember that when addition and subtraction are involved, the factor is the whole expression. Like \(x+3\) is the factor in the numerator.</p>
+<ul>
+<li>We see that \(x^2-3x-10\) in the numerator can factor as \((x-5)(x+2)\).</li>
+<li>We can also take out a GCF in the denominator so that \(x^2+3x\) factors as \(x(x+3)\).</li>
+<li>In the second fraction, we see there is a GCF of 3 in the denominator we can factor out so that it factors as \(3(x+2)\)</li>
+</ul>
+<p><img id="1034691" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx3Step1.png" alt="MAT11M06L01bIMGEx3Step1.png" width="158" height="112" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1034691" data-api-returntype="File" loading="lazy"></p>
+<p>This gives us some common factors \((x+2)\) and \((x)\) that we are able to cancel out.</p>
+<p><img id="1034692" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx3Step2.png" alt="MAT11M06L01bIMGEx3Step2.png" width="162" height="55" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1034692" data-api-returntype="File" loading="lazy"></p>
+<p>This leaves us with \(\frac{x-5}{x+3}\) for the first fraction and \(\frac{5}{3}\) for the second fraction. We will multiply together what is left in the numerators and denominators of the two fractions.</p>
+<p><img id="1034693" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01bIMGEx3Step3.png" alt="MAT11M06L01bIMGEx3Step3.png" width="217" height="55" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1034693" data-api-returntype="File" loading="lazy"></p>
+<p>When we look for the excluded values, we want to be sure to use anything that was and still is a denominator.</p>
+<p>So, we will use the factors \((x)\neq 0,\; (x+3)\neq 0,\; and\; (x+2)\neq 0\) to find the excluded values.</p>
+<p>The product of <img class="equation_image" title="\Large \frac{x^2-3x-10}{x^2+3x} \cdot \frac{5x}{3x+6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-3x-10%257D%257Bx%255E2%252B3x%257D%2520%255Ccdot%2520%255Cfrac%257B5x%257D%257B3x%252B6%257D?scale=1" alt="LaTeX: \Large \frac{x^2-3x-10}{x^2+3x} \cdot \frac{5x}{3x+6}" data-equation-content="\Large \frac{x^2-3x-10}{x^2+3x} \cdot \frac{5x}{3x+6}" data-ignore-a11y-check="" loading="lazy"> is&nbsp;\(\frac{5x-25}{3x+9}\) where \(x\neq 0,-3,-2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\frac{5x-25}{3x+9}\)</p>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Dividing Rational Algebraic Expressions</strong></h4>
+<p data-start="4651" data-end="4686">When dividing rational expressions:</p>
+<ol data-start="4687" data-end="4945">
+<li data-start="4687" data-end="4776">
+<p data-start="4690" data-end="4776"><strong data-start="4690" data-end="4714">Rewrite the division</strong> as multiplication by the reciprocal of the second fraction.</p>
+</li>
+</ol>
+<ul>
+<li style="list-style-type: none;">
+<ul style="list-style-type: circle;">
+<li>Keep the first fraction as is.</li>
+<li>Change division to multiplication.</li>
+<li>Flip the second fraction to its reciprocal.</li>
+</ul>
+</li>
+</ul>
+<ol data-start="4687" data-end="4945">
+<li style="list-style-type: none;"></li>
+<li data-start="4777" data-end="4825">
+<p data-start="4780" data-end="4825"><strong data-start="4780" data-end="4790">Factor</strong> all numerators and denominators.</p>
+</li>
+<li data-start="4826" data-end="4861">
+<p data-start="4829" data-end="4861"><strong data-start="4829" data-end="4839">Cancel</strong> any common factors.</p>
+</li>
+<li data-start="4862" data-end="4911">
+<p data-start="4865" data-end="4911"><strong data-start="4865" data-end="4877">Multiply</strong> remaining factors and simplify.</p>
+</li>
+<li data-start="4912" data-end="4945">
+<p data-start="4915" data-end="4945"><strong data-start="4915" data-end="4924">State</strong> all excluded values.</p>
+</li>
+</ol>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Find the quotient.</p>
+<p><img class="equation_image" title="\Large \frac{6x^2y}{9y^2} \div \frac{2x}{3y}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B6x%255E2y%257D%257B9y%255E2%257D%2520%255Cdiv%2520%255Cfrac%257B2x%257D%257B3y%257D?scale=1" alt="LaTeX: \Large \frac{6x^2y}{9y^2} \div \frac{2x}{3y}" data-equation-content="\Large \frac{6x^2y}{9y^2} \div \frac{2x}{3y}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We begin by rewriting the problem as the multiplication of the reciprocal.</p>
+<p><img class="equation_image" title="\Large \frac{6x^2y}{9y^2} \cdot \frac{3y}{2x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B6x%255E2y%257D%257B9y%255E2%257D%2520%255Ccdot%2520%255Cfrac%257B3y%257D%257B2x%257D?scale=1" alt="LaTeX: \Large \frac{6x^2y}{9y^2} \cdot \frac{3y}{2x}" data-equation-content="\Large \frac{6x^2y}{9y^2} \cdot \frac{3y}{2x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Next, we look for factors in the numerator and denominator of the first fraction that we can cancel with factors in the second fraction. Since there is no addition or subtraction, we just look for common factors.</p>
+<p>- First, we see what we can cancel top to bottom. In the first fraction, we can cancel out a \(3\) from \(6\) and \(9\), as well as a \(y\) from \(y\) and \(y^2\).</p>
+<p><img class="equation_image" title="\Large \frac{2x^2}{3y} \cdot \frac{3y}{2x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%255E2%257D%257B3y%257D%2520%255Ccdot%2520%255Cfrac%257B3y%257D%257B2x%257D?scale=1" alt="LaTeX: \Large \frac{2x^2}{3y} \cdot \frac{3y}{2x}" data-equation-content="\Large \frac{2x^2}{3y} \cdot \frac{3y}{2x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we can see what we can cancel crosswise. The numerator of the first fraction and the denominator of the second have a \(2x\) in common that can be canceled. The denominator of the first fraction and the numerator of the second fraction have a \(3y\) that can be canceled.</p>
+<p><img class="equation_image" title="\Large \frac{x}{1} \cdot \frac{1}{1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%257D%257B1%257D%2520%255Ccdot%2520%255Cfrac%257B1%257D%257B1%257D?scale=1" alt="LaTeX: \Large \frac{x}{1} \cdot \frac{1}{1}" data-equation-content="\Large \frac{x}{1} \cdot \frac{1}{1}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>This leaves us with \(\frac{x}{1}\) for the first fraction and \(\frac{1}{1}\) for the second fraction.</p>
+<p>\(\frac{x}{1} \cdot \frac{1}{1}=x\)</p>
+<p>When we look for the excluded values, we want to be sure to use anything that was and still is a denominator.</p>
+<p>So, we will use the factors \((x)\neq 0,\; and\; (y)\neq 0\) to find the excluded values.</p>
+<p>The quotient of <img class="equation_image" title="\Large \frac{6x^2y}{9y^2} \div \frac{2x}{3y}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B6x%255E2y%257D%257B9y%255E2%257D%2520%255Cdiv%2520%255Cfrac%257B2x%257D%257B3y%257D?scale=1" alt="LaTeX: \Large \frac{6x^2y}{9y^2} \div \frac{2x}{3y}" data-equation-content="\Large \frac{6x^2y}{9y^2} \div \frac{2x}{3y}" data-ignore-a11y-check="" loading="lazy"> is \(x\) where \(x,y\neq 0\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(x\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p>Find the quotient.</p>
+<p><img class="equation_image" title="\Large \frac{x^2-4}{x+3} \div \frac{x-2}{x^2+5x+6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-4%257D%257Bx%252B3%257D%2520%255Cdiv%2520%255Cfrac%257Bx-2%257D%257Bx%255E2%252B5x%252B6%257D?scale=1" alt="LaTeX: \Large \frac{x^2-4}{x+3} \div \frac{x-2}{x^2+5x+6}" data-equation-content="\Large \frac{x^2-4}{x+3} \div \frac{x-2}{x^2+5x+6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We begin by rewriting the problem as the multiplication of the reciprocal.</p>
+<p><img class="equation_image" title="\Large \frac{x^2-4}{x+3} \cdot \frac{x^2+5x+6}{x-2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-4%257D%257Bx%252B3%257D%2520%255Ccdot%2520%255Cfrac%257Bx%255E2%252B5x%252B6%257D%257Bx-2%257D?scale=1" alt="LaTeX: \Large \frac{x^2-4}{x+3} \cdot \frac{x^2+5x+6}{x-2}" data-equation-content="\Large \frac{x^2-4}{x+3} \cdot \frac{x^2+5x+6}{x-2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Next, factor out quadratics and GCFs as much as possible. Like we did in multiplication, the problem will work exactly the same now.</p>
+<p><img class="equation_image" title="\Large \frac{x^2-4}{x+3} \cdot \frac{x^2+5x+6}{x-2} \\
+\Large \frac{(x+2)(x-2)}{x+3} \cdot \frac{(x+3)(x+2)}{x-2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-4%257D%257Bx%252B3%257D%2520%255Ccdot%2520%255Cfrac%257Bx%255E2%252B5x%252B6%257D%257Bx-2%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B(x%252B2)(x-2)%257D%257Bx%252B3%257D%2520%255Ccdot%2520%255Cfrac%257B(x%252B3)(x%252B2)%257D%257Bx-2%257D?scale=1" alt="LaTeX: \Large \frac{x^2-4}{x+3} \cdot \frac{x^2+5x+6}{x-2} \\
+\Large \frac{(x+2)(x-2)}{x+3} \cdot \frac{(x+3)(x+2)}{x-2}" data-equation-content="\Large \frac{x^2-4}{x+3} \cdot \frac{x^2+5x+6}{x-2} \\
+\Large \frac{(x+2)(x-2)}{x+3} \cdot \frac{(x+3)(x+2)}{x-2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we will look for common factors that we can cancel out.</p>
+<p><img class="equation_image" title="\Large \frac{(x+2)\textcolor{red}{\cancel{(x-2)}}}{\textcolor{blue}{\cancel{x+3}}} \cdot \frac{\textcolor{blue}{\cancel{(x+3)}}(x+2)}{\textcolor{red}{\cancel{x-2}}} \\
+\quad \quad\Large \frac{x+2}{1} \quad\cdot \quad \frac{x+2}{1} " src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B(x%252B2)%255Ctextcolor%257Bred%257D%257B%255Ccancel%257B(x-2)%257D%257D%257D%257B%255Ctextcolor%257Bblue%257D%257B%255Ccancel%257Bx%252B3%257D%257D%257D%2520%255Ccdot%2520%255Cfrac%257B%255Ctextcolor%257Bblue%257D%257B%255Ccancel%257B(x%252B3)%257D%257D(x%252B2)%257D%257B%255Ctextcolor%257Bred%257D%257B%255Ccancel%257Bx-2%257D%257D%257D%2520%255C%255C%250A%255Cquad%2520%255Cquad%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257B1%257D%2520%255Cquad%255Ccdot%2520%255Cquad%2520%255Cfrac%257Bx%252B2%257D%257B1%257D%2520?scale=1" alt="LaTeX: \Large \frac{(x+2)\textcolor{red}{\cancel{(x-2)}}}{\textcolor{blue}{\cancel{x+3}}} \cdot \frac{\textcolor{blue}{\cancel{(x+3)}}(x+2)}{\textcolor{red}{\cancel{x-2}}} \\
+\quad \quad\Large \frac{x+2}{1} \quad\cdot \quad \frac{x+2}{1} " data-equation-content="\Large \frac{(x+2)\textcolor{red}{\cancel{(x-2)}}}{\textcolor{blue}{\cancel{x+3}}} \cdot \frac{\textcolor{blue}{\cancel{(x+3)}}(x+2)}{\textcolor{red}{\cancel{x-2}}} \\
+\quad \quad\Large \frac{x+2}{1} \quad\cdot \quad \frac{x+2}{1} " data-ignore-a11y-check="" loading="lazy"></p>
+<p>Then we can multiply what is left. You can leave it as \((x+2)(x+2)\) or you can multiply it out to get \(x^2+4x+4\). Either answer is acceptable.</p>
+<p>\((x+2)(x+2)\)</p>
+<p>When we look for the excluded values, we want to be sure to use anything that was and still is a denominator.</p>
+<p>So, we will use the factors \((x+3)\neq 0,\; (x+2) \neq 0,\; and\; (x-2)\neq 0\) to find the excluded values.</p>
+<p>The quotient of <img class="equation_image" title="\Large \frac{x^2-4}{x+3} \div \frac{x-2}{x^2+5x+6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-4%257D%257Bx%252B3%257D%2520%255Cdiv%2520%255Cfrac%257Bx-2%257D%257Bx%255E2%252B5x%252B6%257D?scale=1" alt="LaTeX: \Large \frac{x^2-4}{x+3} \div \frac{x-2}{x^2+5x+6}" data-equation-content="\Large \frac{x^2-4}{x+3} \div \frac{x-2}{x^2+5x+6}" data-ignore-a11y-check="" loading="lazy"> is \((x+2)(x+2)\) where \(x\neq -3, -2, 2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \((x+2)(x+2)\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Find the quotient.</p>
+<p><img class="equation_image" title="\Large \frac{x^2+4x+3}{3x} \div \frac{x+3}{9}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2%252B4x%252B3%257D%257B3x%257D%2520%255Cdiv%2520%255Cfrac%257Bx%252B3%257D%257B9%257D?scale=1" alt="LaTeX: \Large \frac{x^2+4x+3}{3x} \div \frac{x+3}{9}" data-equation-content="\Large \frac{x^2+4x+3}{3x} \div \frac{x+3}{9}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We begin by rewriting the problem as the multiplication of the reciprocal.</p>
+<p><img class="equation_image" title="\Large \frac{x^2+4x+3}{3x} \cdot \frac{9}{x+3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2%252B4x%252B3%257D%257B3x%257D%2520%255Ccdot%2520%255Cfrac%257B9%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: \Large \frac{x^2+4x+3}{3x} \cdot \frac{9}{x+3}" data-equation-content="\Large \frac{x^2+4x+3}{3x} \cdot \frac{9}{x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Next, factor out quadratics and GCFs as much as possible. Like we did in multiplication, the problem will work exactly the same now.</p>
+<p><img class="equation_image" title="\Large \frac{x^2+4x+3}{3x} \cdot \frac{9}{x+3} \\
+\Large \frac{(x+3)(x+1)}{3x} \cdot \frac{3\cdot 3}{x+3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2%252B4x%252B3%257D%257B3x%257D%2520%255Ccdot%2520%255Cfrac%257B9%257D%257Bx%252B3%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B(x%252B3)(x%252B1)%257D%257B3x%257D%2520%255Ccdot%2520%255Cfrac%257B3%255Ccdot%25203%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: \Large \frac{x^2+4x+3}{3x} \cdot \frac{9}{x+3} \\
+\Large \frac{(x+3)(x+1)}{3x} \cdot \frac{3\cdot 3}{x+3}" data-equation-content="\Large \frac{x^2+4x+3}{3x} \cdot \frac{9}{x+3} \\
+\Large \frac{(x+3)(x+1)}{3x} \cdot \frac{3\cdot 3}{x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we will look for common factors that we can cancel out.</p>
+<p><img class="equation_image" title="\Large \frac{(x+1)\textcolor{red}{\cancel{(x+3)}}}{\textcolor{blue}{\cancel{3}}x} \cdot \frac{\textcolor{blue}{\cancel{3}}\cdot 3}{\textcolor{red}{\cancel{x+3}}} \\
+\quad \quad\Large \frac{x+1}{x} \quad\cdot \quad \frac{3}{1} " src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B(x%252B1)%255Ctextcolor%257Bred%257D%257B%255Ccancel%257B(x%252B3)%257D%257D%257D%257B%255Ctextcolor%257Bblue%257D%257B%255Ccancel%257B3%257D%257Dx%257D%2520%255Ccdot%2520%255Cfrac%257B%255Ctextcolor%257Bblue%257D%257B%255Ccancel%257B3%257D%257D%255Ccdot%25203%257D%257B%255Ctextcolor%257Bred%257D%257B%255Ccancel%257Bx%252B3%257D%257D%257D%2520%255C%255C%250A%255Cquad%2520%255Cquad%255CLarge%2520%255Cfrac%257Bx%252B1%257D%257Bx%257D%2520%255Cquad%255Ccdot%2520%255Cquad%2520%255Cfrac%257B3%257D%257B1%257D%2520?scale=1" alt="LaTeX: \Large \frac{(x+1)\textcolor{red}{\cancel{(x+3)}}}{\textcolor{blue}{\cancel{3}}x} \cdot \frac{\textcolor{blue}{\cancel{3}}\cdot 3}{\textcolor{red}{\cancel{x+3}}} \\
+\quad \quad\Large \frac{x+1}{x} \quad\cdot \quad \frac{3}{1} " data-equation-content="\Large \frac{(x+1)\textcolor{red}{\cancel{(x+3)}}}{\textcolor{blue}{\cancel{3}}x} \cdot \frac{\textcolor{blue}{\cancel{3}}\cdot 3}{\textcolor{red}{\cancel{x+3}}} \\
+\quad \quad\Large \frac{x+1}{x} \quad\cdot \quad \frac{3}{1} " data-ignore-a11y-check="" loading="lazy"></p>
+<p>Then we can multiply what is left. You can leave it as \(\Large \frac{(x+1)\cdot 3}{x\cdot 1}\) or you can multiply it out. Either answer is acceptable.</p>
+<p>\(\Large \frac{3(x+1)}{x}\)</p>
+<p>When we look for the excluded values, we want to be sure to use anything that was and still is a denominator.</p>
+<p>So, we will use the factors \((3x)\neq 0,\; and\; (x+3)\neq 0\) to find the excluded values.</p>
+<p>The quotient of <img class="equation_image" title="\Large \frac{x^2+4x+3}{3x} \div \frac{x+3}{9}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2%252B4x%252B3%257D%257B3x%257D%2520%255Cdiv%2520%255Cfrac%257Bx%252B3%257D%257B9%257D?scale=1" alt="LaTeX: \Large \frac{x^2+4x+3}{3x} \div \frac{x+3}{9}" data-equation-content="\Large \frac{x^2+4x+3}{3x} \div \frac{x+3}{9}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{3(x+1)}{x}\) where \(x\neq 0,-3\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{3(x+1)}{x}\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 4</span></h4>
+<p>Find the quotient.</p>
+<p><img class="equation_image" title="\Large \frac{x+2}{x^2+3x+2} \div \frac{x-1}{x^2-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx%255E2%252B3x%252B2%257D%2520%255Cdiv%2520%255Cfrac%257Bx-1%257D%257Bx%255E2-1%257D?scale=1" alt="LaTeX: \Large \frac{x+2}{x^2+3x+2} \div \frac{x-1}{x^2-1}" data-equation-content="\Large \frac{x+2}{x^2+3x+2} \div \frac{x-1}{x^2-1}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We begin by rewriting the problem as the multiplication of the reciprocal.</p>
+<p><img class="equation_image" title="\Large \frac{x+2}{x^2+3x+2} \cdot \frac{x^2-1}{x-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx%255E2%252B3x%252B2%257D%2520%255Ccdot%2520%255Cfrac%257Bx%255E2-1%257D%257Bx-1%257D?scale=1" alt="LaTeX: \Large \frac{x+2}{x^2+3x+2} \cdot \frac{x^2-1}{x-1}" data-equation-content="\Large \frac{x+2}{x^2+3x+2} \cdot \frac{x^2-1}{x-1}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Next, factor out quadratics and GCFs as much as possible. Like we did in multiplication, the problem will work exactly the same now.</p>
+<p><img class="equation_image" title="\Large \frac{x+2}{x^2+3x+2} \cdot \frac{x^2-1}{x-1} \\
+\Large \frac{x+2}{(x+2)(x+1)} \cdot \frac{(x+1)(x-1)}{x-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx%255E2%252B3x%252B2%257D%2520%255Ccdot%2520%255Cfrac%257Bx%255E2-1%257D%257Bx-1%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257B(x%252B2)(x%252B1)%257D%2520%255Ccdot%2520%255Cfrac%257B(x%252B1)(x-1)%257D%257Bx-1%257D?scale=1" alt="LaTeX: \Large \frac{x+2}{x^2+3x+2} \cdot \frac{x^2-1}{x-1} \\
+\Large \frac{x+2}{(x+2)(x+1)} \cdot \frac{(x+1)(x-1)}{x-1}" data-equation-content="\Large \frac{x+2}{x^2+3x+2} \cdot \frac{x^2-1}{x-1} \\
+\Large \frac{x+2}{(x+2)(x+1)} \cdot \frac{(x+1)(x-1)}{x-1}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we will look for common factors that we can cancel out.</p>
+<p><img class="equation_image" title="\Large \frac{\textcolor{red}{\cancel{x+2}}}{\textcolor{red}{\cancel{(x+2)}}\textcolor{blue}{\cancel{(x+1)}}} \cdot \frac{\textcolor{blue}{\cancel{(x+1)}}\textcolor{green}{\cancel{(x-1)}}}{\textcolor{green}{\cancel{x-1}}} \\
+\space \\
+1 \cdot 1" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B%255Ctextcolor%257Bred%257D%257B%255Ccancel%257Bx%252B2%257D%257D%257D%257B%255Ctextcolor%257Bred%257D%257B%255Ccancel%257B(x%252B2)%257D%257D%255Ctextcolor%257Bblue%257D%257B%255Ccancel%257B(x%252B1)%257D%257D%257D%2520%255Ccdot%2520%255Cfrac%257B%255Ctextcolor%257Bblue%257D%257B%255Ccancel%257B(x%252B1)%257D%257D%255Ctextcolor%257Bgreen%257D%257B%255Ccancel%257B(x-1)%257D%257D%257D%257B%255Ctextcolor%257Bgreen%257D%257B%255Ccancel%257Bx-1%257D%257D%257D%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A1%2520%255Ccdot%25201?scale=1" alt="LaTeX: \Large \frac{\textcolor{red}{\cancel{x+2}}}{\textcolor{red}{\cancel{(x+2)}}\textcolor{blue}{\cancel{(x+1)}}} \cdot \frac{\textcolor{blue}{\cancel{(x+1)}}\textcolor{green}{\cancel{(x-1)}}}{\textcolor{green}{\cancel{x-1}}} \\
+\space \\
+1 \cdot 1" data-equation-content="\Large \frac{\textcolor{red}{\cancel{x+2}}}{\textcolor{red}{\cancel{(x+2)}}\textcolor{blue}{\cancel{(x+1)}}} \cdot \frac{\textcolor{blue}{\cancel{(x+1)}}\textcolor{green}{\cancel{(x-1)}}}{\textcolor{green}{\cancel{x-1}}} \\
+\space \\
+1 \cdot 1" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Then we can multiply what is left.</p>
+<p>\(1\cdot 1 = 1\)</p>
+<p>When we look for the excluded values, we want to be sure to use anything that was and still is a denominator.</p>
+<p>So, we will use the factors \((x+2)\neq 0,\; (x+1)\neq 0,\; and\; (x-1)\neq 0\) to find the excluded values.</p>
+<p>The quotient of <img class="equation_image" title="\Large \frac{x+2}{x^2+3x+2} \div \frac{x-1}{x^2-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx%255E2%252B3x%252B2%257D%2520%255Cdiv%2520%255Cfrac%257Bx-1%257D%257Bx%255E2-1%257D?scale=1" alt="LaTeX: \Large \frac{x+2}{x^2+3x+2} \div \frac{x-1}{x^2-1}" data-equation-content="\Large \frac{x+2}{x^2+3x+2} \div \frac{x-1}{x^2-1}" data-ignore-a11y-check="" loading="lazy"> is \(1\) where \(x\neq -2,-1,1\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(1\)</p>
+<h4 data-start="6289" data-end="6307"><strong data-start="6293" data-end="6307"><br><br>Conclusion</strong></h4>
+<p data-start="6308" data-end="6903" data-is-last-node="" data-is-only-node="">Multiplying and dividing rational algebraic expressions follow the same procedures as multiplying and dividing fractions with numbers. You do <strong data-start="6450" data-end="6457">not</strong> need common denominators for these operations. The key steps are <strong data-start="6523" data-end="6536">factoring</strong>, <strong data-start="6538" data-end="6566">canceling common factors</strong>, and <strong data-start="6572" data-end="6609">multiplying or taking reciprocals</strong> as needed. Always simplify your final answer and clearly state any <strong data-start="6677" data-end="6696">excluded values</strong> — the values of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">x</span></span></span></span> that make any denominator equal to zero. Mastering these skills prepares you to handle more complex rational equations and real-world applications involving ratios and rates of change.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="3104" data-end="3210">1. How do the rules for multiplying and dividing rational numbers extend to rational algebraic expressions?</p>
+<p data-start="3104" data-end="3210"><span style="font-size: 1rem;">2. Why must you factor before multiplying or dividing rational expressions?</span></p>
+<p data-start="3104" data-end="3210"><span style="font-size: 1rem;">3. How does taking the reciprocal help when dividing rational expressions?</span></p>
+<p data-start="3104" data-end="3210"><span style="font-size: 1rem;">4. Why is identifying excluded values necessary before simplifying?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.01b &middot; Multiply and Divide Rational Expressions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.03 Points of Discontinuity</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Rational Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Points of Discontinuity</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p data-start="2210" data-end="2343"><strong data-start="2210" data-end="2233">Continuous Function:</strong>&nbsp;A function that has no breaks, jumps, or holes in its graph; it can be drawn without lifting your pencil.</p>
+<p data-start="2346" data-end="2459"><strong data-start="2346" data-end="2361">Denominator:</strong>&nbsp;The part of a fraction or rational expression below the fraction bar that indicates division.</p>
+<p data-start="2462" data-end="2610"><strong data-start="2462" data-end="2479">Discontinuity:</strong>&nbsp;A point or value where a function is not continuous, often occurring where the denominator of a rational function equals zero.</p>
+<p data-start="2613" data-end="2708"><strong data-start="2613" data-end="2623">Domain:</strong>&nbsp;The set of all possible input values (x-values) for which a function is defined.</p>
+<p data-start="2711" data-end="2864"><strong data-start="2711" data-end="2729">Excluded Value:</strong>&nbsp;Any value of the variable that makes the denominator of a rational expression equal to zero, causing the function to be undefined.</p>
+<p data-start="2867" data-end="2983"><strong data-start="2867" data-end="2880">Numerator:</strong>&nbsp;The part of a fraction or rational expression above the fraction bar that represents the dividend.</p>
+<p data-start="2986" data-end="3136"><strong data-start="2986" data-end="3012">Point of Discontinuity:</strong>&nbsp;A specific x-value where a function is not defined due to the denominator being zero; corresponds to an excluded value.</p>
+<p data-start="3139" data-end="3228"><strong data-start="3139" data-end="3160">Rational Function:</strong>&nbsp;A function that can be written as the ratio of two polynomials.</p>
+<p data-start="3231" data-end="3329"><strong data-start="3231" data-end="3244">Undefined:</strong>&nbsp;Describes an expression that has no value, such as when division by zero occurs.</p>
+<p data-start="3332" data-end="3415"><strong data-start="3332" data-end="3344">Variable:</strong>&nbsp;A symbol, usually a letter, used to represent one or more numbers.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p data-start="327" data-end="712">In Algebra 2, rational functions are an important class of functions that involve fractions with variables in the denominator. Just like how division by zero is undefined for numbers, rational functions also become <strong data-start="542" data-end="555">undefined</strong> when the denominator equals zero. These undefined points are known as <strong data-start="626" data-end="653">points of discontinuity</strong>—places where the function “breaks” or is not continuous.</p>
+<p data-start="714" data-end="1132">In this lesson, you will learn what points of discontinuity are, how they are connected to <strong data-start="805" data-end="824">excluded values</strong>, and how to find those excluded values from the equation of a rational function. You will also explore what these points mean for the <strong data-start="959" data-end="973">continuity</strong> and <strong data-start="978" data-end="988">domain</strong> of the function. This lesson focuses only on identifying where the discontinuities occur, not yet on classifying them as holes or asymptotes.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>What is a Rational Function?</strong></h4>
+<p data-start="1177" data-end="1249">A <strong data-start="1179" data-end="1200">rational function</strong> is a function that can be written in the form:</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><span style="font-family: 'Balsamiq Sans', 'Lato Extended', Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 1rem;"><span class="base" style="font-size: 1rem;"><span class="mord"><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist-s"><img class="equation_image" title="f(x)=\Large \frac{P(x)}{Q(x)}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257BP(x)%257D%257BQ(x)%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{P(x)}{Q(x)}" data-equation-content="f(x)=\Large \frac{P(x)}{Q(x)}" data-ignore-a11y-check="" loading="lazy"></span></span></span></span></span></span></span></span></span></span></p>
+<p data-start="1281" data-end="1356">where both \(P(x)\) and \(Q(x)\) are polynomials, and \(Q(x)\neq 0\).</p>
+<p data-start="1358" data-end="1601">The <strong data-start="1362" data-end="1377">denominator</strong>, \(Q(x)\), cannot be equal to zero because dividing by zero is undefined. Wherever the denominator equals zero, the function does not exist.</p>
+<p data-start="1358" data-end="1601">These x-values cause <strong data-start="1542" data-end="1552">breaks</strong> in the graph called <strong data-start="1573" data-end="1600">points of discontinuity</strong>.</p>
+</div>
+<p data-start="714" data-end="1132">&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>What Are Points of Discontinuity?</strong></h4>
+<p data-start="1651" data-end="1782">A <strong data-start="1653" data-end="1679">point of discontinuity</strong> is an x-value where the rational function is <strong data-start="1725" data-end="1743">not continuous</strong> because the denominator equals zero.</p>
+<p data-start="1784" data-end="1803">In simpler terms:</p>
+<ul data-start="1804" data-end="1986">
+<li data-start="1804" data-end="1889">
+<p data-start="1806" data-end="1889">The function’s value “jumps,” “breaks,” or becomes <strong data-start="1857" data-end="1870">undefined</strong> at that x-value.</p>
+</li>
+<li data-start="1890" data-end="1986">
+<p data-start="1892" data-end="1986">These values are also known as <strong data-start="1923" data-end="1942">excluded values</strong>, since they are excluded from the domain.</p>
+</li>
+</ul>
+<p data-start="1988" data-end="2189">At this stage, we are identifying <strong data-start="2022" data-end="2031">where</strong> these discontinuities occur, not what type they are. Later, you will learn that these discontinuities can appear as <strong data-start="2148" data-end="2157">holes</strong> or <strong data-start="2161" data-end="2175">asymptotes</strong> on a graph.</p>
+<h4 data-start="2196" data-end="2245"><strong data-start="2200" data-end="2245"><br><br>Steps to Identify Points of Discontinuity</strong></h4>
+<ol data-start="2247" data-end="2553">
+<li data-start="2247" data-end="2339">
+<p data-start="2250" data-end="2339"><strong data-start="2250" data-end="2288">Set the denominator equal to zero.</strong><br data-start="2288" data-end="2291">This finds where the function is undefined.</p>
+</li>
+<li data-start="2341" data-end="2451">
+<p data-start="2344" data-end="2451"><strong data-start="2344" data-end="2360">Solve for x.</strong><br data-start="2360" data-end="2363">The solutions are the <strong data-start="2388" data-end="2407">excluded values</strong> and mark the <strong data-start="2421" data-end="2448">points of discontinuity</strong>.</p>
+</li>
+<li data-start="2453" data-end="2553">
+<p data-start="2456" data-end="2553"><strong data-start="2456" data-end="2477">State the domain.</strong><br data-start="2477" data-end="2480">The domain includes all real numbers <strong data-start="2520" data-end="2530">except</strong> the excluded values.<br><img class="equation_image" title="x\in\mathbb{R}" src="https://optimadomi.instructure.com/equation_images/x%255Cin%255Cmathbb%257BR%257D?scale=1" alt="LaTeX: x\in\mathbb{R}" data-equation-content="x\in\mathbb{R}" data-ignore-a11y-check="" loading="lazy"> means x is all Real Numbers<img class="equation_image" title="x\neq a" src="https://optimadomi.instructure.com/equation_images/x%255Cneq%2520a?scale=1" alt="LaTeX: x\neq a" data-equation-content="x\neq a" data-ignore-a11y-check="" loading="lazy"> means x cannot be that value</p>
+</li>
+</ol>
+</div>
+<h4 data-start="714" data-end="1132"><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Find the points of discontinuity for the given rational function.</p>
+<p>\(f(x)=\Large \frac{1}{x}\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Set the denominator equal to zero.</p>
+<p>\(x=0\)</p>
+<p>Step 2: Solve for x if necessary.</p>
+<p>\(x=0\)</p>
+<p>Step 3: Interpret the results.</p>
+<p>At \(x=0\) the function is undefined. This will make the graph discontinuous at this x-value.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Points of Discontinuity: \(x=0\)</p>
+<p>Domain:</p>
+<ul>
+<li>Interval Notation: <img class="equation_image" title="\{x|x\in\mathbb{R}, x\neq 0\}" src="https://optimadomi.instructure.com/equation_images/%255C%257Bx%257Cx%255Cin%255Cmathbb%257BR%257D%252C%2520x%255Cneq%25200%255C%257D?scale=1" alt="LaTeX: \{x|x\in\mathbb{R}, x\neq 0\}" data-equation-content="\{x|x\in\mathbb{R}, x\neq 0\}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Set Notation: <img class="equation_image" title="(-\infty , 0)\cup (0, \infty)" src="https://optimadomi.instructure.com/equation_images/(-%255Cinfty%2520%252C%25200)%255Ccup%2520(0%252C%2520%255Cinfty)?scale=1" alt="LaTeX: (-\infty , 0)\cup (0, \infty)" data-equation-content="(-\infty , 0)\cup (0, \infty)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<h4 data-start="714" data-end="1132"><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p>Find the points of discontinuity for the given rational function.</p>
+<p>\(f(x)=\Large \frac{5}{x-4}\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Set the denominator equal to zero.</p>
+<p>\(x-4=0\)</p>
+<p>Step 2: Solve for x if necessary.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x-4=0 \\
+\phantom{x}+4\; +4 \\
+\hline
+x=4\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-4%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B4%255C%253B%2520%252B4%2520%255C%255C%250A%255Chline%250Ax%253D4%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-4=0 \\
+\phantom{x}+4\; +4 \\
+\hline
+x=4\end{array}" data-equation-content="\begin{array}
+&amp;x-4=0 \\
+\phantom{x}+4\; +4 \\
+\hline
+x=4\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Interpret the results.</p>
+<p>At \(x=4\) the function is undefined. This will make the graph discontinuous at this x-value.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Points of Discontinuity: \(x=4\)</p>
+<p>Domain:</p>
+<ul>
+<li>Interval Notation: <img class="equation_image" title="\{x|x\in\mathbb{R}, x\neq 4\}" src="https://optimadomi.instructure.com/equation_images/%255C%257Bx%257Cx%255Cin%255Cmathbb%257BR%257D%252C%2520x%255Cneq%25204%255C%257D?scale=1" alt="LaTeX: \{x|x\in\mathbb{R}, x\neq 4\}" data-equation-content="\{x|x\in\mathbb{R}, x\neq 4\}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Set Notation: <img class="equation_image" title="(-\infty , 4)\cup (4, \infty)" src="https://optimadomi.instructure.com/equation_images/(-%255Cinfty%2520%252C%25204)%255Ccup%2520(4%252C%2520%255Cinfty)?scale=1" alt="LaTeX: (-\infty , 4)\cup (4, \infty)" data-equation-content="(-\infty , 4)\cup (4, \infty)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<h4 data-start="714" data-end="1132"><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Find the points of discontinuity for the given rational function.</p>
+<p>\(f(x)=\Large \frac{x-9}{x^2-36}\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Set the denominator equal to zero.</p>
+<p>\(x^2-36=0\)</p>
+<p>Step 2: Solve for x if necessary.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x^2-36=0 \\
+\phantom{x}+36\; +36 \\
+\hline
+x^2=36 \\
+\sqrt{x^2}=\sqrt{36} \\
+x=\pm 6 \\
+x=-6, 6
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-36%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B36%255C%253B%2520%252B36%2520%255C%255C%250A%255Chline%250Ax%255E2%253D36%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B36%257D%2520%255C%255C%250Ax%253D%255Cpm%25206%2520%255C%255C%250Ax%253D-6%252C%25206%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-36=0 \\
+\phantom{x}+36\; +36 \\
+\hline
+x^2=36 \\
+\sqrt{x^2}=\sqrt{36} \\
+x=\pm 6 \\
+x=-6, 6
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-36=0 \\
+\phantom{x}+36\; +36 \\
+\hline
+x^2=36 \\
+\sqrt{x^2}=\sqrt{36} \\
+x=\pm 6 \\
+x=-6, 6
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Interpret the results.</p>
+<p>At \(x=-6,6\) the function is undefined. This will make the graph discontinuous at this x-value.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Points of Discontinuity: \(x=-6,6\)</p>
+<p>Domain:</p>
+<ul>
+<li>Interval Notation: <img class="equation_image" title="\{x|x\in\mathbb{R}, x\neq -6,6\}" src="https://optimadomi.instructure.com/equation_images/%255C%257Bx%257Cx%255Cin%255Cmathbb%257BR%257D%252C%2520x%255Cneq%2520-6%252C6%255C%257D?scale=1" alt="LaTeX: \{x|x\in\mathbb{R}, x\neq -6,6\}" data-equation-content="\{x|x\in\mathbb{R}, x\neq -6,6\}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Set Notation: <img class="equation_image" title="(-\infty , -6)\cup (-6, 6)\cup (6, \infty)" src="https://optimadomi.instructure.com/equation_images/(-%255Cinfty%2520%252C%2520-6)%255Ccup%2520(-6%252C%25206)%255Ccup%2520(6%252C%2520%255Cinfty)?scale=1" alt="LaTeX: (-\infty , -6)\cup (-6, 6)\cup (6, \infty)" data-equation-content="(-\infty , -6)\cup (-6, 6)\cup (6, \infty)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<h4 data-start="714" data-end="1132"><span style="color: #f6a50d;"><br><br>Example 4</span></h4>
+<p>Find the points of discontinuity for the given rational function.</p>
+<p>\(f(x)=\Large \frac{x^2-1}{x^2-x-6}\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Set the denominator equal to zero.</p>
+<p>\(x^2-x-6=0\)</p>
+<p>Step 2: Solve for x if necessary.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x^2-x-6=0 \\
+\textcolor{blue}{-3\cdot2=-6\; and\; -3+2=-1} \\
+(x-3)(x+2)=0 \\
+x-3=0\; and\; x+2=0 \\
+\;\;+3\;\;\;+3\; and\; \;\;-2\;\;-2 \\
+\hline
+x=3\quad\quad and\quad x=-2 \\
+x=-2,3
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-x-6%253D0%2520%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B-3%255Ccdot2%253D-6%255C%253B%2520and%255C%253B%2520-3%252B2%253D-1%257D%2520%255C%255C%250A(x-3)(x%252B2)%253D0%2520%255C%255C%250Ax-3%253D0%255C%253B%2520and%255C%253B%2520x%252B2%253D0%2520%255C%255C%250A%255C%253B%255C%253B%252B3%255C%253B%255C%253B%255C%253B%252B3%255C%253B%2520and%255C%253B%2520%255C%253B%255C%253B-2%255C%253B%255C%253B-2%2520%255C%255C%250A%255Chline%250Ax%253D3%255Cquad%255Cquad%2520and%255Cquad%2520x%253D-2%2520%255C%255C%250Ax%253D-2%252C3%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-x-6=0 \\
+\textcolor{blue}{-3\cdot2=-6\; and\; -3+2=-1} \\
+(x-3)(x+2)=0 \\
+x-3=0\; and\; x+2=0 \\
+\;\;+3\;\;\;+3\; and\; \;\;-2\;\;-2 \\
+\hline
+x=3\quad\quad and\quad x=-2 \\
+x=-2,3
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-x-6=0 \\
+\textcolor{blue}{-3\cdot2=-6\; and\; -3+2=-1} \\
+(x-3)(x+2)=0 \\
+x-3=0\; and\; x+2=0 \\
+\;\;+3\;\;\;+3\; and\; \;\;-2\;\;-2 \\
+\hline
+x=3\quad\quad and\quad x=-2 \\
+x=-2,3
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Interpret the results. Be sure to write the values in numerical order.</p>
+<p>At \(x=-2,3\) the function is undefined. This will make the graph discontinuous at this x-value.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Points of Discontinuity: \(x=-2,3\)</p>
+<p>Domain:</p>
+<ul>
+<li>Interval Notation: <img class="equation_image" title="\{x|x\in\mathbb{R}, x\neq -2,3\}" src="https://optimadomi.instructure.com/equation_images/%255C%257Bx%257Cx%255Cin%255Cmathbb%257BR%257D%252C%2520x%255Cneq%2520-2%252C3%255C%257D?scale=1" alt="LaTeX: \{x|x\in\mathbb{R}, x\neq -2,3\}" data-equation-content="\{x|x\in\mathbb{R}, x\neq -2,3\}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Set Notation: <img class="equation_image" title="(-\infty , -2)\cup (-2, 3)\cup (3, \infty)" src="https://optimadomi.instructure.com/equation_images/(-%255Cinfty%2520%252C%2520-2)%255Ccup%2520(-2%252C%25203)%255Ccup%2520(3%252C%2520%255Cinfty)?scale=1" alt="LaTeX: (-\infty , -2)\cup (-2, 3)\cup (3, \infty)" data-equation-content="(-\infty , -2)\cup (-2, 3)\cup (3, \infty)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<h4 data-start="714" data-end="1132"><span style="color: #f6a50d;"><br><br>Example 5</span></h4>
+<p>Find the points of discontinuity for the given rational function.</p>
+<p>\(f(x)=\Large \frac{x^2+5x+6}{2x^2-5x-12}\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Set the denominator equal to zero.</p>
+<p>\(2x^2-5x-12=0\)</p>
+<p>Step 2: Solve for x if necessary.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;2x^2-5x-12=0 \\
+\textcolor{red}{2\cdot -12=-24} \\
+\textcolor{blue}{-8\cdot3=-24\; and\; -8+3=-5} \\
+2x^2-8x+3x-12=0 \\
+(2x^2-8x)+(3x-12)=0 \\
+2x(x-4)+3(x-4)=0 \\
+(2x+3)(x-4) =0 \\
+2x+3=0\; and\; x-4=0 \\
+x=-\frac{3}{2}\; and\; x=4 \\
+x=-\frac{3}{2},4
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25262x%255E2-5x-12%253D0%2520%255C%255C%250A%255Ctextcolor%257Bred%257D%257B2%255Ccdot%2520-12%253D-24%257D%2520%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B-8%255Ccdot3%253D-24%255C%253B%2520and%255C%253B%2520-8%252B3%253D-5%257D%2520%255C%255C%250A2x%255E2-8x%252B3x-12%253D0%2520%255C%255C%250A(2x%255E2-8x)%252B(3x-12)%253D0%2520%255C%255C%250A2x(x-4)%252B3(x-4)%253D0%2520%255C%255C%250A(2x%252B3)(x-4)%2520%253D0%2520%255C%255C%250A2x%252B3%253D0%255C%253B%2520and%255C%253B%2520x-4%253D0%2520%255C%255C%250Ax%253D-%255Cfrac%257B3%257D%257B2%257D%255C%253B%2520and%255C%253B%2520x%253D4%2520%255C%255C%250Ax%253D-%255Cfrac%257B3%257D%257B2%257D%252C4%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;2x^2-5x-12=0 \\
+\textcolor{red}{2\cdot -12=-24} \\
+\textcolor{blue}{-8\cdot3=-24\; and\; -8+3=-5} \\
+2x^2-8x+3x-12=0 \\
+(2x^2-8x)+(3x-12)=0 \\
+2x(x-4)+3(x-4)=0 \\
+(2x+3)(x-4) =0 \\
+2x+3=0\; and\; x-4=0 \\
+x=-\frac{3}{2}\; and\; x=4 \\
+x=-\frac{3}{2},4
+\end{array}" data-equation-content="\begin{array}
+&amp;2x^2-5x-12=0 \\
+\textcolor{red}{2\cdot -12=-24} \\
+\textcolor{blue}{-8\cdot3=-24\; and\; -8+3=-5} \\
+2x^2-8x+3x-12=0 \\
+(2x^2-8x)+(3x-12)=0 \\
+2x(x-4)+3(x-4)=0 \\
+(2x+3)(x-4) =0 \\
+2x+3=0\; and\; x-4=0 \\
+x=-\frac{3}{2}\; and\; x=4 \\
+x=-\frac{3}{2},4
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Interpret the results.</p>
+<p>At \(x=-\frac{3}{2},4\) the function is undefined. This will make the graph discontinuous at this x-value.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Points of Discontinuity: \(x=-\frac{3}{2},4\)</p>
+<p>Domain:</p>
+<ul>
+<li>Interval Notation: <img class="equation_image" title="\{x|x\in\mathbb{R}, x\neq -\frac{3}{2},4\}" src="https://optimadomi.instructure.com/equation_images/%255C%257Bx%257Cx%255Cin%255Cmathbb%257BR%257D%252C%2520x%255Cneq%2520-%255Cfrac%257B3%257D%257B2%257D%252C4%255C%257D?scale=1" alt="LaTeX: \{x|x\in\mathbb{R}, x\neq -\frac{3}{2},4\}" data-equation-content="\{x|x\in\mathbb{R}, x\neq -\frac{3}{2},4\}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Set Notation: <img class="equation_image" title="(-\infty , -\frac{3}{2})\cup (-\frac{3}{2}, 4)\cup (4, \infty)" src="https://optimadomi.instructure.com/equation_images/(-%255Cinfty%2520%252C%2520-%255Cfrac%257B3%257D%257B2%257D)%255Ccup%2520(-%255Cfrac%257B3%257D%257B2%257D%252C%25204)%255Ccup%2520(4%252C%2520%255Cinfty)?scale=1" alt="LaTeX: (-\infty , -\frac{3}{2})\cup (-\frac{3}{2}, 4)\cup (4, \infty)" data-equation-content="(-\infty , -\frac{3}{2})\cup (-\frac{3}{2}, 4)\cup (4, \infty)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<h4 data-start="714" data-end="1132"><span style="color: #f6a50d;"><br><br>Example 6</span></h4>
+<p>Find the points of discontinuity for the given rational function.</p>
+<p>\(f(x)=\Large \frac{x^2-16}{x^3-4x}\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Set the denominator equal to zero.</p>
+<p>\(x^3-4x=0\)</p>
+<p>Step 2: Solve for x if necessary.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x^3-4x=0 \\
+x(x^2-4)=0 \\
+x=0\; and\; x^2-4=0 \\
+\phantom{x=0\; and\;x}+4\; +4 \\
+\hline
+x=0\; and\; x^2=4 \\
+x=0\; and\; \sqrt{x^2}=\sqrt{4} \\
+x=0\; and\; x=\pm 2 \\
+x=-2,0, 2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E3-4x%253D0%2520%255C%255C%250Ax(x%255E2-4)%253D0%2520%255C%255C%250Ax%253D0%255C%253B%2520and%255C%253B%2520x%255E2-4%253D0%2520%255C%255C%250A%255Cphantom%257Bx%253D0%255C%253B%2520and%255C%253Bx%257D%252B4%255C%253B%2520%252B4%2520%255C%255C%250A%255Chline%250Ax%253D0%255C%253B%2520and%255C%253B%2520x%255E2%253D4%2520%255C%255C%250Ax%253D0%255C%253B%2520and%255C%253B%2520%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B4%257D%2520%255C%255C%250Ax%253D0%255C%253B%2520and%255C%253B%2520x%253D%255Cpm%25202%2520%255C%255C%250Ax%253D-2%252C0%252C%25202%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^3-4x=0 \\
+x(x^2-4)=0 \\
+x=0\; and\; x^2-4=0 \\
+\phantom{x=0\; and\;x}+4\; +4 \\
+\hline
+x=0\; and\; x^2=4 \\
+x=0\; and\; \sqrt{x^2}=\sqrt{4} \\
+x=0\; and\; x=\pm 2 \\
+x=-2,0, 2
+\end{array}" data-equation-content="\begin{array}
+&amp;x^3-4x=0 \\
+x(x^2-4)=0 \\
+x=0\; and\; x^2-4=0 \\
+\phantom{x=0\; and\;x}+4\; +4 \\
+\hline
+x=0\; and\; x^2=4 \\
+x=0\; and\; \sqrt{x^2}=\sqrt{4} \\
+x=0\; and\; x=\pm 2 \\
+x=-2,0, 2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Interpret the results.</p>
+<p>At \(x=-2,0,2\) the function is undefined. This will make the graph discontinuous at this x-value.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Points of Discontinuity: \(x=-2,0,2\)</p>
+<p>Domain:</p>
+<ul>
+<li>Interval Notation: <img class="equation_image" title="\{x|x\in\mathbb{R}, x\neq -2,0,2\}" src="https://optimadomi.instructure.com/equation_images/%255C%257Bx%257Cx%255Cin%255Cmathbb%257BR%257D%252C%2520x%255Cneq%2520-2%252C0%252C2%255C%257D?scale=1" alt="LaTeX: \{x|x\in\mathbb{R}, x\neq -2,0,2\}" data-equation-content="\{x|x\in\mathbb{R}, x\neq -2,0,2\}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Set Notation: <img class="equation_image" title="(-\infty , -2)\cup (-2, 0)\cup (0,2)\cup (2, \infty)" src="https://optimadomi.instructure.com/equation_images/(-%255Cinfty%2520%252C%2520-2)%255Ccup%2520(-2%252C%25200)%255Ccup%2520(0%252C2)%255Ccup%2520(2%252C%2520%255Cinfty)?scale=1" alt="LaTeX: (-\infty , -2)\cup (-2, 0)\cup (0,2)\cup (2, \infty)" data-equation-content="(-\infty , -2)\cup (-2, 0)\cup (0,2)\cup (2, \infty)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><br><br></p>
+<div style="border: 3px solid #6B3FA0; background-color: #e8daf6; padding: 20px; border-radius: 8px;">
+<h4 style="color: #6b3fa0; margin-top: 0;"><strong>What Do Points of Discontinuity Mean for the Function's Continuity?</strong></h4>
+<ul data-start="4748" data-end="5041">
+<li data-start="4748" data-end="4815">
+<p data-start="4750" data-end="4815">A <strong data-start="4752" data-end="4813">rational function is continuous everywhere it is defined.</strong></p>
+</li>
+<li data-start="4816" data-end="4928">
+<p data-start="4818" data-end="4928">It is <strong data-start="4824" data-end="4841">discontinuous</strong> (has a break or gap) at every <strong data-start="4872" data-end="4890">excluded value</strong>, where the denominator equals zero.</p>
+</li>
+<li data-start="4929" data-end="5041">
+<p data-start="4931" data-end="5041">On a graph, these are the <strong data-start="4957" data-end="4984">points of discontinuity</strong>, where the function “stops” or has a gap in its curve.</p>
+</li>
+</ul>
+<p data-start="5043" data-end="5275">The excluded values create <strong data-start="5070" data-end="5087">interruptions</strong> in the graph — even though the function may behave smoothly elsewhere. In the next lesson, you’ll learn whether these discontinuities appear as <strong data-start="5232" data-end="5241">holes</strong> or <strong data-start="5245" data-end="5259">asymptotes</strong> on the graph.</p>
+</div>
+<h4 data-start="5282" data-end="5300"><strong data-start="5286" data-end="5300"><br><br>Conclusion</strong></h4>
+<p data-start="5302" data-end="5627">Points of discontinuity are values of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">x</span></span></span></span> where a rational function becomes undefined because the denominator equals zero. These x-values are also known as <strong data-start="5460" data-end="5479">excluded values</strong>, since they are excluded from the function’s domain. Identifying them helps us describe where a function is continuous and where it breaks apart.</p>
+<p data-start="5629" data-end="5915">Understanding these points is an essential foundation for analyzing rational functions. In the next lesson, you’ll explore what happens at these discontinuities—distinguishing between <strong data-start="5813" data-end="5822">holes</strong> and <strong data-start="5827" data-end="5850">vertical asymptotes</strong>, and learning how they shape the graph of a rational function.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1794" data-end="1869">1. What does it mean for a rational function to be discontinuous at a point?</p>
+<p data-start="1794" data-end="1869"><span style="font-size: 1rem;">2. How do we find values that make a rational function undefined?</span></p>
+<p data-start="1794" data-end="1869"><span style="font-size: 1rem;">3. How are excluded values connected to points of discontinuity?</span></p>
+<p data-start="1794" data-end="1869"><span style="font-size: 1rem;">4. Why is it important to identify where a function is discontinuous?</span></p>
+<p data-start="1794" data-end="1869"><span style="font-size: 1rem;">5. How can determining excluded values help describe the domain of a rational function?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.03 &middot; Points of Discontinuity</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 7.03 Solving Two-Variable Radical Equations</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 7</div>
+        <div style="font-size: 13px; color: #666;">Radical Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">7.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Radical Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">7.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Two-Variable Radical Equations</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p data-start="0" data-end="198"><strong data-start="0" data-end="17">Center point:</strong> The point on a cube root graph where the function changes direction smoothly and is centered horizontally and vertically; written as \((h,k)\) for transformed cube root functions.</p>
+<p data-start="200" data-end="348"><strong data-start="200" data-end="215">Constraint:</strong> A limitation or restriction placed on the values of a variable, often based on real-world conditions or the structure of a function.</p>
+<p data-start="350" data-end="492"><strong data-start="350" data-end="362">Context:</strong> The situation or real-world setting in which a mathematical problem occurs, giving meaning to the numbers and variables involved.</p>
+<p data-start="494" data-end="672"><strong data-start="494" data-end="517">Cube root function:</strong> A function of the form \(f(x)=\sqrt[3]{x}\)&nbsp;or a shifted/scaled version of it, whose graph extends through all real numbers and includes a center point.</p>
+<p data-start="674" data-end="767"><strong data-start="674" data-end="685">Domain:</strong> The set of all allowable input values (x-values) for which a function is defined.</p>
+<p data-start="769" data-end="909"><strong data-start="769" data-end="779">Graph:</strong> A visual representation of the relationship between input and output values of a function, typically shown on a coordinate plane.</p>
+<p data-start="911" data-end="1046"><strong data-start="911" data-end="930">Interpretation:</strong> The process of explaining the meaning of a value, point, or solution within a mathematical or real-world situation.</p>
+<p data-start="1048" data-end="1192"><strong data-start="1048" data-end="1065">Key features:</strong> Important characteristics of a function’s graph, such as intercepts, starting point or center point, domain, range, and shape.</p>
+<p data-start="1194" data-end="1311"><strong data-start="1194" data-end="1204">Model:</strong> A mathematical equation or graph that represents a real-world situation or relationship between variables.</p>
+<p data-start="1313" data-end="1401"><strong data-start="1313" data-end="1323">Range:</strong> The set of all possible output values (y-values) that a function can produce.</p>
+<p data-start="1403" data-end="1552"><strong data-start="1403" data-end="1426">Real-world problem:</strong> A situation from everyday life or practical applications that can be represented and solved using mathematical relationships.</p>
+<p data-start="1554" data-end="1719"><strong data-start="1554" data-end="1579">Square root function:</strong> A function of the form \(f(x)=\sqrt{x}\)&nbsp;or a transformed version of it, whose graph begins at a starting point and extends to the right.</p>
+<p data-start="1721" data-end="1854" data-is-last-node="" data-is-only-node=""><strong data-start="1721" data-end="1740">Starting point:</strong> The point on a square root graph where the function begins, corresponding to \((h,k)\)&nbsp;in transformed functions.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>Radical functions often appear in situations where quantities grow or change at non-linear rates, such as physics, geometry, and economics. A radical function includes two variables—usually \(x\) and \(y\), or equivalently \(x\) and \(f(x)\). To “solve” a radical function means to determine either the output \(f(x)\) for a given input or the input value that produces a specific output. In this lesson, you will learn how to evaluate radical functions when given a specific x-value, how to solve for \(x\) when given a corresponding y-value, and how to interpret what these quantities represent. You will work with both the equation and the graph of a radical function, applying these skills to mathematical models and real-world scenarios.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Understanding Radical Functions and Their Graphs</strong></h4>
+<p>Forms of Radical Functions</p>
+<ul>
+<li>\(f(x)=a\sqrt{x-h}+k\) - Square Root Function</li>
+<li>\(f(x)=a\sqrt[3]{x-h}+k\) - Cube Root Function</li>
+</ul>
+<p data-start="1272" data-end="1311">The two variables play different roles:</p>
+<ul data-start="1313" data-end="1453">
+<li data-start="1313" data-end="1380">
+<p data-start="1315" data-end="1380"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">\(x\)</span></span></span></span> is the <strong data-start="1328" data-end="1337">input</strong> (the value you place into the function).</p>
+</li>
+<li data-start="1381" data-end="1453">
+<p data-start="1383" data-end="1453">\(f(x)\) is the <strong data-start="1399" data-end="1409">output</strong> (the result after plugging in the input).</p>
+</li>
+</ul>
+<p data-start="1455" data-end="1557">Understanding which variable you are solving for is the key to evaluating radical functions correctly.</p>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Solving Radical Functions</strong></h4>
+<h4><strong>Finding \(f(a)\): Solving for the Output (\(y\))</strong></h4>
+<p data-start="1616" data-end="1699">When you are given \(f(a)\), the number \(a\)&nbsp;is the input value.<br data-start="1685" data-end="1688">This means:</p>
+<ul data-start="1701" data-end="1841">
+<li data-start="1701" data-end="1742">
+<p data-start="1703" data-end="1742">You <strong data-start="1707" data-end="1721">plug \(a\)</strong>&nbsp;into the equation.</p>
+</li>
+<li data-start="1743" data-end="1841">
+<p data-start="1745" data-end="1841">You can also <strong data-start="1758" data-end="1790">find the output on the graph</strong> by locating \(x=a\) and reading the <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">y-</span></span></span></span>value.</p>
+</li>
+</ul>
+<h4><strong><br>Finding \(f(x)=b\): Finding the Input (\(x\))</strong></h4>
+<p data-start="1616" data-end="1699">When you are given \(f(x)=b\), the number \(b\) represents an output.<br data-start="1685" data-end="1688">This means:</p>
+<ul data-start="1701" data-end="1841">
+<li data-start="1701" data-end="1742">
+<p data-start="1703" data-end="1742">You <strong>set</strong> the equation equal to b and solve for x.</p>
+</li>
+<li data-start="1743" data-end="1841">
+<p data-start="1745" data-end="1841">You can also <strong data-start="1758" data-end="1790">find the input on the graph</strong> by locating \(y=b\) and reading the x-value.</p>
+</li>
+</ul>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Given the equation \(f(x)=\sqrt{x+4}\). It is represented on the graph shown.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/oazlanpfvg?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>Find \(f(5)\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Algebraically, we can substitute the value 5 into the equation in place of x and evaluate.</p>
+<p><img class="equation_image" title="f(5)=\sqrt{5+4} \\
+f(5)=\sqrt{9} \\
+f(5)=3" src="https://optimadomi.instructure.com/equation_images/f(5)%253D%255Csqrt%257B5%252B4%257D%2520%255C%255C%250Af(5)%253D%255Csqrt%257B9%257D%2520%255C%255C%250Af(5)%253D3?scale=1" alt="LaTeX: f(5)=\sqrt{5+4} \\
+f(5)=\sqrt{9} \\
+f(5)=3" data-equation-content="f(5)=\sqrt{5+4} \\
+f(5)=\sqrt{9} \\
+f(5)=3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We find that \(f(5)\) equals 3.</p>
+<p>On the graph, we can go on the x-axis to the number 5. Then follow up or down to the line representing the graph.</p>
+<ul>
+<li data-start="2179" data-end="2221">
+<p data-start="2181" data-end="2221">Find 5 on the horizontal axis.</p>
+</li>
+<li data-start="2222" data-end="2262">
+<p data-start="2224" data-end="2262">Move upward until you hit the curve.</p>
+</li>
+<li data-start="2263" data-end="2303">
+<p data-start="2265" data-end="2303">Read the corresponding y-value: 3.</p>
+</li>
+</ul>
+<p data-start="2305" data-end="2339"><strong data-start="2309" data-end="2339">What this value represents</strong></p>
+<p data-start="2341" data-end="2490">The value <strong data-start="2351" data-end="2356">3</strong> is the <strong data-start="2364" data-end="2374">output</strong> of the function when the <strong data-start="2400" data-end="2414">input is 5</strong>.</p>
+<p data-start="2341" data-end="2490">It tells us that at \(x=5\),&nbsp;the height or value of the function is 3.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(f(5)=3\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p>Given the equation \(f(x)=3\sqrt{x}-2\). It is represented on the graph shown.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/xeydwngjki?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>Find \(f(x)=7\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Algebraically, we set the equation equal to 7 and solve for x.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;7=3\sqrt{x}-2 \\
++2\phantom{=3\sqrt{x}}+2\\
+\hline
+9=3\sqrt{x} \\
+\underline{9}=\underline{3\sqrt{x}} \\
+3\quad\quad 3 \\
+3=\sqrt{x} \\
+(3)^2=(\sqrt{x})^2 \\
+9=x
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25267%253D3%255Csqrt%257Bx%257D-2%2520%255C%255C%250A%252B2%255Cphantom%257B%253D3%255Csqrt%257Bx%257D%257D%252B2%255C%255C%250A%255Chline%250A9%253D3%255Csqrt%257Bx%257D%2520%255C%255C%250A%255Cunderline%257B9%257D%253D%255Cunderline%257B3%255Csqrt%257Bx%257D%257D%2520%255C%255C%250A3%255Cquad%255Cquad%25203%2520%255C%255C%250A3%253D%255Csqrt%257Bx%257D%2520%255C%255C%250A(3)%255E2%253D(%255Csqrt%257Bx%257D)%255E2%2520%255C%255C%250A9%253Dx%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;7=3\sqrt{x}-2 \\
++2\phantom{=3\sqrt{x}}+2\\
+\hline
+9=3\sqrt{x} \\
+\underline{9}=\underline{3\sqrt{x}} \\
+3\quad\quad 3 \\
+3=\sqrt{x} \\
+(3)^2=(\sqrt{x})^2 \\
+9=x
+\end{array}" data-equation-content="\begin{array}
+&amp;7=3\sqrt{x}-2 \\
++2\phantom{=3\sqrt{x}}+2\\
+\hline
+9=3\sqrt{x} \\
+\underline{9}=\underline{3\sqrt{x}} \\
+3\quad\quad 3 \\
+3=\sqrt{x} \\
+(3)^2=(\sqrt{x})^2 \\
+9=x
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We find that when \(f(x)=7\), then \(x=9\).</p>
+<p>On the graph, we can go on the y-axis to the number 7. Then follow left or right to the line representing the graph.</p>
+<ul>
+<li data-start="2179" data-end="2221">
+<p data-start="2181" data-end="2221">Find 7 on the vertical axis.</p>
+</li>
+<li data-start="2222" data-end="2262">
+<p data-start="2224" data-end="2262">Move right until you hit the curve.</p>
+</li>
+<li data-start="2263" data-end="2303">
+<p data-start="2265" data-end="2303">Read the corresponding x-value: 9.</p>
+</li>
+</ul>
+<p data-start="2305" data-end="2339"><strong data-start="2309" data-end="2339">What this value represents</strong></p>
+<p data-start="2341" data-end="2490">The value <strong data-start="2351" data-end="2356">3</strong> is the <strong data-start="2364" data-end="2374">output</strong> of the function when the <strong data-start="2400" data-end="2414">input is 5</strong>.</p>
+<p data-start="2341" data-end="2490">It tells us that at \(f(x)=7\), the value of x is 9.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> When \(f(x)=7\), then \(x=9\).</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Given the equation \(f(x)=-3\sqrt[3]{x+5}\). It is represented on the graph shown.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/tfdy1oryuz?embed" width="400" height="400" loading="lazy"></iframe></p>
+<p>Find \(f(-6)\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Algebraically, we can substitute the value -6 into the equation in place of x and evaluate.</p>
+<p><img class="equation_image" title="f(-6)=-3\sqrt[3]{-6+5} \\
+f(-6)=-3\sqrt[3]{-1} \\
+f(-6)=-3(-1) \\
+f(-6)=3" src="https://optimadomi.instructure.com/equation_images/f(-6)%253D-3%255Csqrt%255B3%255D%257B-6%252B5%257D%2520%255C%255C%250Af(-6)%253D-3%255Csqrt%255B3%255D%257B-1%257D%2520%255C%255C%250Af(-6)%253D-3(-1)%2520%255C%255C%250Af(-6)%253D3?scale=1" alt="LaTeX: f(-6)=-3\sqrt[3]{-6+5} \\
+f(-6)=-3\sqrt[3]{-1} \\
+f(-6)=-3(-1) \\
+f(-6)=3" data-equation-content="f(-6)=-3\sqrt[3]{-6+5} \\
+f(-6)=-3\sqrt[3]{-1} \\
+f(-6)=-3(-1) \\
+f(-6)=3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We find that \(f(-6)\) equals 3.</p>
+<p>On the graph, we can go on the x-axis to the number -6. Then follow up or down to the line representing the graph.</p>
+<ul>
+<li data-start="2179" data-end="2221">
+<p data-start="2181" data-end="2221">Find -6 on the horizontal axis.</p>
+</li>
+<li data-start="2222" data-end="2262">
+<p data-start="2224" data-end="2262">Move upward until you hit the curve.</p>
+</li>
+<li data-start="2263" data-end="2303">
+<p data-start="2265" data-end="2303">Read the corresponding y-value: 3.</p>
+</li>
+</ul>
+<p data-start="2305" data-end="2339"><strong data-start="2309" data-end="2339">What this value represents</strong></p>
+<p data-start="2341" data-end="2490">The value <strong data-start="2351" data-end="2356">3</strong> is the <strong data-start="2364" data-end="2374">output</strong> of the function when the <strong data-start="2400" data-end="2414">input is -6</strong>.</p>
+<p data-start="2341" data-end="2490">It tells us that at \(x=-6\), the height or value of the function is 3.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(f(-6)=3\)</p>
+<p>&nbsp;</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Solving Radical Functions in Real-World Situations</strong></h4>
+<p data-start="3417" data-end="3485">Radical functions often model real-world events.<br data-start="3465" data-end="3468">Examples include:</p>
+<ul data-start="3487" data-end="3659">
+<li data-start="3487" data-end="3527">
+<p data-start="3489" data-end="3527">distance under constant acceleration</p>
+</li>
+<li data-start="3528" data-end="3565">
+<p data-start="3530" data-end="3565">the time it takes to drain a tank</p>
+</li>
+<li data-start="3566" data-end="3607">
+<p data-start="3568" data-end="3607">the brightness of light over distance</p>
+</li>
+<li data-start="3608" data-end="3659">
+<p data-start="3610" data-end="3659">area models involving square-root relationships</p>
+</li>
+</ul>
+<p data-start="3661" data-end="3684">In real-world settings:</p>
+<ul data-start="3686" data-end="3862">
+<li data-start="3686" data-end="3772">
+<p data-start="3688" data-end="3772">The <strong data-start="3692" data-end="3701">input</strong> typically represents time, distance, or another measurable quantity.</p>
+</li>
+<li data-start="3773" data-end="3862">
+<p data-start="3775" data-end="3862">The <strong data-start="3779" data-end="3789">output</strong> typically represents height, speed, cost, or something being measured.</p>
+</li>
+</ul>
+<p data-start="3864" data-end="3960">Understanding what each variable represents helps you interpret and solve the problem correctly.</p>
+</div>
+<h4><span style="color: #f6a50d;">Example 4</span></h4>
+<p>A biologist models the length of a plant's leaf (in centimeters, cm) over time using the function \(L(t)=2\sqrt{t}+1\), where \(t\) is the number of weeks after the plant sprouted and \(L(t)\) is the leaf length in cm.</p>
+<p>The graph represents the growth of the leaf over t weeks.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/paxfxtml1f?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>Part A: Find the length of the leaf after 4 weeks.</p>
+<p>Part B:&nbsp; How many weeks until the length of the leaf is 9 cm?</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Part A</p>
+<p>We will begin by finding the length of the leaf after 4 weeks.</p>
+<p>Since t represents the number of weeks, then \(t=4\).</p>
+<p>Algebraically, we will substitute 4 into the function for t and evaluate.</p>
+<p><img class="equation_image" title="L(4)=2\sqrt{4}+1 \\
+L(4)=2(2)+1 \\
+L(4)=4+1 \\
+L(4)=5" src="https://optimadomi.instructure.com/equation_images/L(4)%253D2%255Csqrt%257B4%257D%252B1%2520%255C%255C%250AL(4)%253D2(2)%252B1%2520%255C%255C%250AL(4)%253D4%252B1%2520%255C%255C%250AL(4)%253D5?scale=1" alt="LaTeX: L(4)=2\sqrt{4}+1 \\
+L(4)=2(2)+1 \\
+L(4)=4+1 \\
+L(4)=5" data-equation-content="L(4)=2\sqrt{4}+1 \\
+L(4)=2(2)+1 \\
+L(4)=4+1 \\
+L(4)=5" data-ignore-a11y-check="" loading="lazy"></p>
+<p><strong>We find that after 4 weeks, the length of the leaf will be 5 cm.</strong></p>
+<p>Part B</p>
+<p>Now, we want to find how many weeks it will take for the length of the leaf to be 9 cm.</p>
+<p>Since L(t) represents the length of the leaf, then \(L(t)=9\). So, we set the equation equal to 9 and solve.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;9=2\sqrt{t}+1 \\
+-1\phantom{=2\sqrt{t}}-1\\
+\hline
+8=2\sqrt{t} \\
+\underline{8}=\underline{2\sqrt{t}} \\
+2\quad\quad 2 \\
+4=\sqrt{t} \\
+(4)^2=(\sqrt{t})^2 \\
+16=t
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25269%253D2%255Csqrt%257Bt%257D%252B1%2520%255C%255C%250A-1%255Cphantom%257B%253D2%255Csqrt%257Bt%257D%257D-1%255C%255C%250A%255Chline%250A8%253D2%255Csqrt%257Bt%257D%2520%255C%255C%250A%255Cunderline%257B8%257D%253D%255Cunderline%257B2%255Csqrt%257Bt%257D%257D%2520%255C%255C%250A2%255Cquad%255Cquad%25202%2520%255C%255C%250A4%253D%255Csqrt%257Bt%257D%2520%255C%255C%250A(4)%255E2%253D(%255Csqrt%257Bt%257D)%255E2%2520%255C%255C%250A16%253Dt%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;9=2\sqrt{t}+1 \\
+-1\phantom{=2\sqrt{t}}-1\\
+\hline
+8=2\sqrt{t} \\
+\underline{8}=\underline{2\sqrt{t}} \\
+2\quad\quad 2 \\
+4=\sqrt{t} \\
+(4)^2=(\sqrt{t})^2 \\
+16=t
+\end{array}" data-equation-content="\begin{array}
+&amp;9=2\sqrt{t}+1 \\
+-1\phantom{=2\sqrt{t}}-1\\
+\hline
+8=2\sqrt{t} \\
+\underline{8}=\underline{2\sqrt{t}} \\
+2\quad\quad 2 \\
+4=\sqrt{t} \\
+(4)^2=(\sqrt{t})^2 \\
+16=t
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We find that when \(L(t)=9\), then \(t=16\).</p>
+<p data-start="2305" data-end="2339"><strong>This means that it will take 16 weeks for the length of the leaf to reach 9 cm.</strong></p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<ul>
+<li><strong>After 4 weeks, the length of the leaf will be 5 cm.</strong></li>
+<li><strong>For the leaf to reach 9 cm, it will take 16 weeks.</strong></li>
+</ul>
+<h4><span style="color: #f6a50d;"><br><br>Example 5</span></h4>
+<p>Drag racing is an acceleration contest over a distance of a quarter mile. For a given total weight, the speed of a car at the end of the race is a function of the car's power.</p>
+<p>For a total weight of 3500 pounds, the speed \(s(p)\) (in miles per hour) can be modeled by the function \(s(p)=14.8\sqrt[3]{p}\), where \(p\) is the power (in horsepower).</p>
+<p>What is the power of the car that reaches a speed of 100 miles per hour? Round your answer to the nearest hundredth.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>We want to find the power \(p\) of the car given the speed is 100 miles per hour.</p>
+<p>Since s(p) represents the speed, then \(s(p)=100\). So, we set the equation equal to 100 and solve.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;100=14.8\sqrt[3]{p} \\
+\underline{100}=\underline{14.8\sqrt[3]{p}} \\
+14.8\quad\quad 14.8 \\
+(\frac{100}{14.8})=\sqrt[3]{p} \\
+(\frac{100}{14.8})^3=(\sqrt[3]{p})^3 \\
+p=308.471364...
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526100%253D14.8%255Csqrt%255B3%255D%257Bp%257D%2520%255C%255C%250A%255Cunderline%257B100%257D%253D%255Cunderline%257B14.8%255Csqrt%255B3%255D%257Bp%257D%257D%2520%255C%255C%250A14.8%255Cquad%255Cquad%252014.8%2520%255C%255C%250A(%255Cfrac%257B100%257D%257B14.8%257D)%253D%255Csqrt%255B3%255D%257Bp%257D%2520%255C%255C%250A(%255Cfrac%257B100%257D%257B14.8%257D)%255E3%253D(%255Csqrt%255B3%255D%257Bp%257D)%255E3%2520%255C%255C%250Ap%253D308.471364...%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;100=14.8\sqrt[3]{p} \\
+\underline{100}=\underline{14.8\sqrt[3]{p}} \\
+14.8\quad\quad 14.8 \\
+(\frac{100}{14.8})=\sqrt[3]{p} \\
+(\frac{100}{14.8})^3=(\sqrt[3]{p})^3 \\
+p=308.471364...
+\end{array}" data-equation-content="\begin{array}
+&amp;100=14.8\sqrt[3]{p} \\
+\underline{100}=\underline{14.8\sqrt[3]{p}} \\
+14.8\quad\quad 14.8 \\
+(\frac{100}{14.8})=\sqrt[3]{p} \\
+(\frac{100}{14.8})^3=(\sqrt[3]{p})^3 \\
+p=308.471364...
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We find that when \(s(p)=100\), then \(p=308.471364...\).</p>
+<p>We will round this value off to 308.47</p>
+<p data-start="2305" data-end="2339"><strong>This means that if the speed of the car is 100 miles per hour, then the power of the car is approximately 308.47 horsepower.</strong></p>
+<h4 data-start="5429" data-end="5445"><strong data-start="5431" data-end="5445"><br><br>Conclusion</strong></h4>
+<p data-start="5447" data-end="6159">Solving two-variable radical functions involves determining how input and output values relate to one another. When given an input such as \(f(a)\), you evaluate the function to find the output. When given an output such as \(f(x)=b\), you solve for the input that produces that value. Using both the equation and the graph helps confirm your solution and deepens your understanding of how the function behaves. In real-world contexts, these values represent meaningful quantities—such as time, distance, speed, and height—that help you interpret and model actual events. By mastering these techniques, you gain the ability to analyze radical relationships in both mathematical problems and everyday scenarios.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1170" data-end="1259">1. How can a real-world scenario be represented using a square root or cube root function?</p>
+<p data-start="1170" data-end="1259"><span style="font-size: 1rem;">2. How do the key features of square root and cube root functions help us understand the behavior of a situation being modeled?</span></p>
+<p data-start="1170" data-end="1259"><span style="font-size: 1rem;">3. Why do contextual constraints matter when determining the domain, range, and solutions of a model?</span></p>
+<p data-start="1170" data-end="1259"><span style="font-size: 1rem;">4. How can we interpret solutions to radical models to determine whether they are meaningful within the context?</span></p>
+<p data-start="1170" data-end="1259"><span style="font-size: 1rem;">5. What strategies help us solve and graph problems modeled with square root and cube root functions accurately?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">7.03 &middot; Solving Two-Variable Radical Equations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.07 Solving Polynomial Equations</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Polynomial Equations in One Variable</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.07</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Polynomial Equations in One Variable</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.07</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Polynomial Equations</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="0" data-end="18">Complex Number</strong>: A number in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, where <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy">&nbsp;are real numbers and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"> <semantics> <mrow> <mi>i</mi> </mrow> <annotation encoding="application/x-tex">i</annotation> </semantics> </math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">i</span></span></span></span> is the imaginary unit defined as <img class="equation_image" title="\sqrt{-1}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-1%257D?scale=1" alt="LaTeX: \sqrt{-1}" data-equation-content="\sqrt{-1}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="152" data-end="172">Cubic Polynomial</strong>: A polynomial expression whose highest degree term has an exponent of 3.</p>
+<p><strong data-start="248" data-end="274">Degree of a Polynomial</strong>: The highest exponent of the variable when the polynomial is written in standard form.</p>
+<p><strong data-start="364" data-end="381">Factorization</strong>: The process of rewriting a polynomial as a product of simpler polynomials or factors.</p>
+<p><strong data-start="471" data-end="483">Grouping</strong>: A factoring technique that pairs terms to create common factors and simplify a polynomial.</p>
+<p><strong data-start="578" data-end="592">Polynomial</strong>: An expression composed of terms that include variables raised to whole-number exponents with real coefficients.</p>
+<p><strong data-start="708" data-end="730">Quartic Polynomial</strong>: A polynomial expression whose highest degree term has an exponent of 4.</p>
+<p><strong data-start="806" data-end="828">Quintic Polynomial</strong>: A polynomial expression whose highest degree term has an exponent of 5.</p>
+<p><strong data-start="904" data-end="919">Real Number</strong>: Any number that can be represented on the number line, including rational and irrational numbers.</p>
+<p><strong data-start="1021" data-end="1041">Special Products</strong>: Recognizable polynomial forms such as the difference of squares, perfect square trinomials, and sum or difference of cubes.</p>
+<p><strong data-start="1169" data-end="1194">Zero-Product Property</strong>: A property stating that if the product of two or more factors is zero, then at least one factor must be equal to zero.</p>
+<p><strong data-start="1317" data-end="1332">Zero (Root)</strong>: A solution of a polynomial equation where the function equals zero.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will be exploring the <strong data-start="1546" data-end="1571">Zero-Product Property</strong> and how it allows us to solve polynomial equations of degree 3 or higher. This property is fundamental to solving polynomial equations because once a polynomial is factored into simpler expressions, we can use it to find the solutions (roots or zeros) of the equation. This lesson will demonstrate how to apply the property with cubic, quartic, and quintic polynomials using factoring techniques from previous lessons.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>What is the Zero-Product Property?</strong></h4>
+<p>The <strong data-start="2043" data-end="2068">Zero-Product Property</strong> states that if the product of two or more factors is equal to zero, then at least one of those factors must equal zero.</p>
+<p>Symbolically:</p>
+<p><img class="equation_image" title="ab=0 \implies a\cdot b=0 \implies a=0\; or\; b=0" src="https://optimadomi.instructure.com/equation_images/ab%253D0%2520%255Cimplies%2520a%255Ccdot%2520b%253D0%2520%255Cimplies%2520a%253D0%255C%253B%2520or%255C%253B%2520b%253D0?scale=1" alt="LaTeX: ab=0 \implies a\cdot b=0 \implies a=0\; or\; b=0" data-equation-content="ab=0 \implies a\cdot b=0 \implies a=0\; or\; b=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="2279" data-end="2309"><br>For polynomials, this means:</p>
+<ol data-start="2310" data-end="2413">
+<li data-start="2310" data-end="2348">
+<p data-start="2313" data-end="2348">Factor the polynomial completely.</p>
+</li>
+<li data-start="2349" data-end="2384">
+<p data-start="2352" data-end="2384">Set each factor equal to zero.</p>
+</li>
+<li data-start="2385" data-end="2413">
+<p data-start="2388" data-end="2413">Solve for the variable.</p>
+</li>
+</ol>
+<p data-start="2415" data-end="2566">This property works because multiplying by zero always results in zero, so the only way a product can equal zero is if one factor itself equals zero.</p>
+</div>
+<p>&nbsp;</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Factoring Tips and Techniques</strong></h4>
+<p>This is a helpful note for your students. You can include tips, clarifications, or extra information here.</p>
+<h4 data-start="274" data-end="314">1. <strong data-start="281" data-end="312">Always Look for a GCF First</strong></h4>
+<p data-start="315" data-end="529">Before using any other technique, check whether all the terms share a greatest common factor (number, variable, or both). Pulling out the GCF simplifies the expression and often reveals hidden factoring patterns.</p>
+<p data-start="315" data-end="529">Example: <img class="equation_image" title="6x^3+12x^2 \\
+6x^2(x+2)" src="https://optimadomi.instructure.com/equation_images/6x%255E3%252B12x%255E2%2520%255C%255C%250A6x%255E2(x%252B2)?scale=1" alt="LaTeX: 6x^3+12x^2 \\
+6x^2(x+2)" data-equation-content="6x^3+12x^2 \\
+6x^2(x+2)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="581" data-end="631"><br>2. <strong data-start="588" data-end="629">Check the Structure of the Polynomial</strong></h4>
+<p data-start="632" data-end="670">Recognize common factoring patterns:</p>
+<ul data-start="671" data-end="1008">
+<li data-start="671" data-end="767">
+<p data-start="673" data-end="767"><strong data-start="673" data-end="696">Quadratic structure</strong>: Quartics like <img class="equation_image" title="x^4-5x^2+6" src="https://optimadomi.instructure.com/equation_images/x%255E4-5x%255E2%252B6?scale=1" alt="LaTeX: x^4-5x^2+6" data-equation-content="x^4-5x^2+6" data-ignore-a11y-check="" loading="lazy"> behave and factor like quadratics.</p>
+</li>
+<li data-start="768" data-end="826">
+<p data-start="770" data-end="826"><strong data-start="770" data-end="795">Difference of squares</strong>: <img class="equation_image" title="a^2-b^2=(a+b)(a-b)" src="https://optimadomi.instructure.com/equation_images/a%255E2-b%255E2%253D(a%252Bb)(a-b)?scale=1" alt="LaTeX: a^2-b^2=(a+b)(a-b)" data-equation-content="a^2-b^2=(a+b)(a-b)" data-ignore-a11y-check="" loading="lazy"> which can also happen in quartics <img class="equation_image" title="a^4-b^4=(a^2+b^2)(a^2-b^2)" src="https://optimadomi.instructure.com/equation_images/a%255E4-b%255E4%253D(a%255E2%252Bb%255E2)(a%255E2-b%255E2)?scale=1" alt="LaTeX: a^4-b^4=(a^2+b^2)(a^2-b^2)" data-equation-content="a^4-b^4=(a^2+b^2)(a^2-b^2)" data-ignore-a11y-check="" loading="lazy">.</p>
+</li>
+<li data-start="827" data-end="892">
+<p data-start="829" data-end="892"><strong data-start="829" data-end="858">Perfect square trinomials</strong>: <img class="equation_image" title="a^2+2ab+b^2=(a+b)^2" src="https://optimadomi.instructure.com/equation_images/a%255E2%252B2ab%252Bb%255E2%253D(a%252Bb)%255E2?scale=1" alt="LaTeX: a^2+2ab+b^2=(a+b)^2" data-equation-content="a^2+2ab+b^2=(a+b)^2" data-ignore-a11y-check="" loading="lazy"> which can also be seen in quartics <img class="equation_image" title="a^4+2a^2b^2+b^4=(a^2+b^2)^2" src="https://optimadomi.instructure.com/equation_images/a%255E4%252B2a%255E2b%255E2%252Bb%255E4%253D(a%255E2%252Bb%255E2)%255E2?scale=1" alt="LaTeX: a^4+2a^2b^2+b^4=(a^2+b^2)^2" data-equation-content="a^4+2a^2b^2+b^4=(a^2+b^2)^2" data-ignore-a11y-check="" loading="lazy">.</p>
+</li>
+<li data-start="893" data-end="1008">
+<p data-start="895" data-end="928"><strong data-start="895" data-end="925">Sum or difference of cubes</strong>:</p>
+<ul data-start="671" data-end="1008">
+<li data-start="893" data-end="1008"><img class="equation_image" title="(a^3+b^3)=(a+b)(a^2-ab+b^2)" src="https://optimadomi.instructure.com/equation_images/(a%255E3%252Bb%255E3)%253D(a%252Bb)(a%255E2-ab%252Bb%255E2)?scale=1" alt="LaTeX: (a^3+b^3)=(a+b)(a^2-ab+b^2)" data-equation-content="(a^3+b^3)=(a+b)(a^2-ab+b^2)" data-ignore-a11y-check="" loading="lazy"></li>
+<li data-start="893" data-end="1008"><img class="equation_image" title="(a^3-b^3)=(a-b)(a^2+ab+b^2)" src="https://optimadomi.instructure.com/equation_images/(a%255E3-b%255E3)%253D(a-b)(a%255E2%252Bab%252Bb%255E2)?scale=1" alt="LaTeX: (a^3-b^3)=(a-b)(a^2+ab+b^2)" data-equation-content="(a^3-b^3)=(a-b)(a^2+ab+b^2)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<h4 data-start="1015" data-end="1067"><br>3. <strong data-start="1022" data-end="1065">When There Are Four Terms, Try Grouping</strong></h4>
+<p data-start="1068" data-end="1148">If a polynomial has 4 terms, see if it can be factored by grouping into pairs.</p>
+<ul data-start="1149" data-end="1379">
+<li data-start="1149" data-end="1192">
+<p data-start="1151" data-end="1192">Group the first two and last two terms.</p>
+</li>
+<li data-start="1193" data-end="1232">
+<p data-start="1195" data-end="1232">Factor out the GCF from each group.</p>
+</li>
+<li data-start="1233" data-end="1284">
+<p data-start="1235" data-end="1284">If the binomial factors match, factor them out.</p>
+</li>
+</ul>
+<p>Be careful with signs when factoring by grouping. Watch out for negative signs. Remember that there should always be a plus sign (+) in the middle of the two parentheses.</p>
+<p>Example: <img class="equation_image" title="2x^3-6x^2-x+3" src="https://optimadomi.instructure.com/equation_images/2x%255E3-6x%255E2-x%252B3?scale=1" alt="LaTeX: 2x^3-6x^2-x+3" data-equation-content="2x^3-6x^2-x+3" data-ignore-a11y-check="" loading="lazy"> rewrite as <img class="equation_image" title="2x^3-6x^2+-x+3" src="https://optimadomi.instructure.com/equation_images/2x%255E3-6x%255E2%252B-x%252B3?scale=1" alt="LaTeX: 2x^3-6x^2+-x+3" data-equation-content="2x^3-6x^2+-x+3" data-ignore-a11y-check="" loading="lazy">. Then group off as <img class="equation_image" title="(2x^3-6x^2)+(-x+3)" src="https://optimadomi.instructure.com/equation_images/(2x%255E3-6x%255E2)%252B(-x%252B3)?scale=1" alt="LaTeX: (2x^3-6x^2)+(-x+3)" data-equation-content="(2x^3-6x^2)+(-x+3)" data-ignore-a11y-check="" loading="lazy"> so that there is a + in the middle. Remember, if the first term is negative, take out at least a -1.</p>
+<p><img class="equation_image" title="(2x^3-6x^2)+(-x+3) \implies 2x(x-3)-1(x-3) \implies (x-3)(2x-1)" src="https://optimadomi.instructure.com/equation_images/(2x%255E3-6x%255E2)%252B(-x%252B3)%2520%255Cimplies%25202x(x-3)-1(x-3)%2520%255Cimplies%2520(x-3)(2x-1)?scale=1" alt="LaTeX: (2x^3-6x^2)+(-x+3) \implies 2x(x-3)-1(x-3) \implies (x-3)(2x-1)" data-equation-content="(2x^3-6x^2)+(-x+3) \implies 2x(x-3)-1(x-3) \implies (x-3)(2x-1)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="1682" data-end="1753"><br>4. <strong data-start="1689" data-end="1751">Look for Special Arrangements in Higher-Degree Polynomials</strong></h4>
+<ul data-start="1754" data-end="1961">
+<li data-start="1754" data-end="1892">
+<p data-start="1756" data-end="1892">5th-degree and higher polynomials often factor by <strong data-start="1806" data-end="1826">taking out a GCF</strong> first, then factoring what remains (quartic, cubic, quadratic).</p>
+</li>
+<li data-start="1893" data-end="1961">
+<p data-start="1895" data-end="1961">Some can be grouped, others follow quadratic or cubic structures.</p>
+</li>
+</ul>
+</div>
+<h4><span style="color: #e59b10;"><br>Example 1</span></h4>
+<p>Solve the polynomial.</p>
+<p><img class="equation_image" title="x^3-2x^2+6x-12=0" src="https://optimadomi.instructure.com/equation_images/x%255E3-2x%255E2%252B6x-12%253D0?scale=1" alt="LaTeX: x^3-2x^2+6x-12=0" data-equation-content="x^3-2x^2+6x-12=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. We begin by factoring the polynomial so that we can use the zero-product property.</p>
+<ul>
+<li>We notice this polynomial has 4 terms. So, we can factor by grouping.</li>
+<li><img class="equation_image" title="x^3-2x^2+6x-12=0 \\
+(x^3-2x^2)+(6x-12) = 0 \\
+x^2(x-2)+6(x-2)=0 \\
+(x^2+6)(x-2)=0" src="https://optimadomi.instructure.com/equation_images/x%255E3-2x%255E2%252B6x-12%253D0%2520%255C%255C%250A(x%255E3-2x%255E2)%252B(6x-12)%2520%253D%25200%2520%255C%255C%250Ax%255E2(x-2)%252B6(x-2)%253D0%2520%255C%255C%250A(x%255E2%252B6)(x-2)%253D0?scale=1" alt="LaTeX: x^3-2x^2+6x-12=0 \\
+(x^3-2x^2)+(6x-12) = 0 \\
+x^2(x-2)+6(x-2)=0 \\
+(x^2+6)(x-2)=0" data-equation-content="x^3-2x^2+6x-12=0 \\
+(x^3-2x^2)+(6x-12) = 0 \\
+x^2(x-2)+6(x-2)=0 \\
+(x^2+6)(x-2)=0" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>2. Now that we have factored the polynomial, we can apply the zero-product property to the factors.&nbsp;</p>
+<ul>
+<li>We will set each factor equal to 0 and solve for each factor to find the solutions. We will have three solutions in total, since the original polynomial was&nbsp;cubic.</li>
+<li><img class="equation_image" title="(x^2+6)(x-2)=0 \\
+x^2+6=0\; or\; x-2=0" src="https://optimadomi.instructure.com/equation_images/(x%255E2%252B6)(x-2)%253D0%2520%255C%255C%250Ax%255E2%252B6%253D0%255C%253B%2520or%255C%253B%2520x-2%253D0?scale=1" alt="LaTeX: (x^2+6)(x-2)=0 \\
+x^2+6=0\; or\; x-2=0" data-equation-content="(x^2+6)(x-2)=0 \\
+x^2+6=0\; or\; x-2=0" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;x^2+6=0 \\
+\quad -6 \; -6 \\
+\hline
+x^2=-6 \\
+\sqrt{x^2}=\pm \sqrt{-6} \\
+x=\pm i\sqrt{6}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2%252B6%253D0%2520%255C%255C%250A%255Cquad%2520-6%2520%255C%253B%2520-6%2520%255C%255C%250A%255Chline%250Ax%255E2%253D-6%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Cpm%2520%255Csqrt%257B-6%257D%2520%255C%255C%250Ax%253D%255Cpm%2520i%255Csqrt%257B6%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2+6=0 \\
+\quad -6 \; -6 \\
+\hline
+x^2=-6 \\
+\sqrt{x^2}=\pm \sqrt{-6} \\
+x=\pm i\sqrt{6}
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2+6=0 \\
+\quad -6 \; -6 \\
+\hline
+x^2=-6 \\
+\sqrt{x^2}=\pm \sqrt{-6} \\
+x=\pm i\sqrt{6}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="\begin{array}
+&amp;x-2=0 \\
+\quad +2\; +2 \\
+\hline
+x=2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-2%253D0%2520%255C%255C%250A%255Cquad%2520%252B2%255C%253B%2520%252B2%2520%255C%255C%250A%255Chline%250Ax%253D2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-2=0 \\
+\quad +2\; +2 \\
+\hline
+x=2
+\end{array}" data-equation-content="\begin{array}
+&amp;x-2=0 \\
+\quad +2\; +2 \\
+\hline
+x=2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer: </strong></span><img class="equation_image" title="\{-i\sqrt{6},\;  i\sqrt{6},\; 2\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B-i%255Csqrt%257B6%257D%252C%255C%253B%2520%2520i%255Csqrt%257B6%257D%252C%255C%253B%25202%255C%257D?scale=1" alt="LaTeX: \{-i\sqrt{6},\;  i\sqrt{6},\; 2\}" data-equation-content="\{-i\sqrt{6},\;  i\sqrt{6},\; 2\}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Note that we write the answers in a solution set using the brackets { }, separating each solution with a comma. There should be 3 solutions total since the polynomial was a cubic.</p>
+<h4><span style="color: #e59b10;"><br><br>Example 2</span></h4>
+<p>Solve the polynomial.</p>
+<p><img class="equation_image" title="8x^3-27=0" src="https://optimadomi.instructure.com/equation_images/8x%255E3-27%253D0?scale=1" alt="LaTeX: 8x^3-27=0" data-equation-content="8x^3-27=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. We begin by factoring the polynomial so that we can use the zero-product property.</p>
+<ul>
+<li>We notice this polynomial has 2 terms that are both perfect cubes: <img class="equation_image" title="8x^3 = (2x)^3\; and\; 27=(3)^3" src="https://optimadomi.instructure.com/equation_images/8x%255E3%2520%253D%2520(2x)%255E3%255C%253B%2520and%255C%253B%252027%253D(3)%255E3?scale=1" alt="LaTeX: 8x^3 = (2x)^3\; and\; 27=(3)^3" data-equation-content="8x^3 = (2x)^3\; and\; 27=(3)^3" data-ignore-a11y-check="" loading="lazy">. It is a difference of cubes. So, we will use the difference of cubes to factor the polynomial</li>
+<li><img class="equation_image" title="8x^3-27=0 \\
+(2x)^3-(3)^3 = 0 \\
+(2x-3)(4x^2+6x+9)=0 \\" src="https://optimadomi.instructure.com/equation_images/8x%255E3-27%253D0%2520%255C%255C%250A(2x)%255E3-(3)%255E3%2520%253D%25200%2520%255C%255C%250A(2x-3)(4x%255E2%252B6x%252B9)%253D0%2520%255C%255C?scale=1" alt="LaTeX: 8x^3-27=0 \\
+(2x)^3-(3)^3 = 0 \\
+(2x-3)(4x^2+6x+9)=0 \\" data-equation-content="8x^3-27=0 \\
+(2x)^3-(3)^3 = 0 \\
+(2x-3)(4x^2+6x+9)=0 \\" data-ignore-a11y-check="" loading="lazy"></li>
+<li>The quadratic in the second parenthesis cannot be factored any further since there are no factors of 36 that will sum to make 6.</li>
+</ul>
+<p>2. Now that we have factored the polynomial, we can apply the zero-product property to the factors.&nbsp;</p>
+<ul>
+<li>We will set each factor equal to 0 and solve for each factor to find the solutions. If a quadratic cannot be factored, we can complete the square or use the quadratic formula to solve it.</li>
+<li><img class="equation_image" title="(2x-3)(4x^2+6x+9)=0 \\
+2x-3=0\; or\; 4x^2+6x+9=0" src="https://optimadomi.instructure.com/equation_images/(2x-3)(4x%255E2%252B6x%252B9)%253D0%2520%255C%255C%250A2x-3%253D0%255C%253B%2520or%255C%253B%25204x%255E2%252B6x%252B9%253D0?scale=1" alt="LaTeX: (2x-3)(4x^2+6x+9)=0 \\
+2x-3=0\; or\; 4x^2+6x+9=0" data-equation-content="(2x-3)(4x^2+6x+9)=0 \\
+2x-3=0\; or\; 4x^2+6x+9=0" data-ignore-a11y-check="" loading="lazy"></li>
+<li>We will solve the first factor as a linear equation.<br>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;2x-3=0 \\
+\quad\; +3 \;\; +3 \\
+\hline
+2x=3 \\
+\underline{2x}=\underline{3} \\
+2 \quad\quad 2\\
+x=\frac{3}{2}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25262x-3%253D0%2520%255C%255C%250A%255Cquad%255C%253B%2520%252B3%2520%255C%253B%255C%253B%2520%252B3%2520%255C%255C%250A%255Chline%250A2x%253D3%2520%255C%255C%250A%255Cunderline%257B2x%257D%253D%255Cunderline%257B3%257D%2520%255C%255C%250A2%2520%255Cquad%255Cquad%25202%255C%255C%250Ax%253D%255Cfrac%257B3%257D%257B2%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;2x-3=0 \\
+\quad\; +3 \;\; +3 \\
+\hline
+2x=3 \\
+\underline{2x}=\underline{3} \\
+2 \quad\quad 2\\
+x=\frac{3}{2}
+\end{array}" data-equation-content="\begin{array}
+&amp;2x-3=0 \\
+\quad\; +3 \;\; +3 \\
+\hline
+2x=3 \\
+\underline{2x}=\underline{3} \\
+2 \quad\quad 2\\
+x=\frac{3}{2}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>For the quadratic, we will use the quadratic formula to solve for x.</li>
+<li><img class="equation_image" title="\begin{array}
+&amp;4x^2+6x+9=0 \\
+a=4,\; b=6,\; c=9 \\
+\hline
+x=\frac{-6\pm \sqrt{(6)^2-4(4)(9)}}{2(4)} \\
+x=\frac{-6\pm \sqrt{36-144}}{8} \\
+x=\frac{-6\pm \sqrt{-108}}{8} \\
+x=\frac{-6\pm \sqrt{-1\cdot 36\cdot 3}}{8} \\
+x=\frac{-6\pm 6i\sqrt{3}}{8} \\
+x=\frac{-3\pm 3i\sqrt{3}}{4}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25264x%255E2%252B6x%252B9%253D0%2520%255C%255C%250Aa%253D4%252C%255C%253B%2520b%253D6%252C%255C%253B%2520c%253D9%2520%255C%255C%250A%255Chline%250Ax%253D%255Cfrac%257B-6%255Cpm%2520%255Csqrt%257B(6)%255E2-4(4)(9)%257D%257D%257B2(4)%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-6%255Cpm%2520%255Csqrt%257B36-144%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-6%255Cpm%2520%255Csqrt%257B-108%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-6%255Cpm%2520%255Csqrt%257B-1%255Ccdot%252036%255Ccdot%25203%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-6%255Cpm%25206i%255Csqrt%257B3%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-3%255Cpm%25203i%255Csqrt%257B3%257D%257D%257B4%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;4x^2+6x+9=0 \\
+a=4,\; b=6,\; c=9 \\
+\hline
+x=\frac{-6\pm \sqrt{(6)^2-4(4)(9)}}{2(4)} \\
+x=\frac{-6\pm \sqrt{36-144}}{8} \\
+x=\frac{-6\pm \sqrt{-108}}{8} \\
+x=\frac{-6\pm \sqrt{-1\cdot 36\cdot 3}}{8} \\
+x=\frac{-6\pm 6i\sqrt{3}}{8} \\
+x=\frac{-3\pm 3i\sqrt{3}}{4}
+\end{array}" data-equation-content="\begin{array}
+&amp;4x^2+6x+9=0 \\
+a=4,\; b=6,\; c=9 \\
+\hline
+x=\frac{-6\pm \sqrt{(6)^2-4(4)(9)}}{2(4)} \\
+x=\frac{-6\pm \sqrt{36-144}}{8} \\
+x=\frac{-6\pm \sqrt{-108}}{8} \\
+x=\frac{-6\pm \sqrt{-1\cdot 36\cdot 3}}{8} \\
+x=\frac{-6\pm 6i\sqrt{3}}{8} \\
+x=\frac{-3\pm 3i\sqrt{3}}{4}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer: <img class="equation_image" title="\{\frac{-3-3i\sqrt{3}}{4},\;  \frac{-3+3i\sqrt{3}}{4},\; \frac{3}{2}\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B%255Cfrac%257B-3-3i%255Csqrt%257B3%257D%257D%257B4%257D%252C%255C%253B%2520%2520%255Cfrac%257B-3%252B3i%255Csqrt%257B3%257D%257D%257B4%257D%252C%255C%253B%2520%255Cfrac%257B3%257D%257B2%257D%255C%257D?scale=1" alt="LaTeX: \{\frac{-3-3i\sqrt{3}}{4},\;  \frac{-3+3i\sqrt{3}}{4},\; \frac{3}{2}\}" data-equation-content="\{\frac{-3-3i\sqrt{3}}{4},\;  \frac{-3+3i\sqrt{3}}{4},\; \frac{3}{2}\}" data-ignore-a11y-check="" loading="lazy"></strong></span></p>
+<h4><span style="color: #e59b10;"><br><br>Example 3</span></h4>
+<p>Solve the polynomial.</p>
+<p><img class="equation_image" title="x^4-16=0" src="https://optimadomi.instructure.com/equation_images/x%255E4-16%253D0?scale=1" alt="LaTeX: x^4-16=0" data-equation-content="x^4-16=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. We begin by factoring the polynomial so that we can use the zero-product property.</p>
+<ul>
+<li>We notice this polynomial has 2 terms that are both perfect squares: <img class="equation_image" title="(x^2)^2-(4)^2" src="https://optimadomi.instructure.com/equation_images/(x%255E2)%255E2-(4)%255E2?scale=1" alt="LaTeX: (x^2)^2-(4)^2" data-equation-content="(x^2)^2-(4)^2" data-ignore-a11y-check="" loading="lazy">. The polynomial is a quartic in quadratic format as a difference of squares.</li>
+<li><img class="equation_image" title="x^4-16=0 \\
+(x^2)^2-(4)^2 = 0 \\
+(x^2+4)(x^2-4)=0 \\" src="https://optimadomi.instructure.com/equation_images/x%255E4-16%253D0%2520%255C%255C%250A(x%255E2)%255E2-(4)%255E2%2520%253D%25200%2520%255C%255C%250A(x%255E2%252B4)(x%255E2-4)%253D0%2520%255C%255C?scale=1" alt="LaTeX: x^4-16=0 \\
+(x^2)^2-(4)^2 = 0 \\
+(x^2+4)(x^2-4)=0 \\" data-equation-content="x^4-16=0 \\
+(x^2)^2-(4)^2 = 0 \\
+(x^2+4)(x^2-4)=0 \\" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>2. Now that we have factored the polynomial, we can apply the zero-product property to the factors.&nbsp;</p>
+<ul>
+<li>We will set each factor equal to 0 and solve for each factor to find the solutions.</li>
+<li><img class="equation_image" title="(x^2+4)(x^2-4)=0 \\
+x^2+4=0\; or\; x^2-4=0" src="https://optimadomi.instructure.com/equation_images/(x%255E2%252B4)(x%255E2-4)%253D0%2520%255C%255C%250Ax%255E2%252B4%253D0%255C%253B%2520or%255C%253B%2520x%255E2-4%253D0?scale=1" alt="LaTeX: (x^2+4)(x^2-4)=0 \\
+x^2+4=0\; or\; x^2-4=0" data-equation-content="(x^2+4)(x^2-4)=0 \\
+x^2+4=0\; or\; x^2-4=0" data-ignore-a11y-check="" loading="lazy"></li>
+<li>We will solve the first factor using square roots.<br>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;x^2+4=0 \\
+\quad\; -4 \;\; -4 \\
+\hline
+x^2=-4 \\
+\sqrt{x^2}=\sqrt{-4}\\
+x=\pm 2i
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2%252B4%253D0%2520%255C%255C%250A%255Cquad%255C%253B%2520-4%2520%255C%253B%255C%253B%2520-4%2520%255C%255C%250A%255Chline%250Ax%255E2%253D-4%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B-4%257D%255C%255C%250Ax%253D%255Cpm%25202i%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2+4=0 \\
+\quad\; -4 \;\; -4 \\
+\hline
+x^2=-4 \\
+\sqrt{x^2}=\sqrt{-4}\\
+x=\pm 2i
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2+4=0 \\
+\quad\; -4 \;\; -4 \\
+\hline
+x^2=-4 \\
+\sqrt{x^2}=\sqrt{-4}\\
+x=\pm 2i
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Now, we can solve the second factor using square roots as well.</li>
+<li><img class="equation_image" title="\begin{array}
+&amp;x^2-4=0 \\
+\quad\; +4 \;\; +4 \\
+\hline
+x^2=4 \\
+\sqrt{x^2}=\sqrt{4} \\
+x=\pm 2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-4%253D0%2520%255C%255C%250A%255Cquad%255C%253B%2520%252B4%2520%255C%253B%255C%253B%2520%252B4%2520%255C%255C%250A%255Chline%250Ax%255E2%253D4%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B4%257D%2520%255C%255C%250Ax%253D%255Cpm%25202%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-4=0 \\
+\quad\; +4 \;\; +4 \\
+\hline
+x^2=4 \\
+\sqrt{x^2}=\sqrt{4} \\
+x=\pm 2
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-4=0 \\
+\quad\; +4 \;\; +4 \\
+\hline
+x^2=4 \\
+\sqrt{x^2}=\sqrt{4} \\
+x=\pm 2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p>Notice that we have 4 solutions in this polynomial since the original was a quartic with a degree of 4. The number of solutions will always equal the degree of the original polynomial.</p>
+<p><span style="color: #e62429;"><strong>Answer: <img class="equation_image" title="\{-2i, 2i, -2, 2\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B-2i%252C%25202i%252C%2520-2%252C%25202%255C%257D?scale=1" alt="LaTeX: \{-2i, 2i, -2, 2\}" data-equation-content="\{-2i, 2i, -2, 2\}" data-ignore-a11y-check="" loading="lazy"></strong></span></p>
+<h4><span style="color: #e59b10;"><br><br>Example 4</span></h4>
+<p>Solve the polynomial.</p>
+<p><img class="equation_image" title="x^4-39x^2+380=0" src="https://optimadomi.instructure.com/equation_images/x%255E4-39x%255E2%252B380%253D0?scale=1" alt="LaTeX: x^4-39x^2+380=0" data-equation-content="x^4-39x^2+380=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. We begin by factoring the polynomial so that we can use the zero-product property.</p>
+<ul>
+<li>We notice this polynomial has 3 terms and is a quartic in quadratic format. We look for factors of 380 that will combine to make \(-39\).</li>
+<li>We find that <img class="equation_image" title="-19\cdot -20=380\quad and \quad -19+-20=-39" src="https://optimadomi.instructure.com/equation_images/-19%255Ccdot%2520-20%253D380%255Cquad%2520and%2520%255Cquad%2520-19%252B-20%253D-39?scale=1" alt="LaTeX: -19\cdot -20=380\quad and \quad -19+-20=-39" data-equation-content="-19\cdot -20=380\quad and \quad -19+-20=-39" data-ignore-a11y-check="" loading="lazy">.</li>
+<li><img class="equation_image" title="x^4-39x^2+380=0 \\
+(x^2-19)(x^2-20) = 0 \\" src="https://optimadomi.instructure.com/equation_images/x%255E4-39x%255E2%252B380%253D0%2520%255C%255C%250A(x%255E2-19)(x%255E2-20)%2520%253D%25200%2520%255C%255C?scale=1" alt="LaTeX: x^4-39x^2+380=0 \\
+(x^2-19)(x^2-20) = 0 \\" data-equation-content="x^4-39x^2+380=0 \\
+(x^2-19)(x^2-20) = 0 \\" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>2. Now that we have factored the polynomial, we can apply the zero-product property to the factors.&nbsp;</p>
+<ul>
+<li>We will set each factor equal to 0 and solve for each factor to find the solutions.</li>
+<li><img class="equation_image" title="(x^2-19)(x^2-20)=0 \\
+x^2-19=0\; or\; x^2-20=0" src="https://optimadomi.instructure.com/equation_images/(x%255E2-19)(x%255E2-20)%253D0%2520%255C%255C%250Ax%255E2-19%253D0%255C%253B%2520or%255C%253B%2520x%255E2-20%253D0?scale=1" alt="LaTeX: (x^2-19)(x^2-20)=0 \\
+x^2-19=0\; or\; x^2-20=0" data-equation-content="(x^2-19)(x^2-20)=0 \\
+x^2-19=0\; or\; x^2-20=0" data-ignore-a11y-check="" loading="lazy"></li>
+<li>We will solve the first factor using square roots.<br>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;x^2-19=0 \\
+\quad\; +19 \;\; +19 \\
+\hline
+x^2=19 \\
+\sqrt{x^2}=\sqrt{19}\\
+x=\pm \sqrt{19}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-19%253D0%2520%255C%255C%250A%255Cquad%255C%253B%2520%252B19%2520%255C%253B%255C%253B%2520%252B19%2520%255C%255C%250A%255Chline%250Ax%255E2%253D19%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B19%257D%255C%255C%250Ax%253D%255Cpm%2520%255Csqrt%257B19%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-19=0 \\
+\quad\; +19 \;\; +19 \\
+\hline
+x^2=19 \\
+\sqrt{x^2}=\sqrt{19}\\
+x=\pm \sqrt{19}
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-19=0 \\
+\quad\; +19 \;\; +19 \\
+\hline
+x^2=19 \\
+\sqrt{x^2}=\sqrt{19}\\
+x=\pm \sqrt{19}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Now, we can solve the second factor using square roots as well.</li>
+<li><img class="equation_image" title="\begin{array}
+&amp;x^2-20=0 \\
+\quad\; +20 \;\; +20 \\
+\hline
+x^2=20 \\
+\sqrt{x^2}=\sqrt{20} \\
+x=\pm 2\sqrt{5}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-20%253D0%2520%255C%255C%250A%255Cquad%255C%253B%2520%252B20%2520%255C%253B%255C%253B%2520%252B20%2520%255C%255C%250A%255Chline%250Ax%255E2%253D20%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B20%257D%2520%255C%255C%250Ax%253D%255Cpm%25202%255Csqrt%257B5%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-20=0 \\
+\quad\; +20 \;\; +20 \\
+\hline
+x^2=20 \\
+\sqrt{x^2}=\sqrt{20} \\
+x=\pm 2\sqrt{5}
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-20=0 \\
+\quad\; +20 \;\; +20 \\
+\hline
+x^2=20 \\
+\sqrt{x^2}=\sqrt{20} \\
+x=\pm 2\sqrt{5}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p>Notice that we have 4 solutions in this polynomial since the original was a quartic with a degree of 4. The number of solutions will always equal the degree of the original polynomial.</p>
+<p><span style="color: #e62429;"><strong>Answer: <img class="equation_image" title="\{-\sqrt{19}, -2\sqrt{5}, \sqrt{19}, 2\sqrt{5}\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B-%255Csqrt%257B19%257D%252C%2520-2%255Csqrt%257B5%257D%252C%2520%255Csqrt%257B19%257D%252C%25202%255Csqrt%257B5%257D%255C%257D?scale=1" alt="LaTeX: \{-\sqrt{19}, -2\sqrt{5}, \sqrt{19}, 2\sqrt{5}\}" data-equation-content="\{-\sqrt{19}, -2\sqrt{5}, \sqrt{19}, 2\sqrt{5}\}" data-ignore-a11y-check="" loading="lazy"></strong></span></p>
+<h4><span style="color: #e59b10;"><br><br>Example 5</span></h4>
+<p>Solve the polynomial.</p>
+<p><img class="equation_image" title="x^4-10x^2+25=0" src="https://optimadomi.instructure.com/equation_images/x%255E4-10x%255E2%252B25%253D0?scale=1" alt="LaTeX: x^4-10x^2+25=0" data-equation-content="x^4-10x^2+25=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. We begin by factoring the polynomial so that we can use the zero-product property.</p>
+<ul>
+<li>We notice this polynomial has 3 terms and is a quartic in quadratic format. We also notice that 25 is a perfect square and <img class="equation_image" title="-5\cdot -5=25 \quad and \quad -5+-5=-10" src="https://optimadomi.instructure.com/equation_images/-5%255Ccdot%2520-5%253D25%2520%255Cquad%2520and%2520%255Cquad%2520-5%252B-5%253D-10?scale=1" alt="LaTeX: -5\cdot -5=25 \quad and \quad -5+-5=-10" data-equation-content="-5\cdot -5=25 \quad and \quad -5+-5=-10" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>We can factor as a perfect square trinomial.</li>
+<li><img class="equation_image" title="x^4-10x^2+25=0 \\
+(x^2-5)^2 = 0 \\" src="https://optimadomi.instructure.com/equation_images/x%255E4-10x%255E2%252B25%253D0%2520%255C%255C%250A(x%255E2-5)%255E2%2520%253D%25200%2520%255C%255C?scale=1" alt="LaTeX: x^4-10x^2+25=0 \\
+(x^2-5)^2 = 0 \\" data-equation-content="x^4-10x^2+25=0 \\
+(x^2-5)^2 = 0 \\" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>2. Now that we have factored the polynomial, we can apply the zero-product property to the factors.&nbsp;</p>
+<ul>
+<li>We will set each factor equal to 0 and solve for each factor to find the solutions. Since our factor is squared, that means <img class="equation_image" title="(x^2-5)^2 \implies (x^2-5)(x^2-5)" src="https://optimadomi.instructure.com/equation_images/(x%255E2-5)%255E2%2520%255Cimplies%2520(x%255E2-5)(x%255E2-5)?scale=1" alt="LaTeX: (x^2-5)^2 \implies (x^2-5)(x^2-5)" data-equation-content="(x^2-5)^2 \implies (x^2-5)(x^2-5)" data-ignore-a11y-check="" loading="lazy">.</li>
+<li><img class="equation_image" title="(x^2-5)^2=0 \\
+x^2-5=0" src="https://optimadomi.instructure.com/equation_images/(x%255E2-5)%255E2%253D0%2520%255C%255C%250Ax%255E2-5%253D0?scale=1" alt="LaTeX: (x^2-5)^2=0 \\
+x^2-5=0" data-equation-content="(x^2-5)^2=0 \\
+x^2-5=0" data-ignore-a11y-check="" loading="lazy"></li>
+<li>The factor will represent a double root since both factors are the same. We only need to solve one, and now it represents a double root, which means it repeats.<br>
+<ul>
+<li><img class="equation_image" title="\begin{array}
+&amp;x^2-5=0 \\
+\quad\; +5 \;\; +5 \\
+\hline
+x^2=5 \\
+\sqrt{x^2}=\sqrt{5}\\
+x=\pm \sqrt{5}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-5%253D0%2520%255C%255C%250A%255Cquad%255C%253B%2520%252B5%2520%255C%253B%255C%253B%2520%252B5%2520%255C%255C%250A%255Chline%250Ax%255E2%253D5%2520%255C%255C%250A%255Csqrt%257Bx%255E2%257D%253D%255Csqrt%257B5%257D%255C%255C%250Ax%253D%255Cpm%2520%255Csqrt%257B5%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-5=0 \\
+\quad\; +5 \;\; +5 \\
+\hline
+x^2=5 \\
+\sqrt{x^2}=\sqrt{5}\\
+x=\pm \sqrt{5}
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-5=0 \\
+\quad\; +5 \;\; +5 \\
+\hline
+x^2=5 \\
+\sqrt{x^2}=\sqrt{5}\\
+x=\pm \sqrt{5}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p>We have 2 solutions, but they repeat, which makes the total 4 solutions we need for the quartic. However, we do not write repeating solutions. There are times when you will have repeating solutions, and the number of solutions in the set does not total the degree of the polynomial. This is an example of that.</p>
+<p><span style="color: #e62429;"><strong>Answer: <img class="equation_image" title="\{-\sqrt{5}, \sqrt{5}\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B-%255Csqrt%257B5%257D%252C%2520%255Csqrt%257B5%257D%255C%257D?scale=1" alt="LaTeX: \{-\sqrt{5}, \sqrt{5}\}" data-equation-content="\{-\sqrt{5}, \sqrt{5}\}" data-ignore-a11y-check="" loading="lazy"></strong></span></p>
+<h4><span style="color: #e59b10;"><br><br>Example 6</span></h4>
+<p>Solve the polynomial.</p>
+<p><img class="equation_image" title="x^5-x^4-6x^3=0" src="https://optimadomi.instructure.com/equation_images/x%255E5-x%255E4-6x%255E3%253D0?scale=1" alt="LaTeX: x^5-x^4-6x^3=0" data-equation-content="x^5-x^4-6x^3=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. We begin by factoring the polynomial so that we can use the zero-product property.</p>
+<ul>
+<li>We notice this polynomial has a GCF of <img class="equation_image" title="x^3" src="https://optimadomi.instructure.com/equation_images/x%255E3?scale=1" alt="LaTeX: x^3" data-equation-content="x^3" data-ignore-a11y-check="" loading="lazy"> that we will factor out first.</li>
+<li><img class="equation_image" title="x^5-x^4-6x^3=0 \\
+x^3(x^2-x-6)=0" src="https://optimadomi.instructure.com/equation_images/x%255E5-x%255E4-6x%255E3%253D0%2520%255C%255C%250Ax%255E3(x%255E2-x-6)%253D0?scale=1" alt="LaTeX: x^5-x^4-6x^3=0 \\
+x^3(x^2-x-6)=0" data-equation-content="x^5-x^4-6x^3=0 \\
+x^3(x^2-x-6)=0" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Next, we will check on factoring the quadratic left in the parenthesis. Are there factors in \(-6) that combine to make \(-1\).</li>
+<li><img class="equation_image" title="x^3(x^2-x-6)=0 \\
+x^3(x-3)(x+2) = 0 \\" src="https://optimadomi.instructure.com/equation_images/x%255E3(x%255E2-x-6)%253D0%2520%255C%255C%250Ax%255E3(x-3)(x%252B2)%2520%253D%25200%2520%255C%255C?scale=1" alt="LaTeX: x^3(x^2-x-6)=0 \\
+x^3(x-3)(x+2) = 0 \\" data-equation-content="x^3(x^2-x-6)=0 \\
+x^3(x-3)(x+2) = 0 \\" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>2. Now that we have factored the polynomial, we can apply the zero-product property to the factors.&nbsp;</p>
+<ul>
+<li>We will set each factor equal to 0 and solve for each factor to find the solutions.</li>
+<li><img class="equation_image" title="x^3(x-3)(x+2)=0 \\
+x^3=0\; (triple root) \\
+x-3=0 \\
+x+2=0" src="https://optimadomi.instructure.com/equation_images/x%255E3(x-3)(x%252B2)%253D0%2520%255C%255C%250Ax%255E3%253D0%255C%253B%2520(triple%2520root)%2520%255C%255C%250Ax-3%253D0%2520%255C%255C%250Ax%252B2%253D0?scale=1" alt="LaTeX: x^3(x-3)(x+2)=0 \\
+x^3=0\; (triple root) \\
+x-3=0 \\
+x+2=0" data-equation-content="x^3(x-3)(x+2)=0 \\
+x^3=0\; (triple root) \\
+x-3=0 \\
+x+2=0" data-ignore-a11y-check="" loading="lazy"></li>
+<li>The first factor is cubed and will represent a triple root.<br>
+<ul>
+<li><img class="equation_image" title="x^3=0 \\
+\sqrt[3]{x^3} =\sqrt[3]{0} \\
+x=0" src="https://optimadomi.instructure.com/equation_images/x%255E3%253D0%2520%255C%255C%250A%255Csqrt%255B3%255D%257Bx%255E3%257D%2520%253D%255Csqrt%255B3%255D%257B0%257D%2520%255C%255C%250Ax%253D0?scale=1" alt="LaTeX: x^3=0 \\
+\sqrt[3]{x^3} =\sqrt[3]{0} \\
+x=0" data-equation-content="x^3=0 \\
+\sqrt[3]{x^3} =\sqrt[3]{0} \\
+x=0" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Now, we can solve the remaining 2 factors as linear equations.</li>
+<li><img class="equation_image" title="\begin{array}
+&amp;x-3=0 \\
+\quad +3 \;+3 \\
+\hline
+x=3
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-3%253D0%2520%255C%255C%250A%255Cquad%2520%252B3%2520%255C%253B%252B3%2520%255C%255C%250A%255Chline%250Ax%253D3%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-3=0 \\
+\quad +3 \;+3 \\
+\hline
+x=3
+\end{array}" data-equation-content="\begin{array}
+&amp;x-3=0 \\
+\quad +3 \;+3 \\
+\hline
+x=3
+\end{array}" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="\begin{array}
+&amp;x+2=0 \\
+\quad -2\;-2 \\
+\hline
+x=-2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%252B2%253D0%2520%255C%255C%250A%255Cquad%2520-2%255C%253B-2%2520%255C%255C%250A%255Chline%250Ax%253D-2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x+2=0 \\
+\quad -2\;-2 \\
+\hline
+x=-2
+\end{array}" data-equation-content="\begin{array}
+&amp;x+2=0 \\
+\quad -2\;-2 \\
+\hline
+x=-2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>We have 3 solutions, but the first solution represents a triple root, which makes the total 5 solutions we need for the quartic. However, we do not write repeating solutions. There are times when you will have repeating solutions, and the number of solutions in the set does not total the degree of the polynomial. This is an example of that.</p>
+<p><span style="color: #e62429;"><strong>Answer: <img class="equation_image" title="\{-2,0,3\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B-2%252C0%252C3%255C%257D?scale=1" alt="LaTeX: \{-2,0,3\}" data-equation-content="\{-2,0,3\}" data-ignore-a11y-check="" loading="lazy"></strong></span></p>
+<h4 data-start="4058" data-end="4074"><strong><br><br>Conclusion</strong></h4>
+<p data-start="4075" data-end="4634">In this lesson, we explored how the <strong data-start="4111" data-end="4136">Zero-Product Property</strong> allows us to solve polynomial equations once they are factored. By applying factoring techniques such as GCF, grouping, quadratic structures, and special products, we can rewrite higher-degree polynomials as products of simpler factors. Setting each factor equal to zero gives the solutions, which may be real or complex. This knowledge is essential for solving polynomial equations in one variable and will connect directly to graphing polynomials and analyzing their zeros in upcoming lessons.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1408" data-end="1493">1. How can factoring techniques help solve polynomial equations of degree 3 or higher?</p>
+<p data-start="1408" data-end="1493"><span style="font-size: 1rem;">2. What does the zero-product property tell us about solving factored polynomial equations?</span></p>
+<p data-start="1408" data-end="1493"><span style="font-size: 1rem;">3. In what ways do the zeros of a polynomial connect to its graph and real-world interpretations?</span></p>
+<p data-start="1408" data-end="1493"><span style="font-size: 1rem;">4. How do real and complex solutions appear when solving higher-degree polynomial equations?</span></p>
+<p data-start="1408" data-end="1493"><span style="font-size: 1rem;">5. How can solving higher-degree equations be applied to mathematical models in real-world contexts?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.07 &middot; Solving Polynomial Equations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

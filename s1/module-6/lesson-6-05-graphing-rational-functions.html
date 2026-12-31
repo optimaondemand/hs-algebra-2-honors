@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.05 Graphing Rational Functions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Rational Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Graphing Rational Functions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p data-start="1836" data-end="1934"><strong data-start="1836" data-end="1849">Asymptote:</strong>&nbsp;A line that a graph approaches but never touches; may be vertical or horizontal.</p>
+<p data-start="1937" data-end="2054"><strong data-start="1937" data-end="1952">Denominator:</strong>&nbsp;The part of a fraction or rational expression below the fraction bar that represents the divisor.</p>
+<p data-start="2057" data-end="2211"><strong data-start="2057" data-end="2065">Hole:</strong>&nbsp;A point on the graph of a rational function where the function is undefined due to a canceled common factor in the numerator and denominator.</p>
+<p data-start="2214" data-end="2356"><strong data-start="2214" data-end="2238">Horizontal Asymptote:</strong>&nbsp;A horizontal line that the graph of a rational function approaches as x approaches positive or negative infinity.</p>
+<p data-start="2359" data-end="2472"><strong data-start="2359" data-end="2372">Intercept:</strong>&nbsp;A point where the graph of a function crosses the x-axis (x-intercept) or y-axis (y-intercept).</p>
+<p data-start="2475" data-end="2591"><strong data-start="2475" data-end="2488">Numerator:</strong>&nbsp;The part of a fraction or rational expression above the fraction bar that represents the dividend.</p>
+<p data-start="2594" data-end="2683"><strong data-start="2594" data-end="2615">Rational Function:</strong>&nbsp;A function that can be written as the ratio of two polynomials.</p>
+<p data-start="2686" data-end="2795"><strong data-start="2686" data-end="2705">Table of Values:</strong>&nbsp;A set of ordered pairs used to determine points for plotting the graph of a function.</p>
+<p data-start="2798" data-end="2972"><strong data-start="2798" data-end="2820">Vertical Asymptote:</strong>&nbsp;A vertical line that a rational function’s graph approaches but does not cross, occurring where the denominator equals zero without being canceled.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>Rational functions often have graphs that look very different from linear, quadratic, or exponential functions. Instead of being continuous curves, they can break apart, approach lines they never touch, or have missing points. These behaviors are controlled by the <strong data-start="649" data-end="665">key features</strong> of the rational function—its <strong data-start="695" data-end="732">intercepts, asymptotes, and holes</strong>.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Graphing Rational Functions</strong></h4>
+<p data-start="737" data-end="824">In this lesson, you will learn how to analyze a rational function’s equation to find:</p>
+<ul data-start="825" data-end="938">
+<li data-start="825" data-end="866">
+<p data-start="827" data-end="866"><strong data-start="827" data-end="843">x-intercepts</strong> and <strong data-start="848" data-end="864">y-intercepts</strong></p>
+</li>
+<li data-start="867" data-end="880">
+<p data-start="869" data-end="880"><strong data-start="869" data-end="878">holes</strong></p>
+</li>
+<li data-start="881" data-end="908">
+<p data-start="883" data-end="908"><strong data-start="883" data-end="906">vertical asymptotes</strong></p>
+</li>
+<li data-start="909" data-end="938">
+<p data-start="911" data-end="938"><strong data-start="911" data-end="936">horizontal asymptotes</strong></p>
+</li>
+</ul>
+<p data-start="940" data-end="1120">Then you’ll learn how to <strong data-start="965" data-end="1016">use these features together to sketch the graph</strong> of the function. By the end, you’ll see how each part of the function’s equation helps shape its graph.</p>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Steps for Sketching a Rational Function</strong></h4>
+<p data-start="1175" data-end="1234">To sketch a rational function, follow these steps in order:</p>
+<ol data-start="1236" data-end="2132">
+<li data-start="1236" data-end="1306">
+<p data-start="1239" data-end="1306"><strong data-start="1239" data-end="1262">Simplify and factor</strong> the numerator and denominator completely.</p>
+</li>
+<li data-start="1307" data-end="1412">
+<p data-start="1310" data-end="1412"><strong data-start="1310" data-end="1324">Find holes</strong> – Cancel any common factors and note where the function is undefined because of them.</p>
+</li>
+<li data-start="1413" data-end="1493">
+<p data-start="1416" data-end="1493"><strong data-start="1416" data-end="1444">Find vertical asymptotes</strong> – Set the remaining denominator equal to zero.</p>
+</li>
+<li data-start="1494" data-end="1862">
+<p data-start="1497" data-end="1553"><strong data-start="1497" data-end="1530">Find the horizontal asymptote</strong> – Use the degree rule:</p>
+<ul data-start="1557" data-end="1862">
+<li data-start="1557" data-end="1619">
+<p data-start="1559" data-end="1619">If degree of numerator &lt; degree of denominator → \(y=0\)</p>
+</li>
+<li data-start="1623" data-end="1747">
+<p data-start="1625" data-end="1747">If degrees are equal → <img class="equation_image" title="y=\Large \frac{leading\; coefficient\; of\; numerator}{leading\; coefficient\; of\; denominator}" src="https://optimadomi.instructure.com/equation_images/y%253D%255CLarge%2520%255Cfrac%257Bleading%255C%253B%2520coefficient%255C%253B%2520of%255C%253B%2520numerator%257D%257Bleading%255C%253B%2520coefficient%255C%253B%2520of%255C%253B%2520denominator%257D?scale=1" alt="LaTeX: y=\Large \frac{leading\; coefficient\; of\; numerator}{leading\; coefficient\; of\; denominator}" data-equation-content="y=\Large \frac{leading\; coefficient\; of\; numerator}{leading\; coefficient\; of\; denominator}" data-ignore-a11y-check="" loading="lazy"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord"><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist-s">​</span></span></span></span></span></span></span></span></p>
+</li>
+<li data-start="1751" data-end="1862">
+<p data-start="1753" data-end="1862">If degree of numerator &gt; degree of denominator → No horizontal asymptote (there may be a slant one instead)</p>
+</li>
+</ul>
+</li>
+<li data-start="1863" data-end="1944">
+<p data-start="1866" data-end="1944"><strong data-start="1866" data-end="1887">Find x-intercepts</strong> – Set the numerator equal to zero (after simplifying).</p>
+</li>
+<li data-start="1945" data-end="2029">
+<p data-start="1948" data-end="2029"><strong data-start="1948" data-end="1972">Find the y-intercept</strong> – Substitute \(x=0\) into the simplified function.</p>
+</li>
+<li data-start="2030" data-end="2132">
+<p data-start="2033" data-end="2132"><strong data-start="2033" data-end="2079">Plot the asymptotes, holes, and intercepts</strong>, then sketch the graph approaching the asymptotes.</p>
+</li>
+</ol>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Sketch a graph of the rational function.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{x^2-x-6}{x^2-9}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257Bx%255E2-x-6%257D%257Bx%255E2-9%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{x^2-x-6}{x^2-9}" data-equation-content="f(x)=\Large \frac{x^2-x-6}{x^2-9}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Factor the numerator and denominator.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{x^2-x-6}{x^2-9} \\
+f(x)=\Large \frac{(x-3)(x+2)}{(x+3)(x-3)}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257Bx%255E2-x-6%257D%257Bx%255E2-9%257D%2520%255C%255C%250Af(x)%253D%255CLarge%2520%255Cfrac%257B(x-3)(x%252B2)%257D%257B(x%252B3)(x-3)%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{x^2-x-6}{x^2-9} \\
+f(x)=\Large \frac{(x-3)(x+2)}{(x+3)(x-3)}" data-equation-content="f(x)=\Large \frac{x^2-x-6}{x^2-9} \\
+f(x)=\Large \frac{(x-3)(x+2)}{(x+3)(x-3)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Find the discontinuities by setting the factors in the denominator equal to 0.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x+3=0 \\
+\phantom{x}-3\;\;-3 \\
+\hline
+x=-3 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%252B3%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D-3%255C%253B%255C%253B-3%2520%255C%255C%250A%255Chline%250Ax%253D-3%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x+3=0 \\
+\phantom{x}-3\;\;-3 \\
+\hline
+x=-3 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x+3=0 \\
+\phantom{x}-3\;\;-3 \\
+\hline
+x=-3 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="\begin{array}
+&amp;x-3=0 \\
+\phantom{x}+3\;\;+3 \\
+\hline
+x=3 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-3%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B3%255C%253B%255C%253B%252B3%2520%255C%255C%250A%255Chline%250Ax%253D3%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-3=0 \\
+\phantom{x}+3\;\;+3 \\
+\hline
+x=3 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x-3=0 \\
+\phantom{x}+3\;\;+3 \\
+\hline
+x=3 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Simplify the function by canceling out any common factors.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{x+2}{x+3}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{x+2}{x+3}" data-equation-content="f(x)=\Large \frac{x+2}{x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 4: Identify what type of discontinuities the excluded values are. For holes, be sure to substitute them back in to find the corresponding y-value.</p>
+<p>\(x=-3\) came from the factor \(x+3\) which remained after simplifying.</p>
+<p>\(x=-3\) is a vertical asymptote. We will draw this as a vertical dashed line through \(x=-3\).</p>
+<p>The value \(x=3\) came from the factor \(x-3\) which canceled out. This represents a hole. We will substitute it into the simplified function to find the corresponding y-value.</p>
+<p><img class="equation_image" title="f(3)=\Large \frac{3+2}{3+3} \\
+f(3)=\Large \frac{5}{6}" src="https://optimadomi.instructure.com/equation_images/f(3)%253D%255CLarge%2520%255Cfrac%257B3%252B2%257D%257B3%252B3%257D%2520%255C%255C%250Af(3)%253D%255CLarge%2520%255Cfrac%257B5%257D%257B6%257D?scale=1" alt="LaTeX: f(3)=\Large \frac{3+2}{3+3} \\
+f(3)=\Large \frac{5}{6}" data-equation-content="f(3)=\Large \frac{3+2}{3+3} \\
+f(3)=\Large \frac{5}{6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>There is a hole at \((3,\frac{5}{6})\).</p>
+<p>Holes are drawn as open circles as this is a point on the graph where is discontinuous.</p>
+<p>Step 4: Identify the horizontal asymptote.</p>
+<p>Degree of Numerator = 2</p>
+<p>Degree of Denominator = 2</p>
+<p>Degrees are Equal, Horizontal Asymptote: \(y=\frac{1}{1}=1\).</p>
+<p>We will represent this as a horizontal dashed line through \(y=1\).</p>
+<p>Step 5: Find the x-intercepts. Set the numerator of the simplified function equal to 0.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%252B2%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D-2%255C%253B%255C%253B-2%2520%255C%255C%250A%255Chline%250Ax%253D-2%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 6: Find the y-intercepts by substituting 0 in for x.</p>
+<p><img class="equation_image" title="f(0)=\frac{0+2}{0+3} \\
+f(0)=\frac{2}{3} \\
+(0, \frac{2}{3})" src="https://optimadomi.instructure.com/equation_images/f(0)%253D%255Cfrac%257B0%252B2%257D%257B0%252B3%257D%2520%255C%255C%250Af(0)%253D%255Cfrac%257B2%257D%257B3%257D%2520%255C%255C%250A(0%252C%2520%255Cfrac%257B2%257D%257B3%257D)?scale=1" alt="LaTeX: f(0)=\frac{0+2}{0+3} \\
+f(0)=\frac{2}{3} \\
+(0, \frac{2}{3})" data-equation-content="f(0)=\frac{0+2}{0+3} \\
+f(0)=\frac{2}{3} \\
+(0, \frac{2}{3})" data-ignore-a11y-check="" loading="lazy"></p>
+<p>The graph will have two curves on either side of the vertical asymptote, \(x=-3\). The curves will approach the horizontal asymptote of \(y=1\).</p>
+<p>It crosses the x-axis at \(x=-2\) and the y-axis at \(y=\frac{2}{3}\). There is also a hole at \((3,\frac{5}{6})\).</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p><img id="1057259" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L05IMGRationalGraphEx1.png" alt="MAT11M06L05IMGRationalGraphEx1.png" width="671" height="444" loading="lazy"></p>
+<h4><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p>Sketch a graph of the rational function.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{x^2+2x-3}{x^2-4}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257Bx%255E2%252B2x-3%257D%257Bx%255E2-4%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{x^2+2x-3}{x^2-4}" data-equation-content="f(x)=\Large \frac{x^2+2x-3}{x^2-4}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Factor the numerator and denominator.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{x^2+2x-3}{x^2-4} \\
+f(x)=\Large \frac{(x+3)(x-1)}{(x+2)(x-2)}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257Bx%255E2%252B2x-3%257D%257Bx%255E2-4%257D%2520%255C%255C%250Af(x)%253D%255CLarge%2520%255Cfrac%257B(x%252B3)(x-1)%257D%257B(x%252B2)(x-2)%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{x^2+2x-3}{x^2-4} \\
+f(x)=\Large \frac{(x+3)(x-1)}{(x+2)(x-2)}" data-equation-content="f(x)=\Large \frac{x^2+2x-3}{x^2-4} \\
+f(x)=\Large \frac{(x+3)(x-1)}{(x+2)(x-2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Find the discontinuities by setting the factors in the denominator equal to 0.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%252B2%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D-2%255C%253B%255C%253B-2%2520%255C%255C%250A%255Chline%250Ax%253D-2%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="\begin{array}
+&amp;x-2=0 \\
+\phantom{x}+2\;\;+2 \\
+\hline
+x=2 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-2%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B2%255C%253B%255C%253B%252B2%2520%255C%255C%250A%255Chline%250Ax%253D2%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-2=0 \\
+\phantom{x}+2\;\;+2 \\
+\hline
+x=2 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x-2=0 \\
+\phantom{x}+2\;\;+2 \\
+\hline
+x=2 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Simplify the function by canceling out any common factors.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{(x+3)(x-1)}{(x+2)(x-2)}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257B(x%252B3)(x-1)%257D%257B(x%252B2)(x-2)%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{(x+3)(x-1)}{(x+2)(x-2)}" data-equation-content="f(x)=\Large \frac{(x+3)(x-1)}{(x+2)(x-2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 4: Identify what type of discontinuities the excluded values are. For holes, be sure to substitute them back in to find the corresponding y-value.</p>
+<p>\(x=-2\) came from the factor \(x+2\) which remained after simplifying.</p>
+<p>\(x=-2\) is a vertical asymptote. We will draw this as a vertical dashed line through \(x=-2\).</p>
+<p>The value \(x=2\) came from the factor \(x-2\), which also remained since no factors canceled out.</p>
+<p>\(x=2\) is also a vertical asymptote, which we will draw as a dashed line through \(x=2\).</p>
+<p>There are no holes.</p>
+<p>Step 4: Identify the horizontal asymptote.</p>
+<p>Degree of Numerator = 2</p>
+<p>Degree of Denominator = 2</p>
+<p>Degrees are Equal, Horizontal Asymptote: \(y=\frac{1}{1}=1\).</p>
+<p>We will represent this as a horizontal dashed line through \(y=1\).</p>
+<p>Step 5: Find the x-intercepts. Set the numerator of the simplified function equal to 0.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x+3=0 \\
+\phantom{x}-3\;\;-3 \\
+\hline
+x=-3 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%252B3%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D-3%255C%253B%255C%253B-3%2520%255C%255C%250A%255Chline%250Ax%253D-3%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x+3=0 \\
+\phantom{x}-3\;\;-3 \\
+\hline
+x=-3 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x+3=0 \\
+\phantom{x}-3\;\;-3 \\
+\hline
+x=-3 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="\begin{array}
+&amp;x-1=0 \\
+\phantom{x}+1\;\;+1 \\
+\hline
+x=1 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-1%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B1%255C%253B%255C%253B%252B1%2520%255C%255C%250A%255Chline%250Ax%253D1%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-1=0 \\
+\phantom{x}+1\;\;+1 \\
+\hline
+x=1 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x-1=0 \\
+\phantom{x}+1\;\;+1 \\
+\hline
+x=1 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>There are two x-intercepts at \((-3,0)\) and \((1,0)\)</p>
+<p>Step 6: Find the y-intercepts by substituting 0 in for x.</p>
+<p><img class="equation_image" title="f(0)=\frac{(0+3)(0-1)}{(0+2)(0-2)} \\
+f(0)=\frac{(3)(-1)}{(2)(-2)} \\
+f(0)= \frac{-3}{-4} \\
+f(0)= \frac{3}{4} \\
+(0, \frac{3}{4})" src="https://optimadomi.instructure.com/equation_images/f(0)%253D%255Cfrac%257B(0%252B3)(0-1)%257D%257B(0%252B2)(0-2)%257D%2520%255C%255C%250Af(0)%253D%255Cfrac%257B(3)(-1)%257D%257B(2)(-2)%257D%2520%255C%255C%250Af(0)%253D%2520%255Cfrac%257B-3%257D%257B-4%257D%2520%255C%255C%250Af(0)%253D%2520%255Cfrac%257B3%257D%257B4%257D%2520%255C%255C%250A(0%252C%2520%255Cfrac%257B3%257D%257B4%257D)?scale=1" alt="LaTeX: f(0)=\frac{(0+3)(0-1)}{(0+2)(0-2)} \\
+f(0)=\frac{(3)(-1)}{(2)(-2)} \\
+f(0)= \frac{-3}{-4} \\
+f(0)= \frac{3}{4} \\
+(0, \frac{3}{4})" data-equation-content="f(0)=\frac{(0+3)(0-1)}{(0+2)(0-2)} \\
+f(0)=\frac{(3)(-1)}{(2)(-2)} \\
+f(0)= \frac{-3}{-4} \\
+f(0)= \frac{3}{4} \\
+(0, \frac{3}{4})" data-ignore-a11y-check="" loading="lazy"></p>
+<p>The graph will have three curves due to having 2 vertical asymptotes, \(x=-2\) and \(x=2\). The curves will approach the horizontal asymptote of \(y=1\).</p>
+<p>It crosses the x-axis at \(x=-3\) and \(x=1\) and the y-axis at \(y=\frac{3}{4}\).</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p><span style="color: #e62429;"><strong><img id="1057447" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L05IMGRationalGraphEx2.png" alt="MAT11M06L05IMGRationalGraphEx2.png" width="782" height="412" loading="lazy"></strong></span></p>
+<h4><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Sketch a graph of the rational function.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{-8}{x^2-4}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257B-8%257D%257Bx%255E2-4%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{-8}{x^2-4}" data-equation-content="f(x)=\Large \frac{-8}{x^2-4}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Factor the numerator and denominator.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{-8}{x^2-4} \\
+f(x)=\Large \frac{-8}{(x+2)(x-2)}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257B-8%257D%257Bx%255E2-4%257D%2520%255C%255C%250Af(x)%253D%255CLarge%2520%255Cfrac%257B-8%257D%257B(x%252B2)(x-2)%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{-8}{x^2-4} \\
+f(x)=\Large \frac{-8}{(x+2)(x-2)}" data-equation-content="f(x)=\Large \frac{-8}{x^2-4} \\
+f(x)=\Large \frac{-8}{(x+2)(x-2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Find the discontinuities by setting the factors in the denominator equal to 0.</p>
+<p>&nbsp;<img class="equation_image" title="\begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%252B2%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D-2%255C%253B%255C%253B-2%2520%255C%255C%250A%255Chline%250Ax%253D-2%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x+2=0 \\
+\phantom{x}-2\;\;-2 \\
+\hline
+x=-2 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="\begin{array}
+&amp;x-2=0 \\
+\phantom{x}+2\;\;+2 \\
+\hline
+x=2 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x-2%253D0%2520%255C%255C%250A%255Cphantom%257Bx%257D%252B2%255C%253B%255C%253B%252B2%2520%255C%255C%250A%255Chline%250Ax%253D2%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x-2=0 \\
+\phantom{x}+2\;\;+2 \\
+\hline
+x=2 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;x-2=0 \\
+\phantom{x}+2\;\;+2 \\
+\hline
+x=2 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 3: Simplify the function by canceling out any common factors.</p>
+<p><img class="equation_image" title="f(x)=\Large \frac{-8}{(x+2)(x-2)}" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255CLarge%2520%255Cfrac%257B-8%257D%257B(x%252B2)(x-2)%257D?scale=1" alt="LaTeX: f(x)=\Large \frac{-8}{(x+2)(x-2)}" data-equation-content="f(x)=\Large \frac{-8}{(x+2)(x-2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>No factors cancel.</p>
+<p>Step 4: Identify what type of discontinuities the excluded values are. For holes, be sure to substitute them back in to find the corresponding y-value.</p>
+<p>\(x=-2\) came from the factor \(x+2\) which remained after simplifying.</p>
+<p>\(x=-2\) is a vertical asymptote. We will draw this as a vertical dashed line through \(x=-2\).</p>
+<p>The value \(x=2\) came from the factor \(x-2\), which also remained.</p>
+<p>\(x=2\) is also a vertical asymptote, which we will draw as a dashed line through \(x=2\).</p>
+<p>There are no holes</p>
+<p>Step 4: Identify the horizontal asymptote.</p>
+<p>Degree of Numerator = 0</p>
+<p>Degree of Denominator = 2</p>
+<p>Degrees are Equal, Horizontal Asymptote: \(y=0\).</p>
+<p>We will represent this as a horizontal dashed line through \(y=0\).</p>
+<p>Step 5: Find the x-intercepts. Set the numerator of the simplified function equal to 0.</p>
+<p>There are no x-intercepts since there are no x's in the numerator.</p>
+<p>Step 6: Find the y-intercepts by substituting 0 in for x.</p>
+<p><img class="equation_image" title="f(0)=\frac{-8}{(0+2)(0-2)} \\
+f(0)=\frac{-8}{(2)(-2)} \\
+f(0)= \frac{-8}{-4} \\
+f(0)= 2 \\
+(0, 2)" src="https://optimadomi.instructure.com/equation_images/f(0)%253D%255Cfrac%257B-8%257D%257B(0%252B2)(0-2)%257D%2520%255C%255C%250Af(0)%253D%255Cfrac%257B-8%257D%257B(2)(-2)%257D%2520%255C%255C%250Af(0)%253D%2520%255Cfrac%257B-8%257D%257B-4%257D%2520%255C%255C%250Af(0)%253D%25202%2520%255C%255C%250A(0%252C%25202)?scale=1" alt="LaTeX: f(0)=\frac{-8}{(0+2)(0-2)} \\
+f(0)=\frac{-8}{(2)(-2)} \\
+f(0)= \frac{-8}{-4} \\
+f(0)= 2 \\
+(0, 2)" data-equation-content="f(0)=\frac{-8}{(0+2)(0-2)} \\
+f(0)=\frac{-8}{(2)(-2)} \\
+f(0)= \frac{-8}{-4} \\
+f(0)= 2 \\
+(0, 2)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>The graph will have three curves due to having 2 vertical asymptotes, \(x=-2\) and \(x=2\). The curves will approach the horizontal asymptote of \(y=0\).</p>
+<p>It does not cross the x-axis, and it crosses the y-axis at \(y=2\).</p>
+<p><span style="color: #e62429;"><strong>Graph:</strong></span></p>
+<p><img id="1057636" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L05IMGRationalGraphEx3.png" alt="MAT11M06L05IMGRationalGraphEx3.png" width="581" height="436" loading="lazy"></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<div style="border: 3px solid #6B3FA0; background-color: #e8daf6; padding: 20px; border-radius: 8px;">
+<h4 style="color: #6b3fa0; margin-top: 0;"><strong>Key Takeaways for Graphing Rational Functions</strong></h4>
+<table style="border-collapse: collapse;" border="1">
+<thead>
+<tr>
+<th>Feature</th>
+<th>How to Find It</th>
+<th>Meaning/Graph Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hole</strong></td>
+<td>Cancelled factor in numerator and denominator</td>
+<td>Graph has a missing point (open circle)</td>
+</tr>
+<tr>
+<td><strong>Vertical Asymptote</strong></td>
+<td>Denominator = 0 (remaining factor)</td>
+<td>Graph approaches but never touches this vertical line</td>
+</tr>
+<tr>
+<td><strong>Horizontal Asymptote</strong></td>
+<td>Compare degrees of numerator and denominator</td>
+<td>Indicates end behavior as x → ±∞</td>
+</tr>
+<tr>
+<td><strong>x-intercept(s)</strong></td>
+<td>Numerator = 0 (after simplifying)</td>
+<td>Where graph crosses x-axis</td>
+</tr>
+<tr>
+<td><strong>y-intercept</strong></td>
+<td>Substitute x = 0</td>
+<td>Where graph crosses y-axis</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 data-start="6323" data-end="6341"><strong data-start="6327" data-end="6341"><br><br>Conclusion</strong></h4>
+<p data-start="6343" data-end="6585">Sketching a rational function starts with understanding its <strong data-start="6403" data-end="6416">structure</strong>. By factoring, simplifying, and identifying each key feature—holes, asymptotes, and intercepts—you can see how each part of the equation influences the graph’s shape.</p>
+<p data-start="6587" data-end="6641">Once you’ve found these features, plot them carefully:</p>
+<ul data-start="6642" data-end="6858">
+<li data-start="6642" data-end="6678">
+<p data-start="6644" data-end="6678">Draw asymptotes as dashed lines.</p>
+</li>
+<li data-start="6679" data-end="6715">
+<p data-start="6681" data-end="6715">Mark intercepts as solid points.</p>
+</li>
+<li data-start="6716" data-end="6751">
+<p data-start="6718" data-end="6751">Plot any holes as open circles.</p>
+</li>
+<li data-start="6752" data-end="6858">
+<p data-start="6754" data-end="6858">Finally, sketch smooth curves that approach the asymptotes without crossing them in forbidden regions.</p>
+</li>
+</ul>
+<p data-start="6860" data-end="7057">Mastering this process will allow you to visualize and understand the unique behaviors of rational functions—where they break, where they balance, and how they extend infinitely in both directions.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1289" data-end="1375">1. How can the key features of a rational function help us sketch its graph accurately?</p>
+<p data-start="1289" data-end="1375"><span style="font-size: 1rem;">2. What information do the asymptotes, holes, and intercepts provide about a rational function’s shape and behavior?</span></p>
+<p data-start="1289" data-end="1375"><span style="font-size: 1rem;">3. Why is a table of values useful when graphing rational functions?</span></p>
+<p data-start="1289" data-end="1375"><span style="font-size: 1rem;">4. How do asymptotes and holes influence the continuity and overall structure of a rational function’s graph?</span></p>
+<p data-start="1289" data-end="1375"><span style="font-size: 1rem;">5. How can we interpret the relationship between a rational function’s equation and the way its graph behaves?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.05 &middot; Graphing Rational Functions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

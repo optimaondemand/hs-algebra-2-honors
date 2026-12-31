@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.02a Solving One-Variable Rational Equations</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Rational Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.02a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.02a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving One-Variable Rational Equations</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p data-start="2004" data-end="2117"><strong data-start="2004" data-end="2019">Denominator:</strong>&nbsp;The part of a fraction or rational expression below the fraction bar that indicates division.</p>
+<p data-start="2120" data-end="2201"><strong data-start="2120" data-end="2132">Equation:</strong>&nbsp;A mathematical statement showing that two expressions are equal.</p>
+<p data-start="2204" data-end="2320"><strong data-start="2204" data-end="2223">Excluded Values:</strong>&nbsp;Values that make a denominator zero and are not part of the domain of a rational expression.</p>
+<p data-start="2323" data-end="2457"><strong data-start="2323" data-end="2346">Extraneous Solution:</strong>&nbsp;A value that appears to be a solution when solving an equation but does not satisfy the original equation.</p>
+<p data-start="2460" data-end="2602"><strong data-start="2460" data-end="2494">Least Common Denominator (LCD):</strong>&nbsp;The smallest expression that is a common multiple of all denominators in a set of rational expressions.</p>
+<p data-start="2605" data-end="2721"><strong data-start="2605" data-end="2618">Numerator:</strong>&nbsp;The part of a fraction or rational expression above the fraction bar that represents the dividend.</p>
+<p data-start="2724" data-end="2809"><strong data-start="2724" data-end="2745">Rational Equation:</strong>&nbsp;An equation that contains one or more rational expressions.</p>
+<p data-start="2812" data-end="2911"><strong data-start="2812" data-end="2835">Rational Expression:</strong>&nbsp;A fraction in which the numerator and denominator are both polynomials.</p>
+<p data-start="2914" data-end="3028"><strong data-start="2914" data-end="2926">Simplify:</strong>&nbsp;To reduce an expression to its simplest form by combining like terms or canceling common factors.</p>
+<p data-start="3031" data-end="3102"><strong data-start="3031" data-end="3043">Solution:</strong>&nbsp;The value of the variable that makes an equation true.</p>
+<p data-start="3105" data-end="3221"><strong data-start="3105" data-end="3124">Viable Solution:</strong>&nbsp;A solution that is valid both mathematically and within the context of a real-world problem.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p data-start="326" data-end="642">In Algebra 2, you’ve learned how to simplify, add, subtract, multiply, and divide rational expressions. The next step is to write and solve equations that include rational expressions. A rational equation is an equation that contains one or more fractions with polynomials in the numerator and denominator.</p>
+<p data-start="644" data-end="1062">To solve these types of equations, we use strategies similar to those used when working with numerical fractions — but with extra care. Because denominators can include variables, we must always find and state excluded values (the values that make any denominator zero), and check for extraneous solutions (solutions that appear valid algebraically but make a denominator undefined in the original equation).</p>
+<p data-start="1064" data-end="1342">Rational equations appear in many real-world contexts, such as work-rate problems, speed and distance relationships, and proportional reasoning. Understanding how to solve them prepares you to reason through realistic problem situations involving rates, proportions, and change.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Rational Equations in One Variable</strong></h4>
+<p data-start="1403" data-end="1455">A rational equation can take several forms, such as:</p>
+<ul data-start="1457" data-end="1774">
+<li data-start="1457" data-end="1558">
+<p data-start="1459" data-end="1520">A <strong data-start="1461" data-end="1475">proportion</strong>, where two rational expressions are equal.</p>
+</li>
+<li data-start="1457" data-end="1558">A sum or difference of rational expressions is equal to another expression.</li>
+</ul>
+<h4 data-start="1825" data-end="1869"><strong data-start="1829" data-end="1869"><br><br>Steps for Solving Rational Equations in Proportion Form</strong></h4>
+<ol data-start="1871" data-end="2386">
+<li data-start="1871" data-end="1953">
+<p data-start="1874" data-end="1953"><strong data-start="1874" data-end="1903">Determine excluded values</strong> — Find any values that make a denominator zero.</p>
+</li>
+<li data-start="1954" data-end="2092">
+<p data-start="1957" data-end="2092"><strong data-start="1957" data-end="2000">Factor Each Rational Expression</strong> — Factor all numerators and denominators.</p>
+</li>
+<li data-start="2093" data-end="2174">
+<p data-start="2096" data-end="2174"><strong data-start="2096" data-end="2118">Cancel Common Factors</strong> in the numerator and denominator in each rational expression.</p>
+</li>
+<li data-start="2093" data-end="2174"><strong>Cross-multiply</strong> what is left after simplifying each expression.</li>
+<li data-start="2175" data-end="2246">
+<p data-start="2178" data-end="2246"><strong data-start="2178" data-end="2190">Multiply</strong> and solve the resulting linear or quadratic equation.</p>
+</li>
+<li data-start="2247" data-end="2342">
+<p data-start="2250" data-end="2342"><strong data-start="2250" data-end="2273">Check all solutions</strong> in the original equation to identify any <strong data-start="2315" data-end="2339">extraneous solutions</strong>.</p>
+</li>
+</ol>
+<ul>
+<li style="list-style-type: none;">
+<ul style="list-style-type: circle;">
+<li>If any values found in Step 1 are algebraic solutions, discard them.</li>
+<li>Check any remaining solutions in the original equation.</li>
+</ul>
+</li>
+</ul>
+<p data-start="2346" data-end="2386"><strong data-start="2346" data-end="2385">State the final, viable solution(s) as a solution set in { }.</strong></p>
+</div>
+<p data-start="1064" data-end="1342">&nbsp;</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Extraneous Solution to a Rational Equation</strong></h4>
+<p><span>An&nbsp;</span><strong>extraneous solution to a rational equation</strong><span>&nbsp;is an algebraic solution that would cause any of the expressions in the original equation to be undefined.</span></p>
+<p><span>We note any possible extraneous solutions, \(c\), by writing \(x\neq c\)<span style="font-family: math;">&nbsp;</span>next to the equation.</span></p>
+<p><span>Example:</span></p>
+<p><span>\(\frac{x}{x+2}=5\) has an extraneous solution where \(x+2\neq 0\) or \(x\neq -2\) since \(-2\) would make the denominator 0, which creates an undefined expression.</span></p>
+</div>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;">Example 1</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{x}{x+14}=\frac{5}{7}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%257D%257Bx%252B14%257D%253D%255Cfrac%257B5%257D%257B7%257D?scale=1" alt="LaTeX: \Large \frac{x}{x+14}=\frac{5}{7}" data-equation-content="\Large \frac{x}{x+14}=\frac{5}{7}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x+14\neq 0 \implies x\neq -14\)</li>
+</ul>
+<p>Now, we will cross-multiply.</p>
+<p><img class="equation_image" title="\Large \frac{x}{x+14}=\frac{5}{7} \\
+5\cdot (x+14)=x\cdot(7)" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%257D%257Bx%252B14%257D%253D%255Cfrac%257B5%257D%257B7%257D%2520%255C%255C%250A5%255Ccdot%2520(x%252B14)%253Dx%255Ccdot(7)?scale=1" alt="LaTeX: \Large \frac{x}{x+14}=\frac{5}{7} \\
+5\cdot (x+14)=x\cdot(7)" data-equation-content="\Large \frac{x}{x+14}=\frac{5}{7} \\
+5\cdot (x+14)=x\cdot(7)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;5(x+14)=x(7) \\
+5x+70=7x \\
+-5x \quad\;\; -5x \\
+\hline
+70=2x \\
+\underline{70}=\underline{2x} \\
+2\quad\quad 2 \\
+x=35
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25265(x%252B14)%253Dx(7)%2520%255C%255C%250A5x%252B70%253D7x%2520%255C%255C%250A-5x%2520%255Cquad%255C%253B%255C%253B%2520-5x%2520%255C%255C%250A%255Chline%250A70%253D2x%2520%255C%255C%250A%255Cunderline%257B70%257D%253D%255Cunderline%257B2x%257D%2520%255C%255C%250A2%255Cquad%255Cquad%25202%2520%255C%255C%250Ax%253D35%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;5(x+14)=x(7) \\
+5x+70=7x \\
+-5x \quad\;\; -5x \\
+\hline
+70=2x \\
+\underline{70}=\underline{2x} \\
+2\quad\quad 2 \\
+x=35
+\end{array}" data-equation-content="\begin{array}
+&amp;5(x+14)=x(7) \\
+5x+70=7x \\
+-5x \quad\;\; -5x \\
+\hline
+70=2x \\
+\underline{70}=\underline{2x} \\
+2\quad\quad 2 \\
+x=35
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(x\neq -14\).</li>
+<li>Since the solution is not an excluded value, we need to check if it is viable.</li>
+<li>Check:</li>
+<li><img class="equation_image" title="\frac{x}{x+14}=\frac{5}{7} \\
+when\; x=35 \\
+\frac{35}{35+14}=\frac{5}{7} \\
+\frac{35}{49}=\frac{5}{7} \\
+\frac{5}{7}=\frac{5}{7}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257Bx%257D%257Bx%252B14%257D%253D%255Cfrac%257B5%257D%257B7%257D%2520%255C%255C%250Awhen%255C%253B%2520x%253D35%2520%255C%255C%250A%255Cfrac%257B35%257D%257B35%252B14%257D%253D%255Cfrac%257B5%257D%257B7%257D%2520%255C%255C%250A%255Cfrac%257B35%257D%257B49%257D%253D%255Cfrac%257B5%257D%257B7%257D%2520%255C%255C%250A%255Cfrac%257B5%257D%257B7%257D%253D%255Cfrac%257B5%257D%257B7%257D?scale=1" alt="LaTeX: \frac{x}{x+14}=\frac{5}{7} \\
+when\; x=35 \\
+\frac{35}{35+14}=\frac{5}{7} \\
+\frac{35}{49}=\frac{5}{7} \\
+\frac{5}{7}=\frac{5}{7}" data-equation-content="\frac{x}{x+14}=\frac{5}{7} \\
+when\; x=35 \\
+\frac{35}{35+14}=\frac{5}{7} \\
+\frac{35}{49}=\frac{5}{7} \\
+\frac{5}{7}=\frac{5}{7}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>The solution is \(x=35\) where \(x\neq -14\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{35\}\)</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{2x-4}{x^2-10x+16}=\frac{2}{x+2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x-4%257D%257Bx%255E2-10x%252B16%257D%253D%255Cfrac%257B2%257D%257Bx%252B2%257D?scale=1" alt="LaTeX: \Large \frac{2x-4}{x^2-10x+16}=\frac{2}{x+2}" data-equation-content="\Large \frac{2x-4}{x^2-10x+16}=\frac{2}{x+2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should begin by factoring numerators and denominators to help us identify excluded values and simplify the expressions.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{2(x-2)}{(x-8)(x-2)}=\frac{2}{x+2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2(x-2)%257D%257B(x-8)(x-2)%257D%253D%255Cfrac%257B2%257D%257Bx%252B2%257D?scale=1" alt="LaTeX: \Large \frac{2(x-2)}{(x-8)(x-2)}=\frac{2}{x+2}" data-equation-content="\Large \frac{2(x-2)}{(x-8)(x-2)}=\frac{2}{x+2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342">Now, we identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x-8\neq 0 \implies x\neq 8\), \(x-2\neq 0 \implies x\neq 2\), and \(x+2\neq 0 \implies x\neq -2\).</li>
+</ul>
+<p>Next, we can simplify any common factors in each rational expression.</p>
+<p><img class="equation_image" title="\Large \frac{2\textcolor{red}{\cancel{(x-2)}}}{(x-8)\textcolor{red}{\cancel{(x-2)}}}=\frac{2}{x+2} \\
+\Large \frac{2}{x-8}=\frac{2}{x+2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%255Ctextcolor%257Bred%257D%257B%255Ccancel%257B(x-2)%257D%257D%257D%257B(x-8)%255Ctextcolor%257Bred%257D%257B%255Ccancel%257B(x-2)%257D%257D%257D%253D%255Cfrac%257B2%257D%257Bx%252B2%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B2%257D%257Bx-8%257D%253D%255Cfrac%257B2%257D%257Bx%252B2%257D?scale=1" alt="LaTeX: \Large \frac{2\textcolor{red}{\cancel{(x-2)}}}{(x-8)\textcolor{red}{\cancel{(x-2)}}}=\frac{2}{x+2} \\
+\Large \frac{2}{x-8}=\frac{2}{x+2}" data-equation-content="\Large \frac{2\textcolor{red}{\cancel{(x-2)}}}{(x-8)\textcolor{red}{\cancel{(x-2)}}}=\frac{2}{x+2} \\
+\Large \frac{2}{x-8}=\frac{2}{x+2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we will cross-multiply.</p>
+<p><img class="equation_image" title="\Large \frac{2}{(x-8)}=\frac{2}{(x+2)} \\
+2\cdot (x-8)=2\cdot(x+2)" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%257D%257B(x-8)%257D%253D%255Cfrac%257B2%257D%257B(x%252B2)%257D%2520%255C%255C%250A2%255Ccdot%2520(x-8)%253D2%255Ccdot(x%252B2)?scale=1" alt="LaTeX: \Large \frac{2}{(x-8)}=\frac{2}{(x+2)} \\
+2\cdot (x-8)=2\cdot(x+2)" data-equation-content="\Large \frac{2}{(x-8)}=\frac{2}{(x+2)} \\
+2\cdot (x-8)=2\cdot(x+2)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;2(x-8)=2(x+2) \\
+2x-16=2x+4 \\
+-2x \quad\;\; -2x \\
+\hline
+-16=4
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25262(x-8)%253D2(x%252B2)%2520%255C%255C%250A2x-16%253D2x%252B4%2520%255C%255C%250A-2x%2520%255Cquad%255C%253B%255C%253B%2520-2x%2520%255C%255C%250A%255Chline%250A-16%253D4%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;2(x-8)=2(x+2) \\
+2x-16=2x+4 \\
+-2x \quad\;\; -2x \\
+\hline
+-16=4
+\end{array}" data-equation-content="\begin{array}
+&amp;2(x-8)=2(x+2) \\
+2x-16=2x+4 \\
+-2x \quad\;\; -2x \\
+\hline
+-16=4
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(x\neq 8,2,-2\).</li>
+<li>Since -16 does not equal 4, there is no solution.</li>
+</ul>
+<p>The solution is \(\varnothing\) where \(x\neq 8,2,-2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\varnothing\)</p>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Rational Equations in One Variable</strong></h4>
+<p data-start="1403" data-end="1455">A rational equation can take several forms, such as:</p>
+<ul data-start="1457" data-end="1774">
+<li data-start="1457" data-end="1558">
+<p data-start="1459" data-end="1520">A <strong data-start="1461" data-end="1475">proportion</strong>, where two rational expressions are equal.</p>
+</li>
+<li data-start="1457" data-end="1558">A sum or difference of rational expressions is equal to another expression.</li>
+</ul>
+<h4 data-start="1825" data-end="1869"><strong data-start="1829" data-end="1869"><br><br>Steps for Solving Rational Equations</strong></h4>
+<ol data-start="1871" data-end="2386">
+<li data-start="1871" data-end="1953">
+<p data-start="1874" data-end="1953"><strong data-start="1874" data-end="1903">Determine excluded values</strong> — Find any values that make a denominator zero.</p>
+</li>
+<li data-start="1954" data-end="2092">
+<p data-start="1957" data-end="2092"><strong data-start="1957" data-end="2000">Find the least common denominator (LCD)</strong> — Factor all denominators and identify the smallest expression that includes all factors.</p>
+</li>
+<li data-start="2093" data-end="2174">
+<p data-start="2096" data-end="2174"><strong data-start="2096" data-end="2118">Clear the Fractions by Multiplying each term</strong> in the equation by the LCD to eliminate denominators.</p>
+</li>
+<li data-start="2175" data-end="2246">
+<p data-start="2178" data-end="2246"><strong data-start="2178" data-end="2190">Simplify</strong> and solve the resulting linear or quadratic equation.</p>
+</li>
+<li data-start="2247" data-end="2342">
+<p data-start="2250" data-end="2342"><strong data-start="2250" data-end="2273">Check all solutions</strong> in the original equation to identify any <strong data-start="2315" data-end="2339">extraneous solutions</strong>.</p>
+</li>
+</ol>
+<ul>
+<li style="list-style-type: none;">
+<ul style="list-style-type: circle;">
+<li>If any values found in Step 1 are algebraic solutions, discard them.</li>
+<li>Check any remaining solutions in the original equation.</li>
+</ul>
+</li>
+</ul>
+<p data-start="2346" data-end="2386"><strong data-start="2346" data-end="2385">State the final, viable solution(s) as a solution set in { }.</strong></p>
+</div>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;">Example 1</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{1}{x}+\frac{2}{3}=\frac{5}{6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B1%257D%257Bx%257D%252B%255Cfrac%257B2%257D%257B3%257D%253D%255Cfrac%257B5%257D%257B6%257D?scale=1" alt="LaTeX: \Large \frac{1}{x}+\frac{2}{3}=\frac{5}{6}" data-equation-content="\Large \frac{1}{x}+\frac{2}{3}=\frac{5}{6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x\neq 0\)</li>
+</ul>
+<p>Next, we need to identify the Least Common Denominator.</p>
+<ul>
+<li>First, identify the factors in the denominators</li>
+<li>Multiply all factors except only use repeating factors once.</li>
+<li>Factors are \(x\), \(3\), and \(2\cdot 3\)</li>
+<li>LCD: \(x\cdot 3\cdot 2 = 6x\)</li>
+</ul>
+<p>Now, we will clear the fractions by multiplying both sides of the equation by the LCD. We will distribute the LCD to each part of the equation.</p>
+<p><img class="equation_image" title="\Large 6x\cdot (\frac{1}{x}+\frac{2}{3}=\frac{5}{6})\cdot 6x \\
+(6x\cdot {\Large\frac{1}{x}})+(6x\cdot {\Large\frac{2}{3}})=({\Large\frac{5}{6}}\cdot 6x) \\
+(6\cancel{x}\cdot {\Large\frac{1}{\cancel{x}}})+(2\cdot \cancel{3}\cdot x\cdot {\Large\frac{2}{\cancel{3}}})=({\Large\frac{5}{\cancel{6}}}\cdot \cancel{6}x) \\
+(6\cdot 1)+(2x\cdot 2)=(5\cdot x)" src="https://optimadomi.instructure.com/equation_images/%255CLarge%25206x%255Ccdot%2520(%255Cfrac%257B1%257D%257Bx%257D%252B%255Cfrac%257B2%257D%257B3%257D%253D%255Cfrac%257B5%257D%257B6%257D)%255Ccdot%25206x%2520%255C%255C%250A(6x%255Ccdot%2520%257B%255CLarge%255Cfrac%257B1%257D%257Bx%257D%257D)%252B(6x%255Ccdot%2520%257B%255CLarge%255Cfrac%257B2%257D%257B3%257D%257D)%253D(%257B%255CLarge%255Cfrac%257B5%257D%257B6%257D%257D%255Ccdot%25206x)%2520%255C%255C%250A(6%255Ccancel%257Bx%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B1%257D%257B%255Ccancel%257Bx%257D%257D%257D)%252B(2%255Ccdot%2520%255Ccancel%257B3%257D%255Ccdot%2520x%255Ccdot%2520%257B%255CLarge%255Cfrac%257B2%257D%257B%255Ccancel%257B3%257D%257D%257D)%253D(%257B%255CLarge%255Cfrac%257B5%257D%257B%255Ccancel%257B6%257D%257D%257D%255Ccdot%2520%255Ccancel%257B6%257Dx)%2520%255C%255C%250A(6%255Ccdot%25201)%252B(2x%255Ccdot%25202)%253D(5%255Ccdot%2520x)?scale=1" alt="LaTeX: \Large 6x\cdot (\frac{1}{x}+\frac{2}{3}=\frac{5}{6})\cdot 6x \\
+(6x\cdot {\Large\frac{1}{x}})+(6x\cdot {\Large\frac{2}{3}})=({\Large\frac{5}{6}}\cdot 6x) \\
+(6\cancel{x}\cdot {\Large\frac{1}{\cancel{x}}})+(2\cdot \cancel{3}\cdot x\cdot {\Large\frac{2}{\cancel{3}}})=({\Large\frac{5}{\cancel{6}}}\cdot \cancel{6}x) \\
+(6\cdot 1)+(2x\cdot 2)=(5\cdot x)" data-equation-content="\Large 6x\cdot (\frac{1}{x}+\frac{2}{3}=\frac{5}{6})\cdot 6x \\
+(6x\cdot {\Large\frac{1}{x}})+(6x\cdot {\Large\frac{2}{3}})=({\Large\frac{5}{6}}\cdot 6x) \\
+(6\cancel{x}\cdot {\Large\frac{1}{\cancel{x}}})+(2\cdot \cancel{3}\cdot x\cdot {\Large\frac{2}{\cancel{3}}})=({\Large\frac{5}{\cancel{6}}}\cdot \cancel{6}x) \\
+(6\cdot 1)+(2x\cdot 2)=(5\cdot x)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;6+4x=5x \\
+\phantom{6}-4x \; -4x \\
+\hline
+6=x \\
+or \\
+x=6
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25266%252B4x%253D5x%2520%255C%255C%250A%255Cphantom%257B6%257D-4x%2520%255C%253B%2520-4x%2520%255C%255C%250A%255Chline%250A6%253Dx%2520%255C%255C%250Aor%2520%255C%255C%250Ax%253D6%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;6+4x=5x \\
+\phantom{6}-4x \; -4x \\
+\hline
+6=x \\
+or \\
+x=6
+\end{array}" data-equation-content="\begin{array}
+&amp;6+4x=5x \\
+\phantom{6}-4x \; -4x \\
+\hline
+6=x \\
+or \\
+x=6
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded value is \(x\neq 0\).</li>
+<li>Substitute in \(x=6\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="\frac{1}{x}+\frac{2}{3}=\frac{5}{6} \\
+x=6 \\
+\frac{1}{6}+\frac{2}{3}=\frac{5}{6} \\
+\frac{1}{6}+\frac{4}{6}=\frac{5}{6}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B1%257D%257Bx%257D%252B%255Cfrac%257B2%257D%257B3%257D%253D%255Cfrac%257B5%257D%257B6%257D%2520%255C%255C%250Ax%253D6%2520%255C%255C%250A%255Cfrac%257B1%257D%257B6%257D%252B%255Cfrac%257B2%257D%257B3%257D%253D%255Cfrac%257B5%257D%257B6%257D%2520%255C%255C%250A%255Cfrac%257B1%257D%257B6%257D%252B%255Cfrac%257B4%257D%257B6%257D%253D%255Cfrac%257B5%257D%257B6%257D?scale=1" alt="LaTeX: \frac{1}{x}+\frac{2}{3}=\frac{5}{6} \\
+x=6 \\
+\frac{1}{6}+\frac{2}{3}=\frac{5}{6} \\
+\frac{1}{6}+\frac{4}{6}=\frac{5}{6}" data-equation-content="\frac{1}{x}+\frac{2}{3}=\frac{5}{6} \\
+x=6 \\
+\frac{1}{6}+\frac{2}{3}=\frac{5}{6} \\
+\frac{1}{6}+\frac{4}{6}=\frac{5}{6}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Since we find that \(\Large \frac{5}{6}=\frac{5}{6}\) is a true statement, the solution \(x=6\) is viable.</li>
+</ul>
+<p>The solution is \(x=6\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{6\}\)</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large 1-\frac{5}{y}=-\frac{6}{y^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%25201-%255Cfrac%257B5%257D%257By%257D%253D-%255Cfrac%257B6%257D%257By%255E2%257D?scale=1" alt="LaTeX: \Large 1-\frac{5}{y}=-\frac{6}{y^2}" data-equation-content="\Large 1-\frac{5}{y}=-\frac{6}{y^2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(y\neq 0\) and \(y^2\neq 0 \implies y\neq 0\)</li>
+</ul>
+<p>Next, we need to identify the Least Common Denominator.</p>
+<ul>
+<li>First, identify the factors in the denominators</li>
+<li>Multiply all factors except only use repeating factors once.</li>
+<li>Factors are \(1\), \(y\), and \(y\cdot y\)</li>
+<li>LCD: \(y^2\)</li>
+</ul>
+<p>Now, we will clear the fractions by multiplying both sides of the equation by the LCD. We will distribute the LCD to each part of the equation.</p>
+<p><img class="equation_image" title="\Large y^2\cdot (1-\frac{5}{y}=-\frac{6}{y^2})\cdot y^2 \\
+(y^2\cdot 1)-(y^2\cdot {\Large\frac{5}{y}})=(-{\Large\frac{6}{y^2}}\cdot y^2) \\
+(y^2\cdot 1)-(y\cdot 5)=(-6)" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520y%255E2%255Ccdot%2520(1-%255Cfrac%257B5%257D%257By%257D%253D-%255Cfrac%257B6%257D%257By%255E2%257D)%255Ccdot%2520y%255E2%2520%255C%255C%250A(y%255E2%255Ccdot%25201)-(y%255E2%255Ccdot%2520%257B%255CLarge%255Cfrac%257B5%257D%257By%257D%257D)%253D(-%257B%255CLarge%255Cfrac%257B6%257D%257By%255E2%257D%257D%255Ccdot%2520y%255E2)%2520%255C%255C%250A(y%255E2%255Ccdot%25201)-(y%255Ccdot%25205)%253D(-6)?scale=1" alt="LaTeX: \Large y^2\cdot (1-\frac{5}{y}=-\frac{6}{y^2})\cdot y^2 \\
+(y^2\cdot 1)-(y^2\cdot {\Large\frac{5}{y}})=(-{\Large\frac{6}{y^2}}\cdot y^2) \\
+(y^2\cdot 1)-(y\cdot 5)=(-6)" data-equation-content="\Large y^2\cdot (1-\frac{5}{y}=-\frac{6}{y^2})\cdot y^2 \\
+(y^2\cdot 1)-(y^2\cdot {\Large\frac{5}{y}})=(-{\Large\frac{6}{y^2}}\cdot y^2) \\
+(y^2\cdot 1)-(y\cdot 5)=(-6)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;y^2-5y=-6 \\
+\phantom{y^2-}+6\;\; +6 \\
+y^2-5y+6=0 \\
+6=-2\cdot -3\; and\; -5=-2+-3 \\
+(y-2)(y-3)=0 \\
+y-2=0\; and\; y-3=0 \\
+y=2\; and\; y=3
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526y%255E2-5y%253D-6%2520%255C%255C%250A%255Cphantom%257By%255E2-%257D%252B6%255C%253B%255C%253B%2520%252B6%2520%255C%255C%250Ay%255E2-5y%252B6%253D0%2520%255C%255C%250A6%253D-2%255Ccdot%2520-3%255C%253B%2520and%255C%253B%2520-5%253D-2%252B-3%2520%255C%255C%250A(y-2)(y-3)%253D0%2520%255C%255C%250Ay-2%253D0%255C%253B%2520and%255C%253B%2520y-3%253D0%2520%255C%255C%250Ay%253D2%255C%253B%2520and%255C%253B%2520y%253D3%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;y^2-5y=-6 \\
+\phantom{y^2-}+6\;\; +6 \\
+y^2-5y+6=0 \\
+6=-2\cdot -3\; and\; -5=-2+-3 \\
+(y-2)(y-3)=0 \\
+y-2=0\; and\; y-3=0 \\
+y=2\; and\; y=3
+\end{array}" data-equation-content="\begin{array}
+&amp;y^2-5y=-6 \\
+\phantom{y^2-}+6\;\; +6 \\
+y^2-5y+6=0 \\
+6=-2\cdot -3\; and\; -5=-2+-3 \\
+(y-2)(y-3)=0 \\
+y-2=0\; and\; y-3=0 \\
+y=2\; and\; y=3
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded value is \(y\neq 0\) which is not either of the possible solutions.</li>
+<li>Substitute in \(y=2\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="1-\frac{5}{y}=-\frac{6}{y^2} \\
+y=2 \\
+1-\frac{5}{2}=-\frac{6}{2^2} \\
+1-\frac{5}{2}=-\frac{6}{4} \\
+\frac{4}{4}-\frac{10}{4}=-\frac{6}{4} \\
+-\frac{6}{4}=-\frac{6}{4}\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/1-%255Cfrac%257B5%257D%257By%257D%253D-%255Cfrac%257B6%257D%257By%255E2%257D%2520%255C%255C%250Ay%253D2%2520%255C%255C%250A1-%255Cfrac%257B5%257D%257B2%257D%253D-%255Cfrac%257B6%257D%257B2%255E2%257D%2520%255C%255C%250A1-%255Cfrac%257B5%257D%257B2%257D%253D-%255Cfrac%257B6%257D%257B4%257D%2520%255C%255C%250A%255Cfrac%257B4%257D%257B4%257D-%255Cfrac%257B10%257D%257B4%257D%253D-%255Cfrac%257B6%257D%257B4%257D%2520%255C%255C%250A-%255Cfrac%257B6%257D%257B4%257D%253D-%255Cfrac%257B6%257D%257B4%257D%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: 1-\frac{5}{y}=-\frac{6}{y^2} \\
+y=2 \\
+1-\frac{5}{2}=-\frac{6}{2^2} \\
+1-\frac{5}{2}=-\frac{6}{4} \\
+\frac{4}{4}-\frac{10}{4}=-\frac{6}{4} \\
+-\frac{6}{4}=-\frac{6}{4}\quad \textcolor{green}{True}" data-equation-content="1-\frac{5}{y}=-\frac{6}{y^2} \\
+y=2 \\
+1-\frac{5}{2}=-\frac{6}{2^2} \\
+1-\frac{5}{2}=-\frac{6}{4} \\
+\frac{4}{4}-\frac{10}{4}=-\frac{6}{4} \\
+-\frac{6}{4}=-\frac{6}{4}\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Substitute in \(y=3\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="1-\frac{5}{y}=-\frac{6}{y^2} \\
+y=3 \\
+1-\frac{5}{3}=-\frac{6}{3^2} \\
+1-\frac{5}{3}=-\frac{6}{9} \\
+\frac{9}{9}-\frac{15}{3}=-\frac{6}{9} \\
+-\frac{6}{9}=-\frac{6}{9}\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/1-%255Cfrac%257B5%257D%257By%257D%253D-%255Cfrac%257B6%257D%257By%255E2%257D%2520%255C%255C%250Ay%253D3%2520%255C%255C%250A1-%255Cfrac%257B5%257D%257B3%257D%253D-%255Cfrac%257B6%257D%257B3%255E2%257D%2520%255C%255C%250A1-%255Cfrac%257B5%257D%257B3%257D%253D-%255Cfrac%257B6%257D%257B9%257D%2520%255C%255C%250A%255Cfrac%257B9%257D%257B9%257D-%255Cfrac%257B15%257D%257B3%257D%253D-%255Cfrac%257B6%257D%257B9%257D%2520%255C%255C%250A-%255Cfrac%257B6%257D%257B9%257D%253D-%255Cfrac%257B6%257D%257B9%257D%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: 1-\frac{5}{y}=-\frac{6}{y^2} \\
+y=3 \\
+1-\frac{5}{3}=-\frac{6}{3^2} \\
+1-\frac{5}{3}=-\frac{6}{9} \\
+\frac{9}{9}-\frac{15}{3}=-\frac{6}{9} \\
+-\frac{6}{9}=-\frac{6}{9}\quad \textcolor{green}{True}" data-equation-content="1-\frac{5}{y}=-\frac{6}{y^2} \\
+y=3 \\
+1-\frac{5}{3}=-\frac{6}{3^2} \\
+1-\frac{5}{3}=-\frac{6}{9} \\
+\frac{9}{9}-\frac{15}{3}=-\frac{6}{9} \\
+-\frac{6}{9}=-\frac{6}{9}\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Since we find that \(\Large -\frac{6}{4}=-\frac{6}{4}\) is a true statement, the solution \(y=2\) is viable.</li>
+<li>Since we also find that \(\Large -\frac{6}{9}=-\frac{6}{9}\) is also a true statement, the solution \(y=3\) is also a viable solution.</li>
+</ul>
+<p>The solution is \(y=2\) and \(y=3\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{2,3\}\)</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{4x+1}{x+1}=\frac{12}{x^2-1}+3" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B4x%252B1%257D%257Bx%252B1%257D%253D%255Cfrac%257B12%257D%257Bx%255E2-1%257D%252B3?scale=1" alt="LaTeX: \Large \frac{4x+1}{x+1}=\frac{12}{x^2-1}+3" data-equation-content="\Large \frac{4x+1}{x+1}=\frac{12}{x^2-1}+3" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x+1\neq 0\ \implies x\neq -1\) and \(x^2-1\neq 0 \implies x^2\neq 1 \implies x\neq-1, 1\)</li>
+</ul>
+<p>Next, we need to identify the Least Common Denominator.</p>
+<ul>
+<li>First, identify the factors in the denominators</li>
+<li>Multiply all factors except only use repeating factors once.</li>
+<li>Factors are \(x+1\), and \((x+1)\cdot (x-1)\)</li>
+<li>LCD: \((x+1)(x-1)\)</li>
+</ul>
+<p>Now, we will clear the fractions by multiplying both sides of the equation by the LCD. We will distribute the LCD to each part of the equation.</p>
+<p><img class="equation_image" title="(x+1)(x-1) \cdot {\Large (\frac{4x+1}{x+1}=\frac{12}{(x+1)(x-1)}+3)}\cdot (x+1)(x-1) \\
+((x+1)(x-1)\cdot {\Large\frac{4x+1}{x+1}})=((x+1)(x-1)\cdot {\Large\frac{12}{(x+1)(x-1)}})+(3\cdot (x+1)(x-1)) \\
+(\cancel{(x+1)}(x-1)\cdot {\Large\frac{4x+1}{\cancel{x+1}}})=(\cancel{(x+1)(x-1)}\cdot {\Large\frac{12}{\cancel{(x+1)(x-1)}}})+(3\cdot (x+1)(x-1)) \\
+((x-1)\cdot (4x+1))=(12)+(3\cdot (x^2-1))" src="https://optimadomi.instructure.com/equation_images/(x%252B1)(x-1)%2520%255Ccdot%2520%257B%255CLarge%2520(%255Cfrac%257B4x%252B1%257D%257Bx%252B1%257D%253D%255Cfrac%257B12%257D%257B(x%252B1)(x-1)%257D%252B3)%257D%255Ccdot%2520(x%252B1)(x-1)%2520%255C%255C%250A((x%252B1)(x-1)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B4x%252B1%257D%257Bx%252B1%257D%257D)%253D((x%252B1)(x-1)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B12%257D%257B(x%252B1)(x-1)%257D%257D)%252B(3%255Ccdot%2520(x%252B1)(x-1))%2520%255C%255C%250A(%255Ccancel%257B(x%252B1)%257D(x-1)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B4x%252B1%257D%257B%255Ccancel%257Bx%252B1%257D%257D%257D)%253D(%255Ccancel%257B(x%252B1)(x-1)%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B12%257D%257B%255Ccancel%257B(x%252B1)(x-1)%257D%257D%257D)%252B(3%255Ccdot%2520(x%252B1)(x-1))%2520%255C%255C%250A((x-1)%255Ccdot%2520(4x%252B1))%253D(12)%252B(3%255Ccdot%2520(x%255E2-1))?scale=1" alt="LaTeX: (x+1)(x-1) \cdot {\Large (\frac{4x+1}{x+1}=\frac{12}{(x+1)(x-1)}+3)}\cdot (x+1)(x-1) \\
+((x+1)(x-1)\cdot {\Large\frac{4x+1}{x+1}})=((x+1)(x-1)\cdot {\Large\frac{12}{(x+1)(x-1)}})+(3\cdot (x+1)(x-1)) \\
+(\cancel{(x+1)}(x-1)\cdot {\Large\frac{4x+1}{\cancel{x+1}}})=(\cancel{(x+1)(x-1)}\cdot {\Large\frac{12}{\cancel{(x+1)(x-1)}}})+(3\cdot (x+1)(x-1)) \\
+((x-1)\cdot (4x+1))=(12)+(3\cdot (x^2-1))" data-equation-content="(x+1)(x-1) \cdot {\Large (\frac{4x+1}{x+1}=\frac{12}{(x+1)(x-1)}+3)}\cdot (x+1)(x-1) \\
+((x+1)(x-1)\cdot {\Large\frac{4x+1}{x+1}})=((x+1)(x-1)\cdot {\Large\frac{12}{(x+1)(x-1)}})+(3\cdot (x+1)(x-1)) \\
+(\cancel{(x+1)}(x-1)\cdot {\Large\frac{4x+1}{\cancel{x+1}}})=(\cancel{(x+1)(x-1)}\cdot {\Large\frac{12}{\cancel{(x+1)(x-1)}}})+(3\cdot (x+1)(x-1)) \\
+((x-1)\cdot (4x+1))=(12)+(3\cdot (x^2-1))" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;(x-1)(4x+1)=12+3(x^2-1) \\
+4x^2+x-4x-1 =12 +3x^2-3 \\
+4x^2-3x-1=3x^2+9 \\
+-3x^2\quad -9 \quad -3x^2-9 \\
+\hline
+x^2-3x-10=0 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526(x-1)(4x%252B1)%253D12%252B3(x%255E2-1)%2520%255C%255C%250A4x%255E2%252Bx-4x-1%2520%253D12%2520%252B3x%255E2-3%2520%255C%255C%250A4x%255E2-3x-1%253D3x%255E2%252B9%2520%255C%255C%250A-3x%255E2%255Cquad%2520-9%2520%255Cquad%2520-3x%255E2-9%2520%255C%255C%250A%255Chline%250Ax%255E2-3x-10%253D0%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;(x-1)(4x+1)=12+3(x^2-1) \\
+4x^2+x-4x-1 =12 +3x^2-3 \\
+4x^2-3x-1=3x^2+9 \\
+-3x^2\quad -9 \quad -3x^2-9 \\
+\hline
+x^2-3x-10=0 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;(x-1)(4x+1)=12+3(x^2-1) \\
+4x^2+x-4x-1 =12 +3x^2-3 \\
+4x^2-3x-1=3x^2+9 \\
+-3x^2\quad -9 \quad -3x^2-9 \\
+\hline
+x^2-3x-10=0 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We end up with a quadratic. So, we will look for factors of \(-10\) that combine to make \(-3\) to factor and solve the quadratic equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x^2-3x-10=0 \\
+\textcolor{blue}{-5\cdot 2=-10\; and\; -5+2=-3} \\
+(x-5)(x+2)=0 \\
+x-5=0\; and\; x+2=0 \\
+x=5\; and\; x=-2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%255E2-3x-10%253D0%2520%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B-5%255Ccdot%25202%253D-10%255C%253B%2520and%255C%253B%2520-5%252B2%253D-3%257D%2520%255C%255C%250A(x-5)(x%252B2)%253D0%2520%255C%255C%250Ax-5%253D0%255C%253B%2520and%255C%253B%2520x%252B2%253D0%2520%255C%255C%250Ax%253D5%255C%253B%2520and%255C%253B%2520x%253D-2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x^2-3x-10=0 \\
+\textcolor{blue}{-5\cdot 2=-10\; and\; -5+2=-3} \\
+(x-5)(x+2)=0 \\
+x-5=0\; and\; x+2=0 \\
+x=5\; and\; x=-2
+\end{array}" data-equation-content="\begin{array}
+&amp;x^2-3x-10=0 \\
+\textcolor{blue}{-5\cdot 2=-10\; and\; -5+2=-3} \\
+(x-5)(x+2)=0 \\
+x-5=0\; and\; x+2=0 \\
+x=5\; and\; x=-2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(x\neq -1,1\), which are not either of the possible solutions.</li>
+<li>Substitute in \(x=5\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="\frac{4x+1}{x+1}=\frac{12}{x^2-1}+3 \\
+x=5 \\
+\frac{4(5)+1}{5+1}=\frac{12}{5^2-1}+3 \\
+\frac{21}{6}=\frac{12}{24}+3 \\
+\frac{84}{24}=\frac{12}{24}+\frac{72}{24} \\
+\frac{84}{24}=\frac{84}{24}\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B4x%252B1%257D%257Bx%252B1%257D%253D%255Cfrac%257B12%257D%257Bx%255E2-1%257D%252B3%2520%255C%255C%250Ax%253D5%2520%255C%255C%250A%255Cfrac%257B4(5)%252B1%257D%257B5%252B1%257D%253D%255Cfrac%257B12%257D%257B5%255E2-1%257D%252B3%2520%255C%255C%250A%255Cfrac%257B21%257D%257B6%257D%253D%255Cfrac%257B12%257D%257B24%257D%252B3%2520%255C%255C%250A%255Cfrac%257B84%257D%257B24%257D%253D%255Cfrac%257B12%257D%257B24%257D%252B%255Cfrac%257B72%257D%257B24%257D%2520%255C%255C%250A%255Cfrac%257B84%257D%257B24%257D%253D%255Cfrac%257B84%257D%257B24%257D%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \frac{4x+1}{x+1}=\frac{12}{x^2-1}+3 \\
+x=5 \\
+\frac{4(5)+1}{5+1}=\frac{12}{5^2-1}+3 \\
+\frac{21}{6}=\frac{12}{24}+3 \\
+\frac{84}{24}=\frac{12}{24}+\frac{72}{24} \\
+\frac{84}{24}=\frac{84}{24}\quad \textcolor{green}{True}" data-equation-content="\frac{4x+1}{x+1}=\frac{12}{x^2-1}+3 \\
+x=5 \\
+\frac{4(5)+1}{5+1}=\frac{12}{5^2-1}+3 \\
+\frac{21}{6}=\frac{12}{24}+3 \\
+\frac{84}{24}=\frac{12}{24}+\frac{72}{24} \\
+\frac{84}{24}=\frac{84}{24}\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Substitute in \(y=-2\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="\frac{4x+1}{x+1}=\frac{12}{x^2-1}+3 \\
+x=-2 \\
+\frac{4(-2)+1}{-2+1}=\frac{12}{(-2)^2-1}+3 \\
+\frac{-7}{-1}=\frac{12}{3}+3 \\
+7=4+3 \\
+7=7\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B4x%252B1%257D%257Bx%252B1%257D%253D%255Cfrac%257B12%257D%257Bx%255E2-1%257D%252B3%2520%255C%255C%250Ax%253D-2%2520%255C%255C%250A%255Cfrac%257B4(-2)%252B1%257D%257B-2%252B1%257D%253D%255Cfrac%257B12%257D%257B(-2)%255E2-1%257D%252B3%2520%255C%255C%250A%255Cfrac%257B-7%257D%257B-1%257D%253D%255Cfrac%257B12%257D%257B3%257D%252B3%2520%255C%255C%250A7%253D4%252B3%2520%255C%255C%250A7%253D7%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \frac{4x+1}{x+1}=\frac{12}{x^2-1}+3 \\
+x=-2 \\
+\frac{4(-2)+1}{-2+1}=\frac{12}{(-2)^2-1}+3 \\
+\frac{-7}{-1}=\frac{12}{3}+3 \\
+7=4+3 \\
+7=7\quad \textcolor{green}{True}" data-equation-content="\frac{4x+1}{x+1}=\frac{12}{x^2-1}+3 \\
+x=-2 \\
+\frac{4(-2)+1}{-2+1}=\frac{12}{(-2)^2-1}+3 \\
+\frac{-7}{-1}=\frac{12}{3}+3 \\
+7=4+3 \\
+7=7\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Since we find that \(\Large \frac{84}{24}=\frac{84}{24}\) is a true statement, the solution \(x=5\) is viable.</li>
+<li>Since we also find that \(7=7\) is also a true statement, the solution \(x=-2\) is also a viable solution.</li>
+</ul>
+<p>The solution is \(x=5\) and \(x=-2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{-2,5\}\)</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 4</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{5x}{x-2}=7+\frac{10}{x-2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B5x%257D%257Bx-2%257D%253D7%252B%255Cfrac%257B10%257D%257Bx-2%257D?scale=1" alt="LaTeX: \Large \frac{5x}{x-2}=7+\frac{10}{x-2}" data-equation-content="\Large \frac{5x}{x-2}=7+\frac{10}{x-2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x-2\neq 0\ \implies x\neq 2\)</li>
+</ul>
+<p>Next, we need to identify the Least Common Denominator.</p>
+<ul>
+<li>First, identify the factors in the denominators</li>
+<li>Multiply all factors except only use repeating factors once.</li>
+<li>Factors are \(x-2\)</li>
+<li>LCD: \(x-2\)</li>
+</ul>
+<p>Now, we will clear the fractions by multiplying both sides of the equation by the LCD. We will distribute the LCD to each part of the equation.</p>
+<p><img class="equation_image" title="(x-2) \cdot {\Large (\frac{5x}{x-2}=7+\frac{10}{x-2})}\cdot (x-2) \\
+((x-2)\cdot {\Large\frac{5x}{x-2}})=((x-2)\cdot 7)+((x-2) {\Large\frac{10}{x-2}}) \\
+(\cancel{(x-2)}\cdot {\Large\frac{5x}{\cancel{x-2}}})=(7\cdot (x-2))+(\cancel{(x-2)}\cdot {\Large\frac{10}{\cancel{x-2}}}) \\
+(5x)=(7\cdot(x-2))+(10)" src="https://optimadomi.instructure.com/equation_images/(x-2)%2520%255Ccdot%2520%257B%255CLarge%2520(%255Cfrac%257B5x%257D%257Bx-2%257D%253D7%252B%255Cfrac%257B10%257D%257Bx-2%257D)%257D%255Ccdot%2520(x-2)%2520%255C%255C%250A((x-2)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B5x%257D%257Bx-2%257D%257D)%253D((x-2)%255Ccdot%25207)%252B((x-2)%2520%257B%255CLarge%255Cfrac%257B10%257D%257Bx-2%257D%257D)%2520%255C%255C%250A(%255Ccancel%257B(x-2)%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B5x%257D%257B%255Ccancel%257Bx-2%257D%257D%257D)%253D(7%255Ccdot%2520(x-2))%252B(%255Ccancel%257B(x-2)%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B10%257D%257B%255Ccancel%257Bx-2%257D%257D%257D)%2520%255C%255C%250A(5x)%253D(7%255Ccdot(x-2))%252B(10)?scale=1" alt="LaTeX: (x-2) \cdot {\Large (\frac{5x}{x-2}=7+\frac{10}{x-2})}\cdot (x-2) \\
+((x-2)\cdot {\Large\frac{5x}{x-2}})=((x-2)\cdot 7)+((x-2) {\Large\frac{10}{x-2}}) \\
+(\cancel{(x-2)}\cdot {\Large\frac{5x}{\cancel{x-2}}})=(7\cdot (x-2))+(\cancel{(x-2)}\cdot {\Large\frac{10}{\cancel{x-2}}}) \\
+(5x)=(7\cdot(x-2))+(10)" data-equation-content="(x-2) \cdot {\Large (\frac{5x}{x-2}=7+\frac{10}{x-2})}\cdot (x-2) \\
+((x-2)\cdot {\Large\frac{5x}{x-2}})=((x-2)\cdot 7)+((x-2) {\Large\frac{10}{x-2}}) \\
+(\cancel{(x-2)}\cdot {\Large\frac{5x}{\cancel{x-2}}})=(7\cdot (x-2))+(\cancel{(x-2)}\cdot {\Large\frac{10}{\cancel{x-2}}}) \\
+(5x)=(7\cdot(x-2))+(10)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;5x=7\cdot(x-2)+10 \\
+5x =7x-14+10 \\
+\;\;5x=7x-4 \\
+-7x-7x \\
+\hline
+-2x=-4 \\
+\underline{-2x}=\underline{-4} \\
+-2\quad\;\; -2 \\
+x=2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25265x%253D7%255Ccdot(x-2)%252B10%2520%255C%255C%250A5x%2520%253D7x-14%252B10%2520%255C%255C%250A%255C%253B%255C%253B5x%253D7x-4%2520%255C%255C%250A-7x-7x%2520%255C%255C%250A%255Chline%250A-2x%253D-4%2520%255C%255C%250A%255Cunderline%257B-2x%257D%253D%255Cunderline%257B-4%257D%2520%255C%255C%250A-2%255Cquad%255C%253B%255C%253B%2520-2%2520%255C%255C%250Ax%253D2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;5x=7\cdot(x-2)+10 \\
+5x =7x-14+10 \\
+\;\;5x=7x-4 \\
+-7x-7x \\
+\hline
+-2x=-4 \\
+\underline{-2x}=\underline{-4} \\
+-2\quad\;\; -2 \\
+x=2
+\end{array}" data-equation-content="\begin{array}
+&amp;5x=7\cdot(x-2)+10 \\
+5x =7x-14+10 \\
+\;\;5x=7x-4 \\
+-7x-7x \\
+\hline
+-2x=-4 \\
+\underline{-2x}=\underline{-4} \\
+-2\quad\;\; -2 \\
+x=2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(x\neq 2\), which is also the possible solution we found.</li>
+<li>Since the possible solution is also the excluded value, we call this an extraneous solution, and it is NOT a viable solution.</li>
+<li>Since it is the only possible solution, there is no solution.</li>
+</ul>
+<p>The solution is <img class="equation_image" title="\varnothing" src="https://optimadomi.instructure.com/equation_images/%255Cvarnothing?scale=1" alt="LaTeX: \varnothing" data-equation-content="\varnothing" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="\varnothing" src="https://optimadomi.instructure.com/equation_images/%255Cvarnothing?scale=1" alt="LaTeX: \varnothing" data-equation-content="\varnothing" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 5</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{x}{x+6}=\frac{72}{x^2-36}+4" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%257D%257Bx%252B6%257D%253D%255Cfrac%257B72%257D%257Bx%255E2-36%257D%252B4?scale=1" alt="LaTeX: \Large \frac{x}{x+6}=\frac{72}{x^2-36}+4" data-equation-content="\Large \frac{x}{x+6}=\frac{72}{x^2-36}+4" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x+6\neq 0\ \implies x\neq -6\) and \(x^2-36 \neq 0\implies x^2\neq 36 \implies x\neq -6,6\)</li>
+</ul>
+<p>Next, we need to identify the Least Common Denominator.</p>
+<ul>
+<li>First, identify the factors in the denominators</li>
+<li>Multiply all factors except only use repeating factors once.</li>
+<li>Factors are \(x+6\) and \((x+6)(x-6)\)</li>
+<li>LCD: \((x+6)(x-6)\)</li>
+</ul>
+<p>Now, we will clear the fractions by multiplying both sides of the equation by the LCD. We will distribute the LCD to each part of the equation.</p>
+<p><img class="equation_image" title="(x+6)(x-6) \cdot {\Large (\frac{x}{x+6}=\frac{72}{(x+6)(x-6)}+4)}\cdot (x+6)(x-6) \\
+((x+6)(x-6)\cdot {\Large\frac{x}{x+6}})=((x+6)(x-6)\cdot {\Large\frac{72}{(x+6)(x-6)}})+(4\cdot (x+6)(x-6)) \\
+(\cancel{(x+6)}(x-6)\cdot {\Large\frac{x}{\cancel{x+6}}})=(\cancel{(x+6)(x-6)}\cdot {\Large\frac{72}{\cancel{(x+6)(x-6)}}})+(4\cdot (x+6)(x-6)) \\
+((x-6)\cdot (x))=(72)+(4\cdot (x^2-36))" src="https://optimadomi.instructure.com/equation_images/(x%252B6)(x-6)%2520%255Ccdot%2520%257B%255CLarge%2520(%255Cfrac%257Bx%257D%257Bx%252B6%257D%253D%255Cfrac%257B72%257D%257B(x%252B6)(x-6)%257D%252B4)%257D%255Ccdot%2520(x%252B6)(x-6)%2520%255C%255C%250A((x%252B6)(x-6)%255Ccdot%2520%257B%255CLarge%255Cfrac%257Bx%257D%257Bx%252B6%257D%257D)%253D((x%252B6)(x-6)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B72%257D%257B(x%252B6)(x-6)%257D%257D)%252B(4%255Ccdot%2520(x%252B6)(x-6))%2520%255C%255C%250A(%255Ccancel%257B(x%252B6)%257D(x-6)%255Ccdot%2520%257B%255CLarge%255Cfrac%257Bx%257D%257B%255Ccancel%257Bx%252B6%257D%257D%257D)%253D(%255Ccancel%257B(x%252B6)(x-6)%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B72%257D%257B%255Ccancel%257B(x%252B6)(x-6)%257D%257D%257D)%252B(4%255Ccdot%2520(x%252B6)(x-6))%2520%255C%255C%250A((x-6)%255Ccdot%2520(x))%253D(72)%252B(4%255Ccdot%2520(x%255E2-36))?scale=1" alt="LaTeX: (x+6)(x-6) \cdot {\Large (\frac{x}{x+6}=\frac{72}{(x+6)(x-6)}+4)}\cdot (x+6)(x-6) \\
+((x+6)(x-6)\cdot {\Large\frac{x}{x+6}})=((x+6)(x-6)\cdot {\Large\frac{72}{(x+6)(x-6)}})+(4\cdot (x+6)(x-6)) \\
+(\cancel{(x+6)}(x-6)\cdot {\Large\frac{x}{\cancel{x+6}}})=(\cancel{(x+6)(x-6)}\cdot {\Large\frac{72}{\cancel{(x+6)(x-6)}}})+(4\cdot (x+6)(x-6)) \\
+((x-6)\cdot (x))=(72)+(4\cdot (x^2-36))" data-equation-content="(x+6)(x-6) \cdot {\Large (\frac{x}{x+6}=\frac{72}{(x+6)(x-6)}+4)}\cdot (x+6)(x-6) \\
+((x+6)(x-6)\cdot {\Large\frac{x}{x+6}})=((x+6)(x-6)\cdot {\Large\frac{72}{(x+6)(x-6)}})+(4\cdot (x+6)(x-6)) \\
+(\cancel{(x+6)}(x-6)\cdot {\Large\frac{x}{\cancel{x+6}}})=(\cancel{(x+6)(x-6)}\cdot {\Large\frac{72}{\cancel{(x+6)(x-6)}}})+(4\cdot (x+6)(x-6)) \\
+((x-6)\cdot (x))=(72)+(4\cdot (x^2-36))" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;(x-6)(x)=72+4(x^2-36) \\
+x^2-6x =72 +4x^2-144 \\
+x^2-6x=4x^2-72 \\
+-x^2+6x\;\; -x^2 \; +6x \\
+\hline
+0=3x^2+6x-72 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526(x-6)(x)%253D72%252B4(x%255E2-36)%2520%255C%255C%250Ax%255E2-6x%2520%253D72%2520%252B4x%255E2-144%2520%255C%255C%250Ax%255E2-6x%253D4x%255E2-72%2520%255C%255C%250A-x%255E2%252B6x%255C%253B%255C%253B%2520-x%255E2%2520%255C%253B%2520%252B6x%2520%255C%255C%250A%255Chline%250A0%253D3x%255E2%252B6x-72%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;(x-6)(x)=72+4(x^2-36) \\
+x^2-6x =72 +4x^2-144 \\
+x^2-6x=4x^2-72 \\
+-x^2+6x\;\; -x^2 \; +6x \\
+\hline
+0=3x^2+6x-72 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;(x-6)(x)=72+4(x^2-36) \\
+x^2-6x =72 +4x^2-144 \\
+x^2-6x=4x^2-72 \\
+-x^2+6x\;\; -x^2 \; +6x \\
+\hline
+0=3x^2+6x-72 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We end up with a quadratic. We can first divide the whole quadratic by the GCF 3. Then we will look for factors of \(-24\) that combine to make \(2\) to factor and solve the quadratic equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;(0=3x^2+6x-72)\div 3 \\
+0=x^2+2x-24 \\
+\textcolor{blue}{6\cdot -4=-24\; and\; 6+-4=2} \\
+(x+6)(x-4)=0 \\
+x+6=0\; and\; x-4=0 \\
+x=-6\; and\; x=4
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526(0%253D3x%255E2%252B6x-72)%255Cdiv%25203%2520%255C%255C%250A0%253Dx%255E2%252B2x-24%2520%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B6%255Ccdot%2520-4%253D-24%255C%253B%2520and%255C%253B%25206%252B-4%253D2%257D%2520%255C%255C%250A(x%252B6)(x-4)%253D0%2520%255C%255C%250Ax%252B6%253D0%255C%253B%2520and%255C%253B%2520x-4%253D0%2520%255C%255C%250Ax%253D-6%255C%253B%2520and%255C%253B%2520x%253D4%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;(0=3x^2+6x-72)\div 3 \\
+0=x^2+2x-24 \\
+\textcolor{blue}{6\cdot -4=-24\; and\; 6+-4=2} \\
+(x+6)(x-4)=0 \\
+x+6=0\; and\; x-4=0 \\
+x=-6\; and\; x=4
+\end{array}" data-equation-content="\begin{array}
+&amp;(0=3x^2+6x-72)\div 3 \\
+0=x^2+2x-24 \\
+\textcolor{blue}{6\cdot -4=-24\; and\; 6+-4=2} \\
+(x+6)(x-4)=0 \\
+x+6=0\; and\; x-4=0 \\
+x=-6\; and\; x=4
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(x\neq -6,6\), which is also one of the possible solutions we found.</li>
+<li>Since the possible solution \(x=-6\) is also the excluded value, we call this an extraneous solution, and it is NOT a viable solution.</li>
+<li>The other possible solution \(x=4\) we will check.</li>
+<li><img class="equation_image" title="\frac{x}{x+6}=\frac{72}{x^2-36}+4 \\
+x=4 \\
+\frac{4}{4+6}=\frac{72}{(4)^2-36}+4 \\
+\frac{4}{10}=\frac{72}{-20}+3 \\
+\frac{2}{2}\cdot \frac{4}{10}=-\frac{72}{20}+\frac{20}{20}\cdot 4 \\
+\frac{8}{20}=-\frac{72}{20}+\frac{80}{20} \\
+\frac{8}{20}=\frac{8}{20}\;\textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257Bx%257D%257Bx%252B6%257D%253D%255Cfrac%257B72%257D%257Bx%255E2-36%257D%252B4%2520%255C%255C%250Ax%253D4%2520%255C%255C%250A%255Cfrac%257B4%257D%257B4%252B6%257D%253D%255Cfrac%257B72%257D%257B(4)%255E2-36%257D%252B4%2520%255C%255C%250A%255Cfrac%257B4%257D%257B10%257D%253D%255Cfrac%257B72%257D%257B-20%257D%252B3%2520%255C%255C%250A%255Cfrac%257B2%257D%257B2%257D%255Ccdot%2520%255Cfrac%257B4%257D%257B10%257D%253D-%255Cfrac%257B72%257D%257B20%257D%252B%255Cfrac%257B20%257D%257B20%257D%255Ccdot%25204%2520%255C%255C%250A%255Cfrac%257B8%257D%257B20%257D%253D-%255Cfrac%257B72%257D%257B20%257D%252B%255Cfrac%257B80%257D%257B20%257D%2520%255C%255C%250A%255Cfrac%257B8%257D%257B20%257D%253D%255Cfrac%257B8%257D%257B20%257D%255C%253B%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \frac{x}{x+6}=\frac{72}{x^2-36}+4 \\
+x=4 \\
+\frac{4}{4+6}=\frac{72}{(4)^2-36}+4 \\
+\frac{4}{10}=\frac{72}{-20}+3 \\
+\frac{2}{2}\cdot \frac{4}{10}=-\frac{72}{20}+\frac{20}{20}\cdot 4 \\
+\frac{8}{20}=-\frac{72}{20}+\frac{80}{20} \\
+\frac{8}{20}=\frac{8}{20}\;\textcolor{green}{True}" data-equation-content="\frac{x}{x+6}=\frac{72}{x^2-36}+4 \\
+x=4 \\
+\frac{4}{4+6}=\frac{72}{(4)^2-36}+4 \\
+\frac{4}{10}=\frac{72}{-20}+3 \\
+\frac{2}{2}\cdot \frac{4}{10}=-\frac{72}{20}+\frac{20}{20}\cdot 4 \\
+\frac{8}{20}=-\frac{72}{20}+\frac{80}{20} \\
+\frac{8}{20}=\frac{8}{20}\;\textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>The solution is \(x=4\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\{4\}\)</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 6</span></h4>
+<p data-start="1064" data-end="1342">Solve.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{15}{x^2+x-6}-\frac{3}{x-2}=\frac{2}{x+3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B15%257D%257Bx%255E2%252Bx-6%257D-%255Cfrac%257B3%257D%257Bx-2%257D%253D%255Cfrac%257B2%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: \Large \frac{15}{x^2+x-6}-\frac{3}{x-2}=\frac{2}{x+3}" data-equation-content="\Large \frac{15}{x^2+x-6}-\frac{3}{x-2}=\frac{2}{x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we should identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<p data-start="1064" data-end="1342">We need to factor the denominator first.</p>
+<ul>
+<li data-start="1064" data-end="1342"><img class="equation_image" title="x^2+x-6 \\
+\textcolor{blue}{-2\cdot 3=-6\; and\; -2+3=1} \\
+(x-2)(x+3)" src="https://optimadomi.instructure.com/equation_images/x%255E2%252Bx-6%2520%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B-2%255Ccdot%25203%253D-6%255C%253B%2520and%255C%253B%2520-2%252B3%253D1%257D%2520%255C%255C%250A(x-2)(x%252B3)?scale=1" alt="LaTeX: x^2+x-6 \\
+\textcolor{blue}{-2\cdot 3=-6\; and\; -2+3=1} \\
+(x-2)(x+3)" data-equation-content="x^2+x-6 \\
+\textcolor{blue}{-2\cdot 3=-6\; and\; -2+3=1} \\
+(x-2)(x+3)" data-ignore-a11y-check="" loading="lazy"></li>
+<li data-start="1064" data-end="1342">\(x-2\neq 0\ \implies x\neq 2\) and \(x+3 \neq 0\implies x\neq -3\)</li>
+</ul>
+<p>Next, we need to identify the Least Common Denominator.</p>
+<ul>
+<li>First, identify the factors in the denominators</li>
+<li>Multiply all factors except only use repeating factors once.</li>
+<li>Factors are \(x-2\) and \(x+3\)</li>
+<li>LCD: \((x-2)(x+3)\)</li>
+</ul>
+<p>Now, we will clear the fractions by multiplying both sides of the equation by the LCD. We will distribute the LCD to each part of the equation.</p>
+<p><img class="equation_image" title="(x+3)(x-2) \cdot {\Large (\frac{15}{(x+3)(x-2)}-\frac{3}{x-2}=\frac{2}{x+3})}\cdot (x+3)(x-2) \\
+((x+3)(x-2)\cdot {\Large\frac{15}{(x+3)(x-2)}})-((x+3)(x-2)\cdot {\Large\frac{3}{x-2}})=({\Large\frac{2}{x+3}}\cdot (x+3)(x-2)) \\
+(\cancel{(x+3)(x-2)}\cdot {\Large\frac{15}{\cancel{(x+3)(x-2)}}})-((x+3)\cancel{(x-2)}\cdot {\Large\frac{3}{\cancel{x-2}}})=({\Large\frac{2}{\cancel{x+3}}}\cdot \cancel{(x+3)}(x-2)) \\
+(15)-((x+3)\cdot 3)=(2\cdot (x-2))" src="https://optimadomi.instructure.com/equation_images/(x%252B3)(x-2)%2520%255Ccdot%2520%257B%255CLarge%2520(%255Cfrac%257B15%257D%257B(x%252B3)(x-2)%257D-%255Cfrac%257B3%257D%257Bx-2%257D%253D%255Cfrac%257B2%257D%257Bx%252B3%257D)%257D%255Ccdot%2520(x%252B3)(x-2)%2520%255C%255C%250A((x%252B3)(x-2)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B15%257D%257B(x%252B3)(x-2)%257D%257D)-((x%252B3)(x-2)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B3%257D%257Bx-2%257D%257D)%253D(%257B%255CLarge%255Cfrac%257B2%257D%257Bx%252B3%257D%257D%255Ccdot%2520(x%252B3)(x-2))%2520%255C%255C%250A(%255Ccancel%257B(x%252B3)(x-2)%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B15%257D%257B%255Ccancel%257B(x%252B3)(x-2)%257D%257D%257D)-((x%252B3)%255Ccancel%257B(x-2)%257D%255Ccdot%2520%257B%255CLarge%255Cfrac%257B3%257D%257B%255Ccancel%257Bx-2%257D%257D%257D)%253D(%257B%255CLarge%255Cfrac%257B2%257D%257B%255Ccancel%257Bx%252B3%257D%257D%257D%255Ccdot%2520%255Ccancel%257B(x%252B3)%257D(x-2))%2520%255C%255C%250A(15)-((x%252B3)%255Ccdot%25203)%253D(2%255Ccdot%2520(x-2))?scale=1" alt="LaTeX: (x+3)(x-2) \cdot {\Large (\frac{15}{(x+3)(x-2)}-\frac{3}{x-2}=\frac{2}{x+3})}\cdot (x+3)(x-2) \\
+((x+3)(x-2)\cdot {\Large\frac{15}{(x+3)(x-2)}})-((x+3)(x-2)\cdot {\Large\frac{3}{x-2}})=({\Large\frac{2}{x+3}}\cdot (x+3)(x-2)) \\
+(\cancel{(x+3)(x-2)}\cdot {\Large\frac{15}{\cancel{(x+3)(x-2)}}})-((x+3)\cancel{(x-2)}\cdot {\Large\frac{3}{\cancel{x-2}}})=({\Large\frac{2}{\cancel{x+3}}}\cdot \cancel{(x+3)}(x-2)) \\
+(15)-((x+3)\cdot 3)=(2\cdot (x-2))" data-equation-content="(x+3)(x-2) \cdot {\Large (\frac{15}{(x+3)(x-2)}-\frac{3}{x-2}=\frac{2}{x+3})}\cdot (x+3)(x-2) \\
+((x+3)(x-2)\cdot {\Large\frac{15}{(x+3)(x-2)}})-((x+3)(x-2)\cdot {\Large\frac{3}{x-2}})=({\Large\frac{2}{x+3}}\cdot (x+3)(x-2)) \\
+(\cancel{(x+3)(x-2)}\cdot {\Large\frac{15}{\cancel{(x+3)(x-2)}}})-((x+3)\cancel{(x-2)}\cdot {\Large\frac{3}{\cancel{x-2}}})=({\Large\frac{2}{\cancel{x+3}}}\cdot \cancel{(x+3)}(x-2)) \\
+(15)-((x+3)\cdot 3)=(2\cdot (x-2))" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;15-((x+3)(3))=2(x-2) \\
+15-(3x+9)=2x-4 \\
+-3x-6=2x-4 \\
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%252615-((x%252B3)(3))%253D2(x-2)%2520%255C%255C%250A15-(3x%252B9)%253D2x-4%2520%255C%255C%250A-3x-6%253D2x-4%2520%255C%255C%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;15-((x+3)(3))=2(x-2) \\
+15-(3x+9)=2x-4 \\
+-3x-6=2x-4 \\
+\end{array}" data-equation-content="\begin{array}
+&amp;15-((x+3)(3))=2(x-2) \\
+15-(3x+9)=2x-4 \\
+-3x-6=2x-4 \\
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We end up with a linear binomial equaling another.&nbsp;</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;-3x+6=2x-4 \\
++3x\quad\quad +3x \\
+\hline
+6=5x-4 \\
++4\quad\quad\; +4 \\
+\hline
+10=5x \\
+\underline{10}=\underline{5x} \\
+5\quad\quad5 \\
+x=2
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526-3x%252B6%253D2x-4%2520%255C%255C%250A%252B3x%255Cquad%255Cquad%2520%252B3x%2520%255C%255C%250A%255Chline%250A6%253D5x-4%2520%255C%255C%250A%252B4%255Cquad%255Cquad%255C%253B%2520%252B4%2520%255C%255C%250A%255Chline%250A10%253D5x%2520%255C%255C%250A%255Cunderline%257B10%257D%253D%255Cunderline%257B5x%257D%2520%255C%255C%250A5%255Cquad%255Cquad5%2520%255C%255C%250Ax%253D2%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;-3x+6=2x-4 \\
++3x\quad\quad +3x \\
+\hline
+6=5x-4 \\
++4\quad\quad\; +4 \\
+\hline
+10=5x \\
+\underline{10}=\underline{5x} \\
+5\quad\quad5 \\
+x=2
+\end{array}" data-equation-content="\begin{array}
+&amp;-3x+6=2x-4 \\
++3x\quad\quad +3x \\
+\hline
+6=5x-4 \\
++4\quad\quad\; +4 \\
+\hline
+10=5x \\
+\underline{10}=\underline{5x} \\
+5\quad\quad5 \\
+x=2
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(x\neq 2,-3\), which also has one of the possible solutions we found.</li>
+<li>Since the possible solution \(x=2\) is also an excluded value, we call this an extraneous solution, and it is NOT a viable solution.</li>
+<li>There are no other possible solutions, so there is no solution.</li>
+</ul>
+<p>The solution is \(\varnothing\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\varnothing\)</p>
+<h4 data-start="5899" data-end="5917"><strong data-start="5903" data-end="5917"><br><br>Conclusion</strong></h4>
+<p data-start="5919" data-end="6226">Solving one-variable rational equations combines skills from earlier algebra topics: factoring, finding least common denominators, and solving linear or quadratic equations. The key is to eliminate denominators carefully, simplify completely, and always check for <strong data-start="6183" data-end="6195">excluded</strong> or <strong data-start="6199" data-end="6223">extraneous solutions</strong>.</p>
+<p data-start="6228" data-end="6634">In real-world contexts—like comparing rates, times, or proportions—you must also determine whether each mathematical solution makes sense in th<strong>e context </strong>of the problem. A <strong data-start="6403" data-end="6422">viable solution</strong> fits both mathematically and logically, while an <strong data-start="6472" data-end="6495">extraneous solution</strong> must be excluded. Mastering these concepts strengthens your ability to reason accurately about relationships involving ratios and rates.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1544" data-end="1611">1. What makes a solution to a rational equation valid or extraneous?</p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">2. How can we eliminate denominators in a rational equation to make solving easier?</span></p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">3. Why is it necessary to check all potential solutions in the original equation?</span></p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">4. How can rational equations be used to represent and solve real-world problems?</span></p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">5. In a real-world context, how do we determine whether a solution makes sense or is viable?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.02a &middot; Solving One-Variable Rational Equations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

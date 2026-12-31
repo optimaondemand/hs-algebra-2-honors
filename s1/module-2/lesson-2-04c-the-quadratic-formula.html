@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.04c The Quadratic Formula</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">Quadratic Equations and Inequalities in One Variable</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.04c</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Quadratic Equations and Inequalities in One Variable</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.04c</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">The Quadratic Formula</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="83" data-end="95">Binomial</strong>: An algebraic expression that contains exactly two terms separated by addition or subtraction.</p>
+<p><strong data-start="193" data-end="208">Coefficient</strong>: The numerical factor that multiplies a variable in an algebraic expression.</p>
+<p><strong data-start="288" data-end="313">Completing the Square</strong>: A method for solving quadratic equations by rewriting the quadratic expression as a perfect square trinomial.</p>
+<p><strong data-start="427" data-end="445">Complex Number</strong>: A number that includes both a real part and an imaginary part, written as <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="533" data-end="545">Constant</strong>: A number that does not change and does not have a variable.</p>
+<p><strong data-start="609" data-end="625">Discriminant</strong>: The part of the quadratic formula under the square root,<i> <img class="equation_image" title="b^2-4ac" src="https://optimadomi.instructure.com/equation_images/b%255E2-4ac?scale=1" alt="LaTeX: b^2-4ac" data-equation-content="b^2-4ac" data-ignore-a11y-check="" loading="lazy"></i>, which helps determine the number and type of solutions.</p>
+<p><strong data-start="754" data-end="779">Difference of Squares</strong>: A special factoring pattern written as <img class="equation_image" title="a^2-b^2=(a+b)(a-b)" src="https://optimadomi.instructure.com/equation_images/a%255E2-b%255E2%253D(a%252Bb)(a-b)?scale=1" alt="LaTeX: a^2-b^2=(a+b)(a-b)" data-equation-content="a^2-b^2=(a+b)(a-b)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="850" data-end="875">Distributive Property</strong>: The rule that allows multiplication over addition or subtraction, written as <img class="equation_image" title="a(b+c)=ab+ac" src="https://optimadomi.instructure.com/equation_images/a(b%252Bc)%253Dab%252Bac?scale=1" alt="LaTeX: a(b+c)=ab+ac" data-equation-content="a(b+c)=ab+ac" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="978" data-end="988">Factor</strong>: A number or expression that divides another expression exactly, with no remainder.</p>
+<p><strong data-start="1075" data-end="1097">Factor by Grouping</strong>: A factoring method where terms are grouped and factored in pairs to simplify an expression.</p>
+<p><strong data-start="1193" data-end="1225">Greatest Common Factor (GCF)</strong>: The largest factor that two or more terms share.</p>
+<p><strong data-start="1278" data-end="1300">Imaginary Unit (i)</strong>: The square root of −1, used to express complex numbers.</p>
+<p><strong data-start="1360" data-end="1388">Perfect Square Trinomial</strong>: A trinomial that factors into the square of a binomial, written as <img class="equation_image" title="a^2+2ab+b^2=(a+b)^2" src="https://optimadomi.instructure.com/equation_images/a%255E2%252B2ab%252Bb%255E2%253D(a%252Bb)%255E2?scale=1" alt="LaTeX: a^2+2ab+b^2=(a+b)^2" data-equation-content="a^2+2ab+b^2=(a+b)^2" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1487" data-end="1498">Product</strong>: The result of multiplying two or more expressions.</p>
+<p><strong data-start="1553" data-end="1591">Quadratic Equation in One Variable</strong>: An equation that can be written in the form <img class="equation_image" title="ax^2+bx+c=0" src="https://optimadomi.instructure.com/equation_images/ax%255E2%252Bbx%252Bc%253D0?scale=1" alt="LaTeX: ax^2+bx+c=0" data-equation-content="ax^2+bx+c=0" data-ignore-a11y-check="" loading="lazy">, where <em data-start="1663" data-end="1666">a</em>, <em data-start="1668" data-end="1671">b</em>, and <em data-start="1677" data-end="1680">c</em> are real numbers and <em data-start="1702" data-end="1705">x</em> is the variable.</p>
+<p><strong data-start="1725" data-end="1746">Quadratic Formula</strong>: A formula used to solve quadratic equations, written as <img class="equation_image" title="x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-b%255Cpm%2520%255Csqrt%257Bb%255E2-4ac%257D%257D%257B2a%257D?scale=1" alt="LaTeX: x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" data-equation-content="x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1837" data-end="1852">Real Number</strong>: Any number that can be located on the number line, including both rational and irrational numbers.</p>
+<p><strong data-start="1955" data-end="1974">Root (Solution)</strong>: A value of the variable that makes the equation true.</p>
+<p><strong data-start="2032" data-end="2056">Square Root Property</strong>: A method for solving equations of the form <img class="equation_image" title="x^2=k" src="https://optimadomi.instructure.com/equation_images/x%255E2%253Dk?scale=1" alt="LaTeX: x^2=k" data-equation-content="x^2=k" data-ignore-a11y-check="" loading="lazy"> by taking the positive and negative square roots of <em data-start="2162" data-end="2165">k.</em></p>
+<p><strong data-start="2169" data-end="2186">Standard Form</strong>: The form of a quadratic written as <img class="equation_image" title="ax^2+bx+c" src="https://optimadomi.instructure.com/equation_images/ax%255E2%252Bbx%252Bc?scale=1" alt="LaTeX: ax^2+bx+c" data-equation-content="ax^2+bx+c" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="2241" data-end="2259">Sum of Squares</strong>: An expression written as<i> <img class="equation_image" title="a^2+b^2=(a+bi)(a-bi)" src="https://optimadomi.instructure.com/equation_images/a%255E2%252Bb%255E2%253D(a%252Bbi)(a-bi)?scale=1" alt="LaTeX: a^2+b^2=(a+bi)(a-bi)" data-equation-content="a^2+b^2=(a+bi)(a-bi)" data-ignore-a11y-check="" loading="lazy"></i>, which generally requires complex numbers to factor.</p>
+<p><strong data-start="2351" data-end="2359">Term</strong>: A single part of an algebraic expression, consisting of a number, a variable, or both.</p>
+<p><strong data-start="2450" data-end="2463">Trinomial</strong>: An algebraic expression containing exactly three terms.</p>
+<p><strong data-start="2523" data-end="2548">Zero Product Property</strong>: The rule that states if <em data-start="2574" data-end="2582">ab = 0</em>, then either <em data-start="2596" data-end="2603">a = 0</em> or <em data-start="2607" data-end="2614" data-is-only-node="">b = 0</em>.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p data-start="200" data-end="601">In today’s lesson, we will explore how to solve quadratic equations using the quadratic formula. You will learn what the quadratic formula is, how to use it, and why it’s such a powerful tool for solving any quadratic equation in one variable. We will also explore the discriminant, which helps you quickly determine how many and what type of solutions a quadratic equation has before even solving it.</p>
+<div style="background-color: #f3e6ff; border: 3px solid #800080; padding: 15px; margin: 15px 0; border-radius: 8px;">
+<h4 style="color: #800080;"><strong>The Quadratic Formula</strong></h4>
+<p>The quadratic formula is a method used to solve any quadratic equation written in standard form. It works for <strong>every type of quadratic</strong>, even when factoring or completing the square is difficult or impossible.</p>
+<p>If a quadratic equation is written in standard form <img class="equation_image" title="\boldsymbol{ax^2+bx+c}" src="https://optimadomi.instructure.com/equation_images/%255Cboldsymbol%257Bax%255E2%252Bbx%252Bc%257D?scale=1" alt="LaTeX: \boldsymbol{ax^2+bx+c}" data-equation-content="\boldsymbol{ax^2+bx+c}" data-ignore-a11y-check="" loading="lazy">, you can find the solutions using:<br><br><img class="equation_image" title="\Large x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520x%253D%255Cfrac%257B-b%255Cpm%2520%255Csqrt%257Bb%255E2-4ac%257D%257D%257B2a%257D?scale=1" alt="LaTeX: \Large x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" data-equation-content="\Large x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" data-ignore-a11y-check="" loading="lazy"><br><br>This formula gives both solutions at once, and works for any real or complex solutions.</p>
+</div>
+<p data-start="200" data-end="601">&nbsp;</p>
+<div style="background-color: #e6f2ff; border-left: 5px solid #005bb5; padding: 15px; margin: 15px 0; border-radius: 8px;">
+<h4 style="color: #005bb5;"><strong>The Discriminant</strong></h4>
+<p>The discriminant is the part of the quadratic formula under the square root symbol: <img class="equation_image" title="\boldsymbol{b^2-4ac}" src="https://optimadomi.instructure.com/equation_images/%255Cboldsymbol%257Bb%255E2-4ac%257D?scale=1" alt="LaTeX: \boldsymbol{b^2-4ac}" data-equation-content="\boldsymbol{b^2-4ac}" data-ignore-a11y-check="" loading="lazy">.<br><br>The discriminant tells you how many and what type of solutions a quadratic equation has:<br><br>- If <img class="equation_image" title="b^2-4ac>0" src="https://optimadomi.instructure.com/equation_images/b%255E2-4ac%253E0?scale=1" alt="LaTeX: b^2-4ac>0" data-equation-content="b^2-4ac>0" data-ignore-a11y-check="" loading="lazy">: Two real solutions.<br>- If <img class="equation_image" title="b^2-4ac=0" src="https://optimadomi.instructure.com/equation_images/b%255E2-4ac%253D0?scale=1" alt="LaTeX: b^2-4ac=0" data-equation-content="b^2-4ac=0" data-ignore-a11y-check="" loading="lazy">: One real solution.<br>- If <img class="equation_image" title="b^2-4ac<0" src="https://optimadomi.instructure.com/equation_images/b%255E2-4ac%253C0?scale=1" alt="LaTeX: b^2-4ac<0" data-equation-content="b^2-4ac<0" data-ignore-a11y-check="" loading="lazy">: Two imaginary (complex) solutions.</p>
+<h4><br><strong>Example</strong></h4>
+<p>A quadratic equation is given.</p>
+<p><img class="equation_image" title="x^2-4x+7=0" src="https://optimadomi.instructure.com/equation_images/x%255E2-4x%252B7%253D0?scale=1" alt="LaTeX: x^2-4x+7=0" data-equation-content="x^2-4x+7=0" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Use the equation to determine what type and how many solutions exist.</p>
+<p><span style="color: #e67e23;"><strong>Step 1:</strong></span> Identify a, b, and c</p>
+<p>a=1, b=-4, and c=7</p>
+<p><br><span style="color: #e67e23;"><strong>Step 2:</strong></span> Substitute the values into the discriminant <img class="equation_image" title="b^2-4ac" src="https://optimadomi.instructure.com/equation_images/b%255E2-4ac?scale=1" alt="LaTeX: b^2-4ac" data-equation-content="b^2-4ac" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;b^2-4ac \\
+(-4)^2-4(1)(7) \\
+16-28 \\
+-12
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526b%255E2-4ac%2520%255C%255C%250A(-4)%255E2-4(1)(7)%2520%255C%255C%250A16-28%2520%255C%255C%250A-12%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;b^2-4ac \\
+(-4)^2-4(1)(7) \\
+16-28 \\
+-12
+\end{array}" data-equation-content="\begin{array}
+&amp;b^2-4ac \\
+(-4)^2-4(1)(7) \\
+16-28 \\
+-12
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>**Note, the ( ) around the -4 are very important and MUST be used to get the correct answer.**</p>
+<p><br><span style="color: #e67e23;"><strong>Step 3:</strong></span> Analyze the results.</p>
+<p>Since <img class="equation_image" title="-12<0" src="https://optimadomi.instructure.com/equation_images/-12%253C0?scale=1" alt="LaTeX: -12<0" data-equation-content="-12<0" data-ignore-a11y-check="" loading="lazy">, there are <strong>two imaginary solutions</strong>.</p>
+</div>
+<h4 data-start="200" data-end="601"><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p data-start="200" data-end="601">A quadratic equation <img class="equation_image" title="5x^2-12x-15=0" src="https://optimadomi.instructure.com/equation_images/5x%255E2-12x-15%253D0?scale=1" alt="LaTeX: 5x^2-12x-15=0" data-equation-content="5x^2-12x-15=0" data-ignore-a11y-check="" loading="lazy">.</p>
+<p data-start="200" data-end="601">Use the equation to determine the type and how many solutions it has.</p>
+<p data-start="200" data-end="601"><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li data-start="200" data-end="601">Identify the values of a, b, and c.
+<ul>
+<li data-start="200" data-end="601">a=5, b=-12, and c=-15</li>
+</ul>
+</li>
+<li data-start="200" data-end="601">Substitute into the discriminant.
+<ul>
+<li data-start="200" data-end="601"><img class="equation_image" title="\begin{aligned}
+(-12)^2-4(5)(-15) \\
+144-(-300) \\
+444
+\end{aligned}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Baligned%257D%250A(-12)%255E2-4(5)(-15)%2520%255C%255C%250A144-(-300)%2520%255C%255C%250A444%250A%255Cend%257Baligned%257D?scale=1" alt="LaTeX: \begin{aligned}
+(-12)^2-4(5)(-15) \\
+144-(-300) \\
+444
+\end{aligned}" data-equation-content="\begin{aligned}
+(-12)^2-4(5)(-15) \\
+144-(-300) \\
+444
+\end{aligned}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li data-start="200" data-end="601">Analyze.
+<ul>
+<li data-start="200" data-end="601">Since <img class="equation_image" title="444>0" src="https://optimadomi.instructure.com/equation_images/444%253E0?scale=1" alt="LaTeX: 444>0" data-equation-content="444>0" data-ignore-a11y-check="" loading="lazy">, there are two real solutions.</li>
+</ul>
+</li>
+</ul>
+<h4 data-start="200" data-end="601"><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p data-start="200" data-end="601">A quadratic equation <img class="equation_image" title="9x^2-48x+64=0" src="https://optimadomi.instructure.com/equation_images/9x%255E2-48x%252B64%253D0?scale=1" alt="LaTeX: 9x^2-48x+64=0" data-equation-content="9x^2-48x+64=0" data-ignore-a11y-check="" loading="lazy">.</p>
+<p data-start="200" data-end="601">Use the equation to determine the type and how many solutions it has.</p>
+<p data-start="200" data-end="601"><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li data-start="200" data-end="601">Identify the values of a, b, and c.
+<ul>
+<li data-start="200" data-end="601">a=9, b=-48, and c=64</li>
+</ul>
+</li>
+<li data-start="200" data-end="601">Substitute into the discriminant.
+<ul>
+<li data-start="200" data-end="601"><img class="equation_image" title="\begin{aligned}
+b^2-4ac \\
+(-48)^2-4(9)(64) \\
+2304-2304 \\
+0
+\end{aligned}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Baligned%257D%250Ab%255E2-4ac%2520%255C%255C%250A(-48)%255E2-4(9)(64)%2520%255C%255C%250A2304-2304%2520%255C%255C%250A0%250A%255Cend%257Baligned%257D?scale=1" alt="LaTeX: \begin{aligned}
+b^2-4ac \\
+(-48)^2-4(9)(64) \\
+2304-2304 \\
+0
+\end{aligned}" data-equation-content="\begin{aligned}
+b^2-4ac \\
+(-48)^2-4(9)(64) \\
+2304-2304 \\
+0
+\end{aligned}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li data-start="200" data-end="601">Analyze.
+<ul>
+<li data-start="200" data-end="601">Since <img class="equation_image" title="0=0" src="https://optimadomi.instructure.com/equation_images/0%253D0?scale=1" alt="LaTeX: 0=0" data-equation-content="0=0" data-ignore-a11y-check="" loading="lazy">, there is one real solution.</li>
+</ul>
+</li>
+</ul>
+<h4 data-start="200" data-end="601"><span style="color: #e67e23;"><br><br>Example 3</span></h4>
+<p data-start="200" data-end="601">A quadratic equation <img class="equation_image" title="2x^2+6x+11=0" src="https://optimadomi.instructure.com/equation_images/2x%255E2%252B6x%252B11%253D0?scale=1" alt="LaTeX: 2x^2+6x+11=0" data-equation-content="2x^2+6x+11=0" data-ignore-a11y-check="" loading="lazy">.</p>
+<p data-start="200" data-end="601">Use the equation to determine the type and how many solutions it has.</p>
+<p data-start="200" data-end="601"><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li data-start="200" data-end="601">Identify the values of a, b, and c.
+<ul>
+<li data-start="200" data-end="601">a=2, b=6, and c=11</li>
+</ul>
+</li>
+<li data-start="200" data-end="601">Substitute into the discriminant.
+<ul>
+<li data-start="200" data-end="601"><img class="equation_image" title="\begin{aligned}
+b^2-4ac \\
+(6)^2-4(2)(11) \\
+36-88 \\
+-52
+\end{aligned}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Baligned%257D%250Ab%255E2-4ac%2520%255C%255C%250A(6)%255E2-4(2)(11)%2520%255C%255C%250A36-88%2520%255C%255C%250A-52%250A%255Cend%257Baligned%257D?scale=1" alt="LaTeX: \begin{aligned}
+b^2-4ac \\
+(6)^2-4(2)(11) \\
+36-88 \\
+-52
+\end{aligned}" data-equation-content="\begin{aligned}
+b^2-4ac \\
+(6)^2-4(2)(11) \\
+36-88 \\
+-52
+\end{aligned}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li data-start="200" data-end="601">Analyze.
+<ul>
+<li data-start="200" data-end="601">Since <img class="equation_image" title="-52<0" src="https://optimadomi.instructure.com/equation_images/-52%253C0?scale=1" alt="LaTeX: -52<0" data-equation-content="-52<0" data-ignore-a11y-check="" loading="lazy">, there are two imaginary solutions.</li>
+</ul>
+</li>
+</ul>
+<p data-start="200" data-end="601"><br><br></p>
+<div style="background-color: #e6f2ff; border-left: 5px solid #005bb5; padding: 15px; margin: 15px 0; border-radius: 8px;">
+<h4 style="color: #005bb5;"><strong>Using the Quadratic Formula</strong></h4>
+<p>If a quadratic equation is written in standard form <img class="equation_image" title="\boldsymbol{ax^2+bx+c}" src="https://optimadomi.instructure.com/equation_images/%255Cboldsymbol%257Bax%255E2%252Bbx%252Bc%257D?scale=1" alt="LaTeX: \boldsymbol{ax^2+bx+c}" data-equation-content="\boldsymbol{ax^2+bx+c}" data-ignore-a11y-check="" loading="lazy">, you can find the solutions using:<br><br><img class="equation_image" title="\Large x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520x%253D%255Cfrac%257B-b%255Cpm%2520%255Csqrt%257Bb%255E2-4ac%257D%257D%257B2a%257D?scale=1" alt="LaTeX: \Large x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" data-equation-content="\Large x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}" data-ignore-a11y-check="" loading="lazy"><br><br>This formula gives both solutions at once and works for any real or complex solutions. The quadratic formula can be used to solve any type of quadratic equation.</p>
+<p>To use the quadratic formula, follow these steps:</p>
+<ol style="list-style-type: decimal;">
+<li>Make sure the equation is in standard form \(ax^2+bx+c=0\).</li>
+<li>Identify the values of \(a\), \(b\), and \(c\).</li>
+<li>Substitute these values into the quadratic formula.</li>
+<li>Simplify under the root first, then simplify the entire expression as much as possible.</li>
+<li>Write your answer as two answers in set notation using the brackets { }.</li>
+</ol>
+<h4><br><strong>Example</strong></h4>
+<p>Solve the quadratic equation.</p>
+<p>\(2x^2-4x-8=-5\)</p>
+<p><span style="color: #e67e23;"><strong>Step 1:</strong></span> Make sure the equation is in standard form.</p>
+<p>Since the equation does not equal 0, we need to move the -5 over by adding it.</p>
+<p><img class="equation_image" title="\begin{aligned}
+2x^2-4x-8=-5 \\
++5\;\;\; +5 \\
+\hline
+2x^2-4x-3=0
+\end{aligned}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Baligned%257D%250A2x%255E2-4x-8%253D-5%2520%255C%255C%250A%252B5%255C%253B%255C%253B%255C%253B%2520%252B5%2520%255C%255C%250A%255Chline%250A2x%255E2-4x-3%253D0%250A%255Cend%257Baligned%257D?scale=1" alt="LaTeX: \begin{aligned}
+2x^2-4x-8=-5 \\
++5\;\;\; +5 \\
+\hline
+2x^2-4x-3=0
+\end{aligned}" data-equation-content="\begin{aligned}
+2x^2-4x-8=-5 \\
++5\;\;\; +5 \\
+\hline
+2x^2-4x-3=0
+\end{aligned}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br><span style="color: #e67e23;"><strong>Step 2:</strong></span> Identify the values of \(a\), \(b\), and \(c\).</p>
+<p>\(a=2\), \(b=-4\), and \(c=-3\)</p>
+<p><br><span style="color: #e67e23;"><strong>Step 3:</strong></span> Substitute the values into the quadratic formula.</p>
+<p><img class="equation_image" title="\Large x=\frac{-(-4)\pm \sqrt{(-4)^2-4(2)(-3)}}{2(2)}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520x%253D%255Cfrac%257B-(-4)%255Cpm%2520%255Csqrt%257B(-4)%255E2-4(2)(-3)%257D%257D%257B2(2)%257D?scale=1" alt="LaTeX: \Large x=\frac{-(-4)\pm \sqrt{(-4)^2-4(2)(-3)}}{2(2)}" data-equation-content="\Large x=\frac{-(-4)\pm \sqrt{(-4)^2-4(2)(-3)}}{2(2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br><span style="color: #e67e23;"><strong>Step 4:</strong></span> Simplify under the root first.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp; x=\frac{-(-4)\pm \sqrt{(-4)^2-4(2)(-3)}}{2(2)} \\
+x=\frac{4\pm \sqrt{16+24}}{4} \\
+x=\frac{4\pm \sqrt{40}}{4} \\
+x=\frac{4\pm \sqrt{4\cdot 10}}{4} \\
+x=\frac{4\pm 2\sqrt{10}}{4}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526%2520x%253D%255Cfrac%257B-(-4)%255Cpm%2520%255Csqrt%257B(-4)%255E2-4(2)(-3)%257D%257D%257B2(2)%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B4%255Cpm%2520%255Csqrt%257B16%252B24%257D%257D%257B4%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B4%255Cpm%2520%255Csqrt%257B40%257D%257D%257B4%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B4%255Cpm%2520%255Csqrt%257B4%255Ccdot%252010%257D%257D%257B4%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B4%255Cpm%25202%255Csqrt%257B10%257D%257D%257B4%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp; x=\frac{-(-4)\pm \sqrt{(-4)^2-4(2)(-3)}}{2(2)} \\
+x=\frac{4\pm \sqrt{16+24}}{4} \\
+x=\frac{4\pm \sqrt{40}}{4} \\
+x=\frac{4\pm \sqrt{4\cdot 10}}{4} \\
+x=\frac{4\pm 2\sqrt{10}}{4}
+\end{array}" data-equation-content="\begin{array}
+&amp; x=\frac{-(-4)\pm \sqrt{(-4)^2-4(2)(-3)}}{2(2)} \\
+x=\frac{4\pm \sqrt{16+24}}{4} \\
+x=\frac{4\pm \sqrt{40}}{4} \\
+x=\frac{4\pm \sqrt{4\cdot 10}}{4} \\
+x=\frac{4\pm 2\sqrt{10}}{4}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We made the \(-(-4)\) out front a 4 and the \(2(2)\) in the denominator a 4. Then, we worked the operations inside the square root to find 40. Finally, we rewrote 40 as \(4\cdot 10\) so that we could take the 4 out of the square root as 2, simplifying the square root.</p>
+<p><br><span style="color: #e67e23;"><strong>Step 5:</strong></span> Simplify the rest of the expression. We can only simplify numbers outside of the square root with each other. We cannot simplify a whole number outside with a number inside a root.</p>
+<p>So, we want to look at the 4, 2, and 4 to see if there is a common factor among ALL 3 of these numbers. Since they all have a 2 in common, we can divide them all by 2.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x=\frac{4\pm 2\sqrt{10}}{4} \\
+x=\frac{2\pm \sqrt{10}}{2}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x%253D%255Cfrac%257B4%255Cpm%25202%255Csqrt%257B10%257D%257D%257B4%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B2%255Cpm%2520%255Csqrt%257B10%257D%257D%257B2%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x=\frac{4\pm 2\sqrt{10}}{4} \\
+x=\frac{2\pm \sqrt{10}}{2}
+\end{array}" data-equation-content="\begin{array}
+&amp;x=\frac{4\pm 2\sqrt{10}}{4} \\
+x=\frac{2\pm \sqrt{10}}{2}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><br><span style="color: #e67e23;"><strong>Step 6:</strong></span> Write our answer in proper format.</p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="\Large \{\frac{2-\sqrt{10}}{2},\; \frac{2+\sqrt{10}}{2}\}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255C%257B%255Cfrac%257B2-%255Csqrt%257B10%257D%257D%257B2%257D%252C%255C%253B%2520%255Cfrac%257B2%252B%255Csqrt%257B10%257D%257D%257B2%257D%255C%257D?scale=1" alt="LaTeX: \Large \{\frac{2-\sqrt{10}}{2},\; \frac{2+\sqrt{10}}{2}\}" data-equation-content="\Large \{\frac{2-\sqrt{10}}{2},\; \frac{2+\sqrt{10}}{2}\}" data-ignore-a11y-check="" loading="lazy"></p>
+</div>
+<h4 data-start="200" data-end="601"><span style="color: #e67e23;">Example 4</span></h4>
+<p>Solve the quadratic equation.</p>
+<p>\(4x^2-4x-7=0\)</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Identify the values of \(a\), \(b\), and \(c\).
+<ul>
+<li>\(a=4\), \(b=-4\), and \(c=-7\)</li>
+<li>It is important to take the sign in front of the number with it when identifying the values. Since it is -4x, then b is -4.</li>
+</ul>
+</li>
+<li>Substitute the values into the quadratic formula.
+<ul>
+<li><img class="equation_image" title="\Large x=\frac{-(-4)\pm \sqrt{(-4)^2-4(4)(-7)}}{2(4)}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520x%253D%255Cfrac%257B-(-4)%255Cpm%2520%255Csqrt%257B(-4)%255E2-4(4)(-7)%257D%257D%257B2(4)%257D?scale=1" alt="LaTeX: \Large x=\frac{-(-4)\pm \sqrt{(-4)^2-4(4)(-7)}}{2(4)}" data-equation-content="\Large x=\frac{-(-4)\pm \sqrt{(-4)^2-4(4)(-7)}}{2(4)}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>You can simplify the -(-4) out front to 4 and the 2(4) on bottom to 8. Then work inside the square root to perform operations and simplify the radical.
+<ul>
+<li><img class="equation_image" title="\begin{align}
+x=&amp;\frac{-(-4)\pm \sqrt{(-4)^2-4(4)(-7)}}{2(4)} \\
+x=&amp;\frac{4\pm \sqrt{16-(-112)}}{8} \\
+x=&amp;\frac{4\pm \sqrt{128}}{8} \\
+x=&amp; \frac{4\pm \sqrt{2\cdot 64}}{8} \\
+x=&amp; \frac{4\pm 8\sqrt{2}}{8}
+\end{align}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Balign%257D%250Ax%253D%2526%255Cfrac%257B-(-4)%255Cpm%2520%255Csqrt%257B(-4)%255E2-4(4)(-7)%257D%257D%257B2(4)%257D%2520%255C%255C%250Ax%253D%2526%255Cfrac%257B4%255Cpm%2520%255Csqrt%257B16-(-112)%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%2526%255Cfrac%257B4%255Cpm%2520%255Csqrt%257B128%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B4%255Cpm%2520%255Csqrt%257B2%255Ccdot%252064%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B4%255Cpm%25208%255Csqrt%257B2%257D%257D%257B8%257D%250A%255Cend%257Balign%257D?scale=1" alt="LaTeX: \begin{align}
+x=&amp;\frac{-(-4)\pm \sqrt{(-4)^2-4(4)(-7)}}{2(4)} \\
+x=&amp;\frac{4\pm \sqrt{16-(-112)}}{8} \\
+x=&amp;\frac{4\pm \sqrt{128}}{8} \\
+x=&amp; \frac{4\pm \sqrt{2\cdot 64}}{8} \\
+x=&amp; \frac{4\pm 8\sqrt{2}}{8}
+\end{align}" data-equation-content="\begin{align}
+x=&amp;\frac{-(-4)\pm \sqrt{(-4)^2-4(4)(-7)}}{2(4)} \\
+x=&amp;\frac{4\pm \sqrt{16-(-112)}}{8} \\
+x=&amp;\frac{4\pm \sqrt{128}}{8} \\
+x=&amp; \frac{4\pm \sqrt{2\cdot 64}}{8} \\
+x=&amp; \frac{4\pm 8\sqrt{2}}{8}
+\end{align}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Now that we have simplified the square root, we see that all 3 numbers outside have a 4 in common that we can divide out.
+<ul>
+<li><img class="equation_image" title="\begin{align}
+x=&amp; \frac{4\pm 8\sqrt{2}}{8} \\
+x=&amp; \frac{1\pm 2\sqrt{2}}{2}
+\end{align}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Balign%257D%250Ax%253D%2526%2520%255Cfrac%257B4%255Cpm%25208%255Csqrt%257B2%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B1%255Cpm%25202%255Csqrt%257B2%257D%257D%257B2%257D%250A%255Cend%257Balign%257D?scale=1" alt="LaTeX: \begin{align}
+x=&amp; \frac{4\pm 8\sqrt{2}}{8} \\
+x=&amp; \frac{1\pm 2\sqrt{2}}{2}
+\end{align}" data-equation-content="\begin{align}
+x=&amp; \frac{4\pm 8\sqrt{2}}{8} \\
+x=&amp; \frac{1\pm 2\sqrt{2}}{2}
+\end{align}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="\Large \{\frac{1-2\sqrt{2}}{2},\; \frac{1+2\sqrt{2}}{2}\}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255C%257B%255Cfrac%257B1-2%255Csqrt%257B2%257D%257D%257B2%257D%252C%255C%253B%2520%255Cfrac%257B1%252B2%255Csqrt%257B2%257D%257D%257B2%257D%255C%257D?scale=1" alt="LaTeX: \Large \{\frac{1-2\sqrt{2}}{2},\; \frac{1+2\sqrt{2}}{2}\}" data-equation-content="\Large \{\frac{1-2\sqrt{2}}{2},\; \frac{1+2\sqrt{2}}{2}\}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="200" data-end="601"><span style="color: #e67e23;"><br><br>Example 5</span></h4>
+<p>Solve the quadratic equation.</p>
+<p>\(5x^2+3x+9=0\)</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Identify the values of \(a\), \(b\), and \(c\).
+<ul>
+<li>\(a=5\), \(b=3\), and \(c=9\)</li>
+</ul>
+</li>
+<li>Substitute the values into the quadratic formula.
+<ul>
+<li><img class="equation_image" title="\Large x=\frac{-(3)\pm \sqrt{(3)^2-4(5)(9)}}{2(5)}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520x%253D%255Cfrac%257B-(3)%255Cpm%2520%255Csqrt%257B(3)%255E2-4(5)(9)%257D%257D%257B2(5)%257D?scale=1" alt="LaTeX: \Large x=\frac{-(3)\pm \sqrt{(3)^2-4(5)(9)}}{2(5)}" data-equation-content="\Large x=\frac{-(3)\pm \sqrt{(3)^2-4(5)(9)}}{2(5)}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>You can simplify the -(3) out front to -3 and the 2(5) on bottom to 10. Then work inside the square root to perform operations and simplify the radical.
+<ul>
+<li><img class="equation_image" title="\begin{align}
+x=&amp;\frac{-(3)\pm \sqrt{(3)^2-4(5)(9)}}{2(5)} \\
+x=&amp;\frac{-3\pm \sqrt{9-180}}{10} \\
+x=&amp;\frac{-3\pm \sqrt{-171}}{10} \\
+x=&amp; \frac{-3\pm \sqrt{-1\cdot 9\cdot 19}}{10} \\
+x=&amp; \frac{-3\pm 3i\sqrt{19}}{10}
+\end{align}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Balign%257D%250Ax%253D%2526%255Cfrac%257B-(3)%255Cpm%2520%255Csqrt%257B(3)%255E2-4(5)(9)%257D%257D%257B2(5)%257D%2520%255C%255C%250Ax%253D%2526%255Cfrac%257B-3%255Cpm%2520%255Csqrt%257B9-180%257D%257D%257B10%257D%2520%255C%255C%250Ax%253D%2526%255Cfrac%257B-3%255Cpm%2520%255Csqrt%257B-171%257D%257D%257B10%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B-3%255Cpm%2520%255Csqrt%257B-1%255Ccdot%25209%255Ccdot%252019%257D%257D%257B10%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B-3%255Cpm%25203i%255Csqrt%257B19%257D%257D%257B10%257D%250A%255Cend%257Balign%257D?scale=1" alt="LaTeX: \begin{align}
+x=&amp;\frac{-(3)\pm \sqrt{(3)^2-4(5)(9)}}{2(5)} \\
+x=&amp;\frac{-3\pm \sqrt{9-180}}{10} \\
+x=&amp;\frac{-3\pm \sqrt{-171}}{10} \\
+x=&amp; \frac{-3\pm \sqrt{-1\cdot 9\cdot 19}}{10} \\
+x=&amp; \frac{-3\pm 3i\sqrt{19}}{10}
+\end{align}" data-equation-content="\begin{align}
+x=&amp;\frac{-(3)\pm \sqrt{(3)^2-4(5)(9)}}{2(5)} \\
+x=&amp;\frac{-3\pm \sqrt{9-180}}{10} \\
+x=&amp;\frac{-3\pm \sqrt{-171}}{10} \\
+x=&amp; \frac{-3\pm \sqrt{-1\cdot 9\cdot 19}}{10} \\
+x=&amp; \frac{-3\pm 3i\sqrt{19}}{10}
+\end{align}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Now that we have simplified the square root, we see that all three numbers outside have nothing in common that we can divide out. So, our expression is in its simplest form.</li>
+</ul>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="\Large \{\frac{-3-3i\sqrt{19}}{10},\; \frac{-3+3i\sqrt{19}}{10}\}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255C%257B%255Cfrac%257B-3-3i%255Csqrt%257B19%257D%257D%257B10%257D%252C%255C%253B%2520%255Cfrac%257B-3%252B3i%255Csqrt%257B19%257D%257D%257B10%257D%255C%257D?scale=1" alt="LaTeX: \Large \{\frac{-3-3i\sqrt{19}}{10},\; \frac{-3+3i\sqrt{19}}{10}\}" data-equation-content="\Large \{\frac{-3-3i\sqrt{19}}{10},\; \frac{-3+3i\sqrt{19}}{10}\}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="200" data-end="601"><span style="color: #e67e23;"><br><br>Example 6</span></h4>
+<p>Solve the quadratic equation.</p>
+<p>\(x^2-6x+7=0\)</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Identify the values of \(a\), \(b\), and \(c\).
+<ul>
+<li>\(a=1\), \(b=-6\), and \(c=7\)</li>
+</ul>
+</li>
+<li>Substitute the values into the quadratic formula.
+<ul>
+<li><img class="equation_image" title="\Large x=\frac{-(-6)\pm \sqrt{(-6)^2-4(1)(7)}}{2(1)}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520x%253D%255Cfrac%257B-(-6)%255Cpm%2520%255Csqrt%257B(-6)%255E2-4(1)(7)%257D%257D%257B2(1)%257D?scale=1" alt="LaTeX: \Large x=\frac{-(-6)\pm \sqrt{(-6)^2-4(1)(7)}}{2(1)}" data-equation-content="\Large x=\frac{-(-6)\pm \sqrt{(-6)^2-4(1)(7)}}{2(1)}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>You can simplify the -(-6) out front to 6 and the 2(1) on bottom to 2. Then work inside the square root to perform operations and simplify the radical.
+<ul>
+<li><img class="equation_image" title="\begin{align}
+x=&amp;\frac{-(-6)\pm \sqrt{(-6)^2-4(1)(7)}}{2(1)} \\
+x=&amp;\frac{6\pm \sqrt{36-28}}{2} \\
+x=&amp;\frac{6\pm \sqrt{8}}{2} \\
+x=&amp; \frac{6\pm \sqrt{2\cdot 4}}{2} \\
+x=&amp; \frac{6\pm 2\sqrt{2}}{2}
+\end{align}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Balign%257D%250Ax%253D%2526%255Cfrac%257B-(-6)%255Cpm%2520%255Csqrt%257B(-6)%255E2-4(1)(7)%257D%257D%257B2(1)%257D%2520%255C%255C%250Ax%253D%2526%255Cfrac%257B6%255Cpm%2520%255Csqrt%257B36-28%257D%257D%257B2%257D%2520%255C%255C%250Ax%253D%2526%255Cfrac%257B6%255Cpm%2520%255Csqrt%257B8%257D%257D%257B2%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B6%255Cpm%2520%255Csqrt%257B2%255Ccdot%25204%257D%257D%257B2%257D%2520%255C%255C%250Ax%253D%2526%2520%255Cfrac%257B6%255Cpm%25202%255Csqrt%257B2%257D%257D%257B2%257D%250A%255Cend%257Balign%257D?scale=1" alt="LaTeX: \begin{align}
+x=&amp;\frac{-(-6)\pm \sqrt{(-6)^2-4(1)(7)}}{2(1)} \\
+x=&amp;\frac{6\pm \sqrt{36-28}}{2} \\
+x=&amp;\frac{6\pm \sqrt{8}}{2} \\
+x=&amp; \frac{6\pm \sqrt{2\cdot 4}}{2} \\
+x=&amp; \frac{6\pm 2\sqrt{2}}{2}
+\end{align}" data-equation-content="\begin{align}
+x=&amp;\frac{-(-6)\pm \sqrt{(-6)^2-4(1)(7)}}{2(1)} \\
+x=&amp;\frac{6\pm \sqrt{36-28}}{2} \\
+x=&amp;\frac{6\pm \sqrt{8}}{2} \\
+x=&amp; \frac{6\pm \sqrt{2\cdot 4}}{2} \\
+x=&amp; \frac{6\pm 2\sqrt{2}}{2}
+\end{align}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Now that we have simplified the square root, we see that all 3 numbers outside have a 2 in common that we can divide out.
+<ul>
+<li><img class="equation_image" title="\begin{align}
+x=&amp; \frac{6\pm 2\sqrt{2}}{2} \\
+x=&amp; 3\pm \sqrt{2}
+\end{align}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Balign%257D%250Ax%253D%2526%2520%255Cfrac%257B6%255Cpm%25202%255Csqrt%257B2%257D%257D%257B2%257D%2520%255C%255C%250Ax%253D%2526%25203%255Cpm%2520%255Csqrt%257B2%257D%250A%255Cend%257Balign%257D?scale=1" alt="LaTeX: \begin{align}
+x=&amp; \frac{6\pm 2\sqrt{2}}{2} \\
+x=&amp; 3\pm \sqrt{2}
+\end{align}" data-equation-content="\begin{align}
+x=&amp; \frac{6\pm 2\sqrt{2}}{2} \\
+x=&amp; 3\pm \sqrt{2}
+\end{align}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="\{3-\sqrt{2},\; 3+\sqrt{2}\}" src="https://optimadomi.instructure.com/equation_images/%255C%257B3-%255Csqrt%257B2%257D%252C%255C%253B%25203%252B%255Csqrt%257B2%257D%255C%257D?scale=1" alt="LaTeX: \{3-\sqrt{2},\; 3+\sqrt{2}\}" data-equation-content="\{3-\sqrt{2},\; 3+\sqrt{2}\}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="4034" data-end="4051"><strong data-start="4037" data-end="4051"><br><br>Conclusion</strong></h4>
+<p data-start="4053" data-end="4445">In this lesson, you learned how to use the quadratic formula to solve any quadratic equation, even when factoring is not possible. You also learned how the discriminant helps you quickly determine whether a quadratic equation has two real solutions, one real solution, or two imaginary solutions. Mastering these tools gives you a reliable method for solving all types of quadratic equations.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1491" data-end="1600">1. How can we recognize and write quadratic equations to represent real-world situations or mathematical models?</p>
+<p data-start="1491" data-end="1600"><span style="font-size: 1rem;">2. How do we factor quadratic equations when they do not include a constant term?</span></p>
+<p data-start="1491" data-end="1600"><span style="font-size: 1rem;">3. How does factoring help us solve quadratic equations?</span></p>
+<p data-start="1491" data-end="1600"><span style="font-size: 1rem;">4. How do perfect square trinomials, completing the square, and the square root property help us solve quadratic equations?</span></p>
+<p data-start="1491" data-end="1600"><span style="font-size: 1rem;">5. When do quadratic equations result in complex solutions?</span></p>
+<p data-start="1491" data-end="1600"><span style="font-size: 1rem;">6. What is the quadratic formula and how can it be used to solve any quadratic equation?</span></p>
+<p data-start="1491" data-end="1600"><span style="font-size: 1rem;">7. How does the discriminant help us determine the number and type of solutions before solving?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.04c &middot; The Quadratic Formula</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

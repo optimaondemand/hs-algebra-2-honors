@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.03 Complex Numbers</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Square Roots &amp; Complex Numbers</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Square Roots &amp; Complex Numbers</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Complex Numbers</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="0" data-end="10">a + bi</strong>: The standard form of a complex number, where <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> is the real part and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> is the imaginary part, written with the imaginary unit <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="148" data-end="166">Complex Number</strong>: A number written in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, where <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> are real numbers and <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> is the imaginary unit.</p>
+<p><strong data-start="275" data-end="288">Conjugate</strong>: The conjugate of a complex number <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy"> is <img class="equation_image" title="a-bi" src="https://optimadomi.instructure.com/equation_images/a-bi?scale=1" alt="LaTeX: a-bi" data-equation-content="a-bi" data-ignore-a11y-check="" loading="lazy">; it has the same real part but the opposite imaginary part.</p>
+<p><strong data-start="407" data-end="427">Imaginary Number</strong>: A number that involves the square root of a negative number and is written using the imaginary unit <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="536" data-end="541">i</strong>: The imaginary unit defined as <img class="equation_image" title="\sqrt{-1}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-1%257D?scale=1" alt="LaTeX: \sqrt{-1}" data-equation-content="\sqrt{-1}" data-ignore-a11y-check="" loading="lazy">, which allows us to work with square roots of negative numbers.</p>
+<p><strong data-start="645" data-end="651">i²</strong>: Equals -1; this property of the imaginary unit is used to simplify expressions involving complex numbers.</p>
+<p><strong data-start="761" data-end="779">Imaginary Part</strong>: The term <img class="equation_image" title="bi" src="https://optimadomi.instructure.com/equation_images/bi?scale=1" alt="LaTeX: bi" data-equation-content="bi" data-ignore-a11y-check="" loading="lazy"> in a complex number <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">; it includes the imaginary unit <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="863" data-end="878">Real Number</strong>: Any number that does not involve the square root of a negative number; can be found on the number line.</p>
+<p><strong data-start="986" data-end="999">Real Part</strong>: The <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> in a complex number <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">; it is the number not multiplied by <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1081" data-end="1117">Square Root of a Negative Number</strong>: An expression like <img class="equation_image" title="\sqrt{-b}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-b%257D?scale=1" alt="LaTeX: \sqrt{-b}" data-equation-content="\sqrt{-b}" data-ignore-a11y-check="" loading="lazy">, which is not a real number but can be rewritten as <img class="equation_image" title="i\sqrt{b}" src="https://optimadomi.instructure.com/equation_images/i%255Csqrt%257Bb%257D?scale=1" alt="LaTeX: i\sqrt{b}" data-equation-content="i\sqrt{b}" data-ignore-a11y-check="" loading="lazy"> using the imaginary unit.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore complex numbers—what they are, how they are written, and how to understand their parts. You may already be familiar with real numbers, like 2, -5, or 4.75. But what about numbers that include the square root of a negative number? These are called <strong data-start="1559" data-end="1580">imaginary numbers</strong>, and when you combine real and imaginary numbers, you get a <strong data-start="1641" data-end="1659">complex number</strong>. This lesson will walk you through the definition of a complex number, help you identify its real and imaginary parts, and show you how to convert and write expressions in complex form. You'll also learn about something called a <strong data-start="1889" data-end="1902">conjugate</strong>, which is an important part of working with complex numbers in later lessons.</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>What is a Complex Number and What Are Its Parts?</strong></h4>
+<p>A&nbsp;<strong>complex number </strong>is any number written in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, where;</p>
+<ul>
+<li><img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"> is the real part</li>
+<li><img class="equation_image" title="bi" src="https://optimadomi.instructure.com/equation_images/bi?scale=1" alt="LaTeX: bi" data-equation-content="bi" data-ignore-a11y-check="" loading="lazy"> is the imaginary part</li>
+</ul>
+<p>Here are a few examples:</p>
+<ul>
+<li><img class="equation_image" title="3+2i" src="https://optimadomi.instructure.com/equation_images/3%252B2i?scale=1" alt="LaTeX: 3+2i" data-equation-content="3+2i" data-ignore-a11y-check="" loading="lazy"> where <img class="equation_image" title="3" src="https://optimadomi.instructure.com/equation_images/3?scale=1" alt="LaTeX: 3" data-equation-content="3" data-ignore-a11y-check="" loading="lazy"> is the real part and <img class="equation_image" title="2i" src="https://optimadomi.instructure.com/equation_images/2i?scale=1" alt="LaTeX: 2i" data-equation-content="2i" data-ignore-a11y-check="" loading="lazy"> is the imaginary part</li>
+<li><img class="equation_image" title="-5+i\rightarrow" src="https://optimadomi.instructure.com/equation_images/-5%252Bi%255Crightarrow?scale=1" alt="LaTeX: -5+i\rightarrow" data-equation-content="-5+i\rightarrow" data-ignore-a11y-check="" loading="lazy"> Real: <img class="equation_image" title="-5" src="https://optimadomi.instructure.com/equation_images/-5?scale=1" alt="LaTeX: -5" data-equation-content="-5" data-ignore-a11y-check="" loading="lazy">, Imaginary: <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="0-6i\rightarrow" src="https://optimadomi.instructure.com/equation_images/0-6i%255Crightarrow?scale=1" alt="LaTeX: 0-6i\rightarrow" data-equation-content="0-6i\rightarrow" data-ignore-a11y-check="" loading="lazy"> Real: <img class="equation_image" title="0" src="https://optimadomi.instructure.com/equation_images/0?scale=1" alt="LaTeX: 0" data-equation-content="0" data-ignore-a11y-check="" loading="lazy">, Imaginary: <img class="equation_image" title="-6i" src="https://optimadomi.instructure.com/equation_images/-6i?scale=1" alt="LaTeX: -6i" data-equation-content="-6i" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>Identify the real and imaginary parts of <img class="equation_image" title="4+5i" src="https://optimadomi.instructure.com/equation_images/4%252B5i?scale=1" alt="LaTeX: 4+5i" data-equation-content="4+5i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>The real part is the term without the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit.</li>
+<li>Real Part = <img class="equation_image" title="4" src="https://optimadomi.instructure.com/equation_images/4?scale=1" alt="LaTeX: 4" data-equation-content="4" data-ignore-a11y-check="" loading="lazy"></li>
+<li>The imaginary part is the term with the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit. If it is being added, then the term is positive. If it is being subtracted, the term is negative.</li>
+<li>Imaginary Part = <img class="equation_image" title="5i" src="https://optimadomi.instructure.com/equation_images/5i?scale=1" alt="LaTeX: 5i" data-equation-content="5i" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Identify the real and imaginary parts of <img class="equation_image" title="-3-2i" src="https://optimadomi.instructure.com/equation_images/-3-2i?scale=1" alt="LaTeX: -3-2i" data-equation-content="-3-2i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>The real part is the term without the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit.</li>
+<li>Real Part = <img class="equation_image" title="-3" src="https://optimadomi.instructure.com/equation_images/-3?scale=1" alt="LaTeX: -3" data-equation-content="-3" data-ignore-a11y-check="" loading="lazy"></li>
+<li>The imaginary part is the term with the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit. If it is being added, then the term is positive. If it is being subtracted, the term is negative.</li>
+<li>Imaginary Part = <img class="equation_image" title="-2i" src="https://optimadomi.instructure.com/equation_images/-2i?scale=1" alt="LaTeX: -2i" data-equation-content="-2i" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>&nbsp;</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>How to Convert Expressions Into Complex Numbers</strong></h4>
+<p>Sometimes, you'll see an expression like <img class="equation_image" title="a+\sqrt{-b}" src="https://optimadomi.instructure.com/equation_images/a%252B%255Csqrt%257B-b%257D?scale=1" alt="LaTeX: a+\sqrt{-b}" data-equation-content="a+\sqrt{-b}" data-ignore-a11y-check="" loading="lazy">. You can't simplify <img class="equation_image" title="\sqrt{-b}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-b%257D?scale=1" alt="LaTeX: \sqrt{-b}" data-equation-content="\sqrt{-b}" data-ignore-a11y-check="" loading="lazy"> using real numbers, but you CAN rewrite it using <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy">.</p>
+<ol style="list-style-type: decimal;">
+<li>Write <img class="equation_image" title="\sqrt{-b}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-b%257D?scale=1" alt="LaTeX: \sqrt{-b}" data-equation-content="\sqrt{-b}" data-ignore-a11y-check="" loading="lazy"> as <img class="equation_image" title="i\sqrt{b}" src="https://optimadomi.instructure.com/equation_images/i%255Csqrt%257Bb%257D?scale=1" alt="LaTeX: i\sqrt{b}" data-equation-content="i\sqrt{b}" data-ignore-a11y-check="" loading="lazy">.
+<ul style="list-style-type: circle;">
+<li>If <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> is a perfect square find the square root to write it as a real number with the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit.</li>
+<li>If <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> is not a perfect square look to see if it can be simplified.</li>
+</ul>
+</li>
+<li>Then write the full expression in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">.</li>
+</ol>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>Convert the expression <img class="equation_image" title="3+\sqrt{-16}" src="https://optimadomi.instructure.com/equation_images/3%252B%255Csqrt%257B-16%257D?scale=1" alt="LaTeX: 3+\sqrt{-16}" data-equation-content="3+\sqrt{-16}" data-ignore-a11y-check="" loading="lazy"> to a complex number.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Step 1: Rewrite <img class="equation_image" title="\sqrt{-16}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-16%257D?scale=1" alt="LaTeX: \sqrt{-16}" data-equation-content="\sqrt{-16}" data-ignore-a11y-check="" loading="lazy"> with the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit.
+<ul>
+<li>Since 16 is a perfect square that equals 4, we can write it as <img class="equation_image" title="4i" src="https://optimadomi.instructure.com/equation_images/4i?scale=1" alt="LaTeX: 4i" data-equation-content="4i" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+</li>
+<li>Step 2: Combine the imaginary part with the real part to write in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">:
+<ul>
+<li><img class="equation_image" title="3+4i" src="https://optimadomi.instructure.com/equation_images/3%252B4i?scale=1" alt="LaTeX: 3+4i" data-equation-content="3+4i" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+</li>
+</ul>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Convert the expression <img class="equation_image" title="-2-\sqrt{-5}" src="https://optimadomi.instructure.com/equation_images/-2-%255Csqrt%257B-5%257D?scale=1" alt="LaTeX: -2-\sqrt{-5}" data-equation-content="-2-\sqrt{-5}" data-ignore-a11y-check="" loading="lazy"> to a complex number.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Step 1: Rewrite <img class="equation_image" title="\sqrt{-5}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-5%257D?scale=1" alt="LaTeX: \sqrt{-5}" data-equation-content="\sqrt{-5}" data-ignore-a11y-check="" loading="lazy"> with the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit.
+<ul>
+<li>Since 5 is not a perfect square and cannot be simplified, we can write it as <img class="equation_image" title="i\sqrt{5}" src="https://optimadomi.instructure.com/equation_images/i%255Csqrt%257B5%257D?scale=1" alt="LaTeX: i\sqrt{5}" data-equation-content="i\sqrt{5}" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+</li>
+<li>Step 2: Combine the imaginary part with the real part to write in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">:
+<ul>
+<li>Note that we need to keep the subtraction in the middle.</li>
+<li>Also, be sure when using an equation tool that the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> is NOT under the root. It is outside of the root. Writing it in the form <img class="equation_image" title="i\sqrt{5}" src="https://optimadomi.instructure.com/equation_images/i%255Csqrt%257B5%257D?scale=1" alt="LaTeX: i\sqrt{5}" data-equation-content="i\sqrt{5}" data-ignore-a11y-check="" loading="lazy"> might be helpful to ensure it is written properly.</li>
+<li><img class="equation_image" title="-2-\sqrt{5}i" src="https://optimadomi.instructure.com/equation_images/-2-%255Csqrt%257B5%257Di?scale=1" alt="LaTeX: -2-\sqrt{5}i" data-equation-content="-2-\sqrt{5}i" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<h4><span style="color: #e67e23;"><br><br>Example 3</span></h4>
+<p>Convert the expression <img class="equation_image" title="7-\sqrt{-18}" src="https://optimadomi.instructure.com/equation_images/7-%255Csqrt%257B-18%257D?scale=1" alt="LaTeX: 7-\sqrt{-18}" data-equation-content="7-\sqrt{-18}" data-ignore-a11y-check="" loading="lazy"> to a complex number.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Step 1: Rewrite <img class="equation_image" title="\sqrt{-18}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-18%257D?scale=1" alt="LaTeX: \sqrt{-18}" data-equation-content="\sqrt{-18}" data-ignore-a11y-check="" loading="lazy"> with the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> unit.
+<ul>
+<li>Since 18 is not a perfect square but it does have a perfect square in its factors.</li>
+<li><img class="equation_image" title="18=2\cdot 9" src="https://optimadomi.instructure.com/equation_images/18%253D2%255Ccdot%25209?scale=1" alt="LaTeX: 18=2\cdot 9" data-equation-content="18=2\cdot 9" data-ignore-a11y-check="" loading="lazy"></li>
+<li>So, we can write it as <img class="equation_image" title="3i\sqrt{2}" src="https://optimadomi.instructure.com/equation_images/3i%255Csqrt%257B2%257D?scale=1" alt="LaTeX: 3i\sqrt{2}" data-equation-content="3i\sqrt{2}" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+</li>
+<li>Step 2: Combine the imaginary part with the real part to write in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">:
+<ul>
+<li>Note that we need to keep the subtraction in the middle.</li>
+<li>Also, be sure when using an equation tool that the <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> is NOT under the root. It is outside of the root.</li>
+<li><img class="equation_image" title="7-3i\sqrt{2}" src="https://optimadomi.instructure.com/equation_images/7-3i%255Csqrt%257B2%257D?scale=1" alt="LaTeX: 7-3i\sqrt{2}" data-equation-content="7-3i\sqrt{2}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p>&nbsp;</p>
+<div style="border-left: 6px solid #2196F3; border-radius: 8px; padding: 18px; background-color: #e3f2fd;">
+<h4 style="color: #1565c0;"><strong>What is a Conjugate and How Do You Write It?</strong></h4>
+<p>A&nbsp;<strong>conjugate</strong> of a complex number is another complex number with the same real part but the opposite imaginary part. When multiplied with the original complex number, it will eliminate the imaginary part.</p>
+<p>If you have <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">, the conjugate is <img class="equation_image" title="a-bi" src="https://optimadomi.instructure.com/equation_images/a-bi?scale=1" alt="LaTeX: a-bi" data-equation-content="a-bi" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>If you have <img class="equation_image" title="a-bi" src="https://optimadomi.instructure.com/equation_images/a-bi?scale=1" alt="LaTeX: a-bi" data-equation-content="a-bi" data-ignore-a11y-check="" loading="lazy">, the conjugate is <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Conjugates are especially useful when dividing complex numbers (which you'll learn later), but for now, focus on recognizing and writing them.</p>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>Find the conjugate of <img class="equation_image" title="5+2i" src="https://optimadomi.instructure.com/equation_images/5%252B2i?scale=1" alt="LaTeX: 5+2i" data-equation-content="5+2i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>We keep the real part the same and take the opposite of the imaginary part.</li>
+<li>Since the imaginary part is <img class="equation_image" title="+2i" src="https://optimadomi.instructure.com/equation_images/%252B2i?scale=1" alt="LaTeX: +2i" data-equation-content="+2i" data-ignore-a11y-check="" loading="lazy">, we will use <img class="equation_image" title="-2i" src="https://optimadomi.instructure.com/equation_images/-2i?scale=1" alt="LaTeX: -2i" data-equation-content="-2i" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>The conjugate is <img class="equation_image" title="5-2i" src="https://optimadomi.instructure.com/equation_images/5-2i?scale=1" alt="LaTeX: 5-2i" data-equation-content="5-2i" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Find the conjugate of <img class="equation_image" title="-3-\sqrt{7}i" src="https://optimadomi.instructure.com/equation_images/-3-%255Csqrt%257B7%257Di?scale=1" alt="LaTeX: -3-\sqrt{7}i" data-equation-content="-3-\sqrt{7}i" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>We keep the real part the same and take the opposite of the imaginary part.</li>
+<li>Since the imaginary part is <img class="equation_image" title="-\sqrt{7}i" src="https://optimadomi.instructure.com/equation_images/-%255Csqrt%257B7%257Di?scale=1" alt="LaTeX: -\sqrt{7}i" data-equation-content="-\sqrt{7}i" data-ignore-a11y-check="" loading="lazy">, we will use <img class="equation_image" title="+\sqrt{7}i" src="https://optimadomi.instructure.com/equation_images/%252B%255Csqrt%257B7%257Di?scale=1" alt="LaTeX: +\sqrt{7}i" data-equation-content="+\sqrt{7}i" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>The conjugate is <img class="equation_image" title="-3+\sqrt{7}i" src="https://optimadomi.instructure.com/equation_images/-3%252B%255Csqrt%257B7%257Di?scale=1" alt="LaTeX: -3+\sqrt{7}i" data-equation-content="-3+\sqrt{7}i" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+<h4><strong data-start="3944" data-end="3958"><br><br>Conclusion</strong></h4>
+<p>In this lesson, you learned that complex numbers combine both real and imaginary parts and are written in the form <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy">. You learned how to identify the real and imaginary parts of a complex number, how to convert expressions like <img class="equation_image" title="a+\sqrt{-b}" src="https://optimadomi.instructure.com/equation_images/a%252B%255Csqrt%257B-b%257D?scale=1" alt="LaTeX: a+\sqrt{-b}" data-equation-content="a+\sqrt{-b}" data-ignore-a11y-check="" loading="lazy"> into complex number form, and how to write the conjugate of a complex number. These skills lay the foundation for performing operations with complex numbers, which you will explore in your next lesson. Remember: any time you see a square root of a negative number, you can rewrite it using <em data-start="4498" data-end="4501">i</em> to bring it into the world of complex numbers.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p class="" data-start="1097" data-end="1168">1. What is the standard form of a complex number, and why is it important?</p>
+<p class="" data-start="1097" data-end="1168"><span style="font-size: 1rem;">2. How can we distinguish between the real and imaginary parts of a complex number?</span></p>
+<p class="" data-start="1097" data-end="1168"><span style="font-size: 1rem;">3. How do we express the square root of a negative number as a complex number?</span></p>
+<p class="" data-start="1097" data-end="1168"><span style="font-size: 1rem;">4. What is the conjugate of a complex number, and what does it look like?</span></p>
+<p class="" data-start="1097" data-end="1168"><span style="font-size: 1rem;">5. In what ways does a complex number extend our understanding of the number system?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.03 &middot; Complex Numbers</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.02 Solving Quadratic Functions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Quadratic Functions and Inequalities in Two Variables</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Quadratic Functions and Inequalities in Two Variables</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Quadratic Functions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="333" data-end="353">Axis of Symmetry</strong>: A vertical line that divides a parabola into two symmetrical halves and passes through the vertex.</p>
+<p><strong data-start="456" data-end="466">Domain</strong>: The set of all possible input values (x-values) for a function.</p>
+<p><strong data-start="534" data-end="565">Graph of Quadratic Function</strong>: A U-shaped curve called a parabola that represents the solutions to a quadratic equation.</p>
+<p><strong data-start="659" data-end="670">Maximum</strong>: The highest point on the graph of a downward-opening parabola, located at the vertex.</p>
+<p><strong data-start="760" data-end="771">Minimum</strong>: The lowest point on the graph of an upward-opening parabola, located at the vertex.</p>
+<p><strong data-start="859" data-end="871">Parabola</strong>: The U-shaped graph of a quadratic function.</p>
+<p><strong data-start="919" data-end="941">Quadratic Function</strong>: A function written in the form <img class="equation_image" title="f(x)=ax^2+bx+c" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dax%255E2%252Bbx%252Bc?scale=1" alt="LaTeX: f(x)=ax^2+bx+c" data-equation-content="f(x)=ax^2+bx+c" data-ignore-a11y-check="" loading="lazy">, where <img class="equation_image" title="a\neq0" src="https://optimadomi.instructure.com/equation_images/a%255Cneq0?scale=1" alt="LaTeX: a\neq0" data-equation-content="a\neq0" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1026" data-end="1035">Range</strong>: The set of all possible output values (y-values) of a function.</p>
+<p><strong data-start="1103" data-end="1125">Real-World Context</strong>: A situation or problem based on real-life scenarios modeled using a mathematical function.</p>
+<p><strong data-start="1220" data-end="1237">Standard Form</strong>: A quadratic function written as <img class="equation_image" title="f(x)=ax^2+bx+c" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dax%255E2%252Bbx%252Bc?scale=1" alt="LaTeX: f(x)=ax^2+bx+c" data-equation-content="f(x)=ax^2+bx+c" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1301" data-end="1311">Vertex</strong>: The turning point of a parabola; it represents the maximum or minimum of the function.</p>
+<p><strong data-start="1402" data-end="1426">X-intercepts (Zeros)</strong>: The values of <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> where the graph crosses the x-axis; the solutions to <img class="equation_image" title="f(x)=0" src="https://optimadomi.instructure.com/equation_images/f(x)%253D0?scale=1" alt="LaTeX: f(x)=0" data-equation-content="f(x)=0" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1521" data-end="1537">Y-intercepts</strong>: The point where the graph crosses the y-axis; found by evaluating <img class="equation_image" title="f(0)" src="https://optimadomi.instructure.com/equation_images/f(0)?scale=1" alt="LaTeX: f(0)" data-equation-content="f(0)" data-ignore-a11y-check="" loading="lazy">.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how quadratic functions can be used to solve real-world problems. Many real-life scenarios—such as the motion of an object, area optimization, or financial models—can be represented with quadratic functions. We will focus on solving these functions to find minimum or maximum values, determine when something starts and ends (zeros), and evaluate specific points that are not zeros or vertices.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Solving for a Minimum or Maximum Using the Vertex</strong></h4>
+<p data-start="2217" data-end="2476">When a real-world problem asks you to find the <strong data-start="2264" data-end="2275">highest</strong> or <strong data-start="2279" data-end="2289">lowest</strong> value of a situation, you are looking for the <strong data-start="2336" data-end="2346">vertex</strong> of a quadratic function. The vertex represents either a maximum (when the parabola opens down) or a minimum (when it opens up).</p>
+<h4 data-start="2478" data-end="2493"><strong data-start="2483" data-end="2493">Steps:</strong></h4>
+<ol data-start="2494" data-end="2773">
+<li data-start="2494" data-end="2551">
+<p data-start="2497" data-end="2551">Identify the standard form: <img class="equation_image" title="f(x)=ax^2+bx+c" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dax%255E2%252Bbx%252Bc?scale=1" alt="LaTeX: f(x)=ax^2+bx+c" data-equation-content="f(x)=ax^2+bx+c" data-ignore-a11y-check="" loading="lazy"></p>
+</li>
+<li data-start="2552" data-end="2629">
+<p data-start="2555" data-end="2629">Use the formula <img class="equation_image" title="x=\frac{-b}{2a}" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-b%257D%257B2a%257D?scale=1" alt="LaTeX: x=\frac{-b}{2a}" data-equation-content="x=\frac{-b}{2a}" data-ignore-a11y-check="" loading="lazy">&nbsp;to find the x-value of the vertex.</p>
+</li>
+<li data-start="2630" data-end="2718">
+<p data-start="2633" data-end="2718">Substitute this x-value into the original function to find the corresponding y-value.</p>
+</li>
+<li data-start="2719" data-end="2773">
+<p data-start="2722" data-end="2773">Interpret the vertex in the context of the problem.</p>
+</li>
+</ol>
+<h4><strong><br>Example</strong></h4>
+<p>A toy rocket is launched, and its height in feet after <img class="equation_image" title="t" src="https://optimadomi.instructure.com/equation_images/t?scale=1" alt="LaTeX: t" data-equation-content="t" data-ignore-a11y-check="" loading="lazy"> seconds is modeled by the function.</p>
+<p><img class="equation_image" title="h(t)=-16t^2+64t+10" src="https://optimadomi.instructure.com/equation_images/h(t)%253D-16t%255E2%252B64t%252B10?scale=1" alt="LaTeX: h(t)=-16t^2+64t+10" data-equation-content="h(t)=-16t^2+64t+10" data-ignore-a11y-check="" loading="lazy"></p>
+<p>How high does the rocket go, and how long does it take to reach that height?</p>
+<p><strong><span style="color: #e03e2d;">Solution:</span></strong></p>
+<p><span style="color: #169179;"><strong>Step 1:</strong></span> Identify the coefficients: <img class="equation_image" title="a=-16,\; b=64" src="https://optimadomi.instructure.com/equation_images/a%253D-16%252C%255C%253B%2520b%253D64?scale=1" alt="LaTeX: a=-16,\; b=64" data-equation-content="a=-16,\; b=64" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 2:</strong></span> Find the vertex's x-value (in this problem, that is t for time in seconds): <img class="equation_image" title="\Large t=\frac{-64}{2(-16)}=\frac{-64}{-32}=2" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520t%253D%255Cfrac%257B-64%257D%257B2(-16)%257D%253D%255Cfrac%257B-64%257D%257B-32%257D%253D2?scale=1" alt="LaTeX: \Large t=\frac{-64}{2(-16)}=\frac{-64}{-32}=2" data-equation-content="\Large t=\frac{-64}{2(-16)}=\frac{-64}{-32}=2" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 3:</strong></span> Substitute <img class="equation_image" title="t=2" src="https://optimadomi.instructure.com/equation_images/t%253D2?scale=1" alt="LaTeX: t=2" data-equation-content="t=2" data-ignore-a11y-check="" loading="lazy"> into the function to find the maximum height.</p>
+<p><img class="equation_image" title="h(2)=-16(2)^2+64(2)+10 \\
+h(2)=-16(4)+64(2)+10 \\
+h(2)=-64+128+10 \\
+h(2)=74" src="https://optimadomi.instructure.com/equation_images/h(2)%253D-16(2)%255E2%252B64(2)%252B10%2520%255C%255C%250Ah(2)%253D-16(4)%252B64(2)%252B10%2520%255C%255C%250Ah(2)%253D-64%252B128%252B10%2520%255C%255C%250Ah(2)%253D74?scale=1" alt="LaTeX: h(2)=-16(2)^2+64(2)+10 \\
+h(2)=-16(4)+64(2)+10 \\
+h(2)=-64+128+10 \\
+h(2)=74" data-equation-content="h(2)=-16(2)^2+64(2)+10 \\
+h(2)=-16(4)+64(2)+10 \\
+h(2)=-64+128+10 \\
+h(2)=74" data-ignore-a11y-check="" loading="lazy"></p>
+<p><strong><span style="color: #169179;"><br>Step 4</span>:</strong> Interpret the values in the context of the problem.</p>
+<p><strong>Interpretation:</strong> The rocket reaches a maximum height of 74 feet after 2 seconds from launch.</p>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>A company models its profit with the equation <img class="equation_image" title="P(x)=-5x^2+60x-100" src="https://optimadomi.instructure.com/equation_images/P(x)%253D-5x%255E2%252B60x-100?scale=1" alt="LaTeX: P(x)=-5x^2+60x-100" data-equation-content="P(x)=-5x^2+60x-100" data-ignore-a11y-check="" loading="lazy">, where <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> is the number of units sold.</p>
+<p>What is the maximum profit, and how many units must be sold to reach it?</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<ul>
+<li>We begin by finding the x-value for the maximum using the formula <img class="equation_image" title="x=\frac{-b}{2a}" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-b%257D%257B2a%257D?scale=1" alt="LaTeX: x=\frac{-b}{2a}" data-equation-content="x=\frac{-b}{2a}" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Identify the coefficients <img class="equation_image" title="a=-5,\; b=60" src="https://optimadomi.instructure.com/equation_images/a%253D-5%252C%255C%253B%2520b%253D60?scale=1" alt="LaTeX: a=-5,\; b=60" data-equation-content="a=-5,\; b=60" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Find the value of x:</li>
+<li><img class="equation_image" title="x=\frac{-60}{2(-5)} \\
+x=\frac{-60}{-10} \\
+x=6" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-60%257D%257B2(-5)%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-60%257D%257B-10%257D%2520%255C%255C%250Ax%253D6?scale=1" alt="LaTeX: x=\frac{-60}{2(-5)} \\
+x=\frac{-60}{-10} \\
+x=6" data-equation-content="x=\frac{-60}{2(-5)} \\
+x=\frac{-60}{-10} \\
+x=6" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Substitute \(x=6\) into the function to find \(P(6)\).</li>
+<li><img class="equation_image" title="P(6)=-5(6)^2+60(6)-100 \\
+P(6)=-5(36)+60(6)-100 \\
+P(6)=-180+360-100 \\
+P(6)=80" src="https://optimadomi.instructure.com/equation_images/P(6)%253D-5(6)%255E2%252B60(6)-100%2520%255C%255C%250AP(6)%253D-5(36)%252B60(6)-100%2520%255C%255C%250AP(6)%253D-180%252B360-100%2520%255C%255C%250AP(6)%253D80?scale=1" alt="LaTeX: P(6)=-5(6)^2+60(6)-100 \\
+P(6)=-5(36)+60(6)-100 \\
+P(6)=-180+360-100 \\
+P(6)=80" data-equation-content="P(6)=-5(6)^2+60(6)-100 \\
+P(6)=-5(36)+60(6)-100 \\
+P(6)=-180+360-100 \\
+P(6)=80" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><span style="color: #e03e2d;"><strong>Interpretation:</strong></span> The company needs to sell 6 units to make a maximum profit of 80.</p>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Solving for Zeros in Real-World Quadratic Functions</strong></h4>
+<p>When a real-world problem asks <strong data-start="3669" data-end="3703">when something starts and ends</strong>—like when a ball hits the ground—it’s asking you to solve for the <strong data-start="3770" data-end="3779">zeros</strong> of the function, where <img class="equation_image" title="f(x)=0" src="https://optimadomi.instructure.com/equation_images/f(x)%253D0?scale=1" alt="LaTeX: f(x)=0" data-equation-content="f(x)=0" data-ignore-a11y-check="" loading="lazy">.</p>
+<h4 data-start="3821" data-end="3836"><strong data-start="3826" data-end="3836">Steps:</strong></h4>
+<ol data-start="3837" data-end="4027">
+<li data-start="3837" data-end="3878">
+<p data-start="3840" data-end="3878">Set the quadratic equation equal to 0.</p>
+</li>
+<li data-start="3879" data-end="3953">
+<p data-start="3882" data-end="3953">Solve using factoring, completing the square, or the quadratic formula.</p>
+</li>
+<li data-start="3954" data-end="4027">
+<p data-start="3957" data-end="4027">Interpret the x-values as start and end points (time, distance, etc.).</p>
+</li>
+</ol>
+<h4><strong><br>Example</strong></h4>
+<p>A ball is launched from the ground, and its height in meters after <img class="equation_image" title="t" src="https://optimadomi.instructure.com/equation_images/t?scale=1" alt="LaTeX: t" data-equation-content="t" data-ignore-a11y-check="" loading="lazy"> seconds is <img class="equation_image" title="h(t)=-5t^2+20t" src="https://optimadomi.instructure.com/equation_images/h(t)%253D-5t%255E2%252B20t?scale=1" alt="LaTeX: h(t)=-5t^2+20t" data-equation-content="h(t)=-5t^2+20t" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>When does the ball hit the ground?</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p><span style="color: #169179;"><strong>Step 1:</strong></span> Set the height equal to zero (this would represent when the ball is on the ground).</p>
+<p><img class="equation_image" title="0=-5t^2+20t" src="https://optimadomi.instructure.com/equation_images/0%253D-5t%255E2%252B20t?scale=1" alt="LaTeX: 0=-5t^2+20t" data-equation-content="0=-5t^2+20t" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 2:</strong></span> Solve by factoring or the quadratic formula.</p>
+<p><img class="equation_image" title="0=-5t^2+20t \\
+0=-5t(t-4) \\
+0=-5t\; or\; 0=t-4" src="https://optimadomi.instructure.com/equation_images/0%253D-5t%255E2%252B20t%2520%255C%255C%250A0%253D-5t(t-4)%2520%255C%255C%250A0%253D-5t%255C%253B%2520or%255C%253B%25200%253Dt-4?scale=1" alt="LaTeX: 0=-5t^2+20t \\
+0=-5t(t-4) \\
+0=-5t\; or\; 0=t-4" data-equation-content="0=-5t^2+20t \\
+0=-5t(t-4) \\
+0=-5t\; or\; 0=t-4" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 3:</strong></span> Evaluate or solve to find the values of <img class="equation_image" title="t" src="https://optimadomi.instructure.com/equation_images/t?scale=1" alt="LaTeX: t" data-equation-content="t" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;0=-5t \\
+\hline
+-5\; -5 \\
+0=t
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25260%253D-5t%2520%255C%255C%250A%255Chline%250A-5%255C%253B%2520-5%2520%255C%255C%250A0%253Dt%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;0=-5t \\
+\hline
+-5\; -5 \\
+0=t
+\end{array}" data-equation-content="\begin{array}
+&amp;0=-5t \\
+\hline
+-5\; -5 \\
+0=t
+\end{array}" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="\begin{array}
+&amp;0=t-4 \\
++4\quad+4 \\
+\hline
+4=t
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25260%253Dt-4%2520%255C%255C%250A%252B4%255Cquad%252B4%2520%255C%255C%250A%255Chline%250A4%253Dt%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;0=t-4 \\
++4\quad+4 \\
+\hline
+4=t
+\end{array}" data-equation-content="\begin{array}
+&amp;0=t-4 \\
++4\quad+4 \\
+\hline
+4=t
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 4:</strong></span> Interpret the values. The values represent times from when the ball was launched.</p>
+<p>When <img class="equation_image" title="t=0" src="https://optimadomi.instructure.com/equation_images/t%253D0?scale=1" alt="LaTeX: t=0" data-equation-content="t=0" data-ignore-a11y-check="" loading="lazy"> represents when the ball was launched. <strong>Interpretation:</strong> The ball is launched from the ground when <img class="equation_image" title="t=0" src="https://optimadomi.instructure.com/equation_images/t%253D0?scale=1" alt="LaTeX: t=0" data-equation-content="t=0" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>When t=4 represents when the ball hit the ground after it was launched. <strong>Interpretation:</strong> The ball hit the ground after 4 seconds from when it was launched.</p>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 2</span></h4>
+<p>An arrow is shot from a bow on a platform 5 feet above the ground. Its height (in feet) after <img class="equation_image" title="t" src="https://optimadomi.instructure.com/equation_images/t?scale=1" alt="LaTeX: t" data-equation-content="t" data-ignore-a11y-check="" loading="lazy"> seconds is modeled by the function.</p>
+<p><img class="equation_image" title="h(t)=-16t^2+32t+5" src="https://optimadomi.instructure.com/equation_images/h(t)%253D-16t%255E2%252B32t%252B5?scale=1" alt="LaTeX: h(t)=-16t^2+32t+5" data-equation-content="h(t)=-16t^2+32t+5" data-ignore-a11y-check="" loading="lazy"></p>
+<p>At what time does the arrow land on the ground after being shot?</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>If we want to find when the arrow lands on the ground after being shot, we need to set the equation equal to 0.</p>
+<p><img class="equation_image" title="0=-16t^2+32t+5" src="https://optimadomi.instructure.com/equation_images/0%253D-16t%255E2%252B32t%252B5?scale=1" alt="LaTeX: 0=-16t^2+32t+5" data-equation-content="0=-16t^2+32t+5" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Solve by factoring or the quadratic formula. We will use the quadratic formula.</p>
+<p><img class="equation_image" title="a=-16,\; b=32,\; c=5" src="https://optimadomi.instructure.com/equation_images/a%253D-16%252C%255C%253B%2520b%253D32%252C%255C%253B%2520c%253D5?scale=1" alt="LaTeX: a=-16,\; b=32,\; c=5" data-equation-content="a=-16,\; b=32,\; c=5" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img class="equation_image" title="x=\frac{-32\pm \sqrt{(32)^2-4(-16)(5)}}{2(-16)} \\
+x=\frac{-32\pm \sqrt{1024+320}}{-32} \\
+x=\frac{-32\pm \sqrt{1344}}{-32}" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-32%255Cpm%2520%255Csqrt%257B(32)%255E2-4(-16)(5)%257D%257D%257B2(-16)%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-32%255Cpm%2520%255Csqrt%257B1024%252B320%257D%257D%257B-32%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B-32%255Cpm%2520%255Csqrt%257B1344%257D%257D%257B-32%257D?scale=1" alt="LaTeX: x=\frac{-32\pm \sqrt{(32)^2-4(-16)(5)}}{2(-16)} \\
+x=\frac{-32\pm \sqrt{1024+320}}{-32} \\
+x=\frac{-32\pm \sqrt{1344}}{-32}" data-equation-content="x=\frac{-32\pm \sqrt{(32)^2-4(-16)(5)}}{2(-16)} \\
+x=\frac{-32\pm \sqrt{1024+320}}{-32} \\
+x=\frac{-32\pm \sqrt{1344}}{-32}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now, we can split it in order to finish evaluating.</p>
+<p><img class="equation_image" title="x=\frac{-32-\sqrt{1344}}{-32} \\
+x\approx 2.15" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-32-%255Csqrt%257B1344%257D%257D%257B-32%257D%2520%255C%255C%250Ax%255Capprox%25202.15?scale=1" alt="LaTeX: x=\frac{-32-\sqrt{1344}}{-32} \\
+x\approx 2.15" data-equation-content="x=\frac{-32-\sqrt{1344}}{-32} \\
+x\approx 2.15" data-ignore-a11y-check="" loading="lazy"> &nbsp;<img src="https://optimaondemand.github.io/hs-algebra-2-honors/media/image.png" alt="image.png" loading="lazy"></p>
+<p>or</p>
+<p><img class="equation_image" title="x=\frac{-32+\sqrt{1344}}{-32} \\
+x\approx -0.15" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-32%252B%255Csqrt%257B1344%257D%257D%257B-32%257D%2520%255C%255C%250Ax%255Capprox%2520-0.15?scale=1" alt="LaTeX: x=\frac{-32+\sqrt{1344}}{-32} \\
+x\approx -0.15" data-equation-content="x=\frac{-32+\sqrt{1344}}{-32} \\
+x\approx -0.15" data-ignore-a11y-check="" loading="lazy"> &nbsp;<img src="https://optimaondemand.github.io/hs-algebra-2-honors/media/image-1.png" alt="image.png" loading="lazy"></p>
+<p>A negative time does not make sense in the context. So, we will only pay attention to the positive value.</p>
+<p><span style="color: #e03e2d;"><strong>Interpretation:</strong></span> At approximately 2.15 seconds after being shot, the arrow will land on the ground.</p>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc;  margin-top: 0;"><strong>Solving for a Specific Value</strong></h4>
+<p>Sometimes a problem asks you to find <strong data-start="4757" data-end="4765">when</strong> something reaches a certain height, distance, or value—this is neither a maximum nor a zero. In these cases, you're asked to <strong data-start="4891" data-end="4916">evaluate the function</strong> or <strong data-start="4920" data-end="4951">solve for a specific output</strong>.</p>
+<h4><strong><br>Example</strong></h4>
+<p>A ball is thrown upward from a balcony 20 feet above the ground. Its height in feet after <img class="equation_image" title="t" src="https://optimadomi.instructure.com/equation_images/t?scale=1" alt="LaTeX: t" data-equation-content="t" data-ignore-a11y-check="" loading="lazy"> seconds is modeled by the function.</p>
+<p><img class="equation_image" title="h(t)=-16t^2+40t+20" src="https://optimadomi.instructure.com/equation_images/h(t)%253D-16t%255E2%252B40t%252B20?scale=1" alt="LaTeX: h(t)=-16t^2+40t+20" data-equation-content="h(t)=-16t^2+40t+20" data-ignore-a11y-check="" loading="lazy"></p>
+<p>At what time(s) is the ball 36 feet above the ground?</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>We are given the quadratic function <img class="equation_image" title="h(t)=-16t^2+40t+20" src="https://optimadomi.instructure.com/equation_images/h(t)%253D-16t%255E2%252B40t%252B20?scale=1" alt="LaTeX: h(t)=-16t^2+40t+20" data-equation-content="h(t)=-16t^2+40t+20" data-ignore-a11y-check="" loading="lazy">, and we want to find when the height is 36 feet.</p>
+<p><span style="color: #169179;"><strong>Step 1:</strong></span> Begin by setting the function equal to 36 feet by substituting 36 as the height or <img class="equation_image" title="h(t)" src="https://optimadomi.instructure.com/equation_images/h(t)?scale=1" alt="LaTeX: h(t)" data-equation-content="h(t)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><img class="equation_image" title="36=-16t^2+40t+20" src="https://optimadomi.instructure.com/equation_images/36%253D-16t%255E2%252B40t%252B20?scale=1" alt="LaTeX: 36=-16t^2+40t+20" data-equation-content="36=-16t^2+40t+20" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 2:</strong></span> Get the equation into standard form for solving by subtracting 36 from both sides to make it equal to 0.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;36=-16t^2+40t+20 \\
+-36\phantom{=-16t^2+40}-36 \\
+\hline
+0=-16t^2+40t-16
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%252636%253D-16t%255E2%252B40t%252B20%2520%255C%255C%250A-36%255Cphantom%257B%253D-16t%255E2%252B40%257D-36%2520%255C%255C%250A%255Chline%250A0%253D-16t%255E2%252B40t-16%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;36=-16t^2+40t+20 \\
+-36\phantom{=-16t^2+40}-36 \\
+\hline
+0=-16t^2+40t-16
+\end{array}" data-equation-content="\begin{array}
+&amp;36=-16t^2+40t+20 \\
+-36\phantom{=-16t^2+40}-36 \\
+\hline
+0=-16t^2+40t-16
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 3:</strong></span> We can simplify the equation since all terms have a factor of 4 in them that we can divide out.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;0=-16t^2+40t-16 \\
+\hline
+-4\quad-4\phantom{t^2}-4\phantom{t-}-4 \\
+0=4t^2-10t+4
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25260%253D-16t%255E2%252B40t-16%2520%255C%255C%250A%255Chline%250A-4%255Cquad-4%255Cphantom%257Bt%255E2%257D-4%255Cphantom%257Bt-%257D-4%2520%255C%255C%250A0%253D4t%255E2-10t%252B4%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;0=-16t^2+40t-16 \\
+\hline
+-4\quad-4\phantom{t^2}-4\phantom{t-}-4 \\
+0=4t^2-10t+4
+\end{array}" data-equation-content="\begin{array}
+&amp;0=-16t^2+40t-16 \\
+\hline
+-4\quad-4\phantom{t^2}-4\phantom{t-}-4 \\
+0=4t^2-10t+4
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 4:</strong></span> We can factor or use the quadratic formula to find the values of t for our adjust equation.</p>
+<p><img class="equation_image" title="a=4,\; b=-10,\; c=4" src="https://optimadomi.instructure.com/equation_images/a%253D4%252C%255C%253B%2520b%253D-10%252C%255C%253B%2520c%253D4?scale=1" alt="LaTeX: a=4,\; b=-10,\; c=4" data-equation-content="a=4,\; b=-10,\; c=4" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img class="equation_image" title="x=\frac{-(-10)\pm \sqrt{(-10)^2-4(4)(4)}}{2(4)} \\
+x=\frac{10\pm \sqrt{100-64}}{8} \\
+x=\frac{10\pm \sqrt{36}}{8} \\
+x=\frac{10\pm 6}{8}" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B-(-10)%255Cpm%2520%255Csqrt%257B(-10)%255E2-4(4)(4)%257D%257D%257B2(4)%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B10%255Cpm%2520%255Csqrt%257B100-64%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B10%255Cpm%2520%255Csqrt%257B36%257D%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B10%255Cpm%25206%257D%257B8%257D?scale=1" alt="LaTeX: x=\frac{-(-10)\pm \sqrt{(-10)^2-4(4)(4)}}{2(4)} \\
+x=\frac{10\pm \sqrt{100-64}}{8} \\
+x=\frac{10\pm \sqrt{36}}{8} \\
+x=\frac{10\pm 6}{8}" data-equation-content="x=\frac{-(-10)\pm \sqrt{(-10)^2-4(4)(4)}}{2(4)} \\
+x=\frac{10\pm \sqrt{100-64}}{8} \\
+x=\frac{10\pm \sqrt{36}}{8} \\
+x=\frac{10\pm 6}{8}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 5:</strong></span> We will split this into the two values to evaluate, since there is a <img class="equation_image" title="\pm" src="https://optimadomi.instructure.com/equation_images/%255Cpm?scale=1" alt="LaTeX: \pm" data-equation-content="\pm" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><img class="equation_image" title="x=\frac{10-6}{8} \\
+x=\frac{4}{8} \\
+x=0.5" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B10-6%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B4%257D%257B8%257D%2520%255C%255C%250Ax%253D0.5?scale=1" alt="LaTeX: x=\frac{10-6}{8} \\
+x=\frac{4}{8} \\
+x=0.5" data-equation-content="x=\frac{10-6}{8} \\
+x=\frac{4}{8} \\
+x=0.5" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="x=\frac{10+6}{8} \\
+x=\frac{16}{8} \\
+x=2" src="https://optimadomi.instructure.com/equation_images/x%253D%255Cfrac%257B10%252B6%257D%257B8%257D%2520%255C%255C%250Ax%253D%255Cfrac%257B16%257D%257B8%257D%2520%255C%255C%250Ax%253D2?scale=1" alt="LaTeX: x=\frac{10+6}{8} \\
+x=\frac{16}{8} \\
+x=2" data-equation-content="x=\frac{10+6}{8} \\
+x=\frac{16}{8} \\
+x=2" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #169179;"><strong><br>Step 6:</strong></span> Interpret the values.</p>
+<p>Since the ball is thrown up and then it comes back down, there are 2 different times it is at a height of 36 feet. When it is going up and when it is coming back down.</p>
+<p><strong>Interpretation:</strong> The ball is 36 feet above the ground at 0.5 seconds as it rises, and again at 2 seconds as it falls back down.</p>
+</div>
+<h4 data-start="5670" data-end="5684"><strong><br>Conclusion</strong></h4>
+<p data-start="5686" data-end="6140">Quadratic functions are powerful tools for modeling real-world situations. Whether you're analyzing a maximum profit, determining when a rocket hits the ground, or solving for a specific height or distance, understanding how to find the vertex, zeros, and function values helps you draw meaningful conclusions from mathematical models. Mastering these strategies ensures you're prepared to solve problems that involve quadratic behavior in everyday life.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1753" data-end="1863">1. How can a quadratic function be used to model real-world situations involving area, height, profit, or motion?</p>
+<p data-start="1867" data-end="1981">2. How does the vertex of a quadratic function help us identify the maximum or minimum value in a real-world context?</p>
+<p data-start="1985" data-end="2060">3. What do the zeros of a quadratic function represent in real-world problems?</p>
+<p data-start="2064" data-end="2145">4. How can we determine whether a quadratic function has a maximum or minimum value?</p>
+<p data-start="2149" data-end="2255">5. Why is it important to interpret the domain and range of a quadratic function in the context of a problem?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.02 &middot; Solving Quadratic Functions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

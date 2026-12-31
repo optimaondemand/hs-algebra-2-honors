@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 7.05 Transforming Cube Root Functions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 7</div>
+        <div style="font-size: 13px; color: #666;">Radical Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">7.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Radical Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">7.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Transforming Cube Root Functions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p data-start="0" data-end="199"><strong data-start="0" data-end="16">Center point: </strong>The point on a cube root graph where the function changes direction smoothly and is centered horizontally and vertically; written as \((h,k)\) for transformed cube root functions.</p>
+<p data-start="0" data-end="199"><strong data-start="0" data-end="16">Compression:</strong> A transformation that makes a graph appear narrower or closer to an axis by reducing the distance between points, often caused by multiplying the function by a value between 0 and 1.</p>
+<p data-start="0" data-end="199"><strong data-start="1274" data-end="1299">Cube Root function:</strong> A function in the form \(f(x)=\sqrt[3]{x}\) or a transformed version, whose graph has a center point, increases to the right, and decreases to the left.</p>
+<p data-start="201" data-end="302"><strong data-start="201" data-end="212">Domain:</strong> The complete set of all possible input values (x-values) for which a function is defined.</p>
+<p data-start="304" data-end="419"><strong data-start="304" data-end="317">Equation:</strong> A mathematical statement showing that two expressions are equal, typically containing an equals sign.</p>
+<p data-start="421" data-end="617"><strong data-start="421" data-end="435">Expansion:</strong> A transformation that makes a graph appear wider or farther from an axis by increasing the distance between points, often caused by multiplying the input by a value between 0 and 1.</p>
+<p data-start="619" data-end="702"><strong data-start="619" data-end="632">Function:</strong> A relationship in which each input is paired with exactly one output.</p>
+<p data-start="704" data-end="828"><strong data-start="704" data-end="714">Graph:</strong> A visual representation of a function that shows the relationship between input and output on a coordinate plane.</p>
+<p data-start="830" data-end="974"><strong data-start="830" data-end="851">Horizontal shift:</strong> A transformation that moves a graph left or right, caused by adding or subtracting a constant inside the function’s input.</p>
+<p data-start="976" data-end="1055"><strong data-start="976" data-end="986">Input:</strong> The value substituted into a function, usually represented by \(x\).</p>
+<p data-start="1057" data-end="1173"><strong data-start="1057" data-end="1068">Output:</strong> The value produced by a function after substituting the input, usually represented by \(f(x)\) or \(y\).</p>
+<p data-start="1175" data-end="1272"><strong data-start="1175" data-end="1185">Range:</strong> The complete set of all possible output values (y-values) that a function can produce.</p>
+<p data-start="1568" data-end="1762"><strong data-start="1568" data-end="1580">Stretch:</strong> A transformation that makes a graph appear taller or farther from an axis by increasing distances between points, often caused by multiplying the function by a value greater than 1.</p>
+<p data-start="1764" data-end="1856"><strong data-start="1764" data-end="1774">Table:</strong> A set of paired input and output values used to represent a function numerically.</p>
+<p data-start="1858" data-end="1987"><strong data-start="1858" data-end="1877">Transformation:</strong> A change made to a function that affects its graph, such as shifting, stretching, compressing, or reflecting.</p>
+<p data-start="1989" data-end="2121" data-is-last-node="" data-is-only-node=""><strong data-start="1989" data-end="2008">Vertical shift:</strong> A transformation that moves a graph up or down, caused by adding or subtracting a constant outside the function.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>Transformations allow us to change the appearance of a graph without changing its overall shape. In Algebra 2, one of the most common functions to transform is the <strong data-start="568" data-end="592">cube root function</strong>. Understanding how its graph shifts, stretches, and compresses is essential for interpreting functions and modeling real-world situations. In this lesson, you will compare the parent cube root function to its transformed versions using equations, graphs, and tables. You will learn how to identify transformations just by looking at a graph, and how to create tables and graphs for transformed functions starting from the parent function.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Transforming the Cube Root Function</strong></h4>
+<h4><strong>The Parent Function</strong></h4>
+<p><span style="color: #027634;"><strong>Parent Function:</strong></span></p>
+<p><img class="equation_image" title="\Large f(x)=\sqrt[3]{x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520f(x)%253D%255Csqrt%255B3%255D%257Bx%257D?scale=1" alt="LaTeX: \Large f(x)=\sqrt[3]{x}" data-equation-content="\Large f(x)=\sqrt[3]{x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #027634;"><strong>Parent Function Table of Values:</strong></span></p>
+<table style="border-collapse: collapse; width: 7.32104%; height: 60px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.0271%; text-align: center;"><strong>x</strong></td>
+<td style="width: 50.0271%; text-align: center;"><strong>f(x)</strong></td>
+</tr>
+<tr>
+<td style="width: 50.0271%; text-align: center;">-8</td>
+<td style="width: 50.0271%; text-align: center;">-2</td>
+</tr>
+<tr>
+<td style="width: 50.0271%; text-align: center;">-1</td>
+<td style="width: 50.0271%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.0271%; text-align: center;">0</td>
+<td style="width: 50.0271%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.0271%; text-align: center;">1</td>
+<td style="width: 50.0271%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.0271%; text-align: center;">8</td>
+<td style="width: 50.0271%; text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p><span style="color: #027634;">&nbsp;<strong data-start="1312" data-end="1351">Parent Function Graph</strong></span></p>
+<ul data-start="1354" data-end="1515">
+<li data-start="1354" data-end="1387">
+<p data-start="1356" data-end="1387">Starts at the point \((0,0)\)</p>
+</li>
+<li data-start="1388" data-end="1422">
+<p data-start="1390" data-end="1422">Curves upward and to the right</p>
+</li>
+<li data-start="1388" data-end="1422">Curves downward and to the left</li>
+</ul>
+<p data-start="1517" data-end="1593"><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/qtkdudke5h?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p data-start="1517" data-end="1593">This table and graph will serve as the <strong data-start="1556" data-end="1568">baseline</strong> for all transformations.</p>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Types of Transformations</strong></h4>
+<p>Each transformation affects the graph, equation, and table in predictable ways.</p>
+<h4><strong>Vertical Shifts - \(f(x)+k\)</strong></h4>
+<p>Equation Form: \(g(x)=\sqrt[3]{x}\pm k\)</p>
+<p>Effects:</p>
+<ul>
+<li>If \(+k\), then the points on the graph will move up.
+<ul>
+<li>Add k to each y-value in the table.</li>
+<li>Add k to the outside of the function.</li>
+</ul>
+</li>
+<li>If \(-k\), then the points on the graph will move down.
+<ul>
+<li>Subtract k from each y-value in the table.</li>
+<li>Subtract k from the outside of the function.</li>
+</ul>
+</li>
+</ul>
+<h4><strong><br>Horizontal Shifts - \(f(x+k)\)</strong></h4>
+<p>Equation Form: \(g(x)=\sqrt[3]{x\pm k}\)</p>
+<p>Effects:</p>
+<ul>
+<li>If \(+k\), then the points on the graph will move LEFT.
+<ul>
+<li>Subtract k from each x-value in the table.</li>
+<li>Subtract k from the inside of the function.</li>
+</ul>
+</li>
+<li>If \(-k\), then the points on the graph will move RIGHT.
+<ul>
+<li>Add k to each x-value in the table.</li>
+<li>Add k to the inside of the function.</li>
+</ul>
+</li>
+</ul>
+<h4><strong><br>Vertical Stretches and Compressions - \(k\cdot f(x)\)</strong></h4>
+<p>Equation Form: \(g(x)=k\sqrt[3]{x}\)</p>
+<p>Effects:</p>
+<ul>
+<li>If \(k&gt;0\), the graph is <strong>stretched vertically</strong> or pulled closer to the <strong>y-axis</strong>.
+<ul>
+<li>Multiply k to each y-value in the table.</li>
+<li>Multiply k to the outside of the function.</li>
+</ul>
+</li>
+<li>If \(0&lt;k&lt;1\), then the graph is <strong>compressed vertically</strong> or pulled closer to the <strong>x-axis</strong>.
+<ul>
+<li>Multiply k to each y-value in the table.</li>
+<li>Multiply k to the outside of the function.</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>If \(k\) is negative, then the graph is <strong>reflected</strong> across the <strong>x-axis</strong>.
+<ul>
+<li>Multiply \(-\) to each y-value in the table.</li>
+<li>Multiply \(-\) to the outside of the function.</li>
+</ul>
+</li>
+</ul>
+<h4><strong><br>Horizontal Stretches and Compressions - <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1.125" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy"></strong></h4>
+<p>Equation Form: \(g(x)=\sqrt[3]{kx}\)</p>
+<p>Effects:</p>
+<ul>
+<li>If \(k&gt;0\), the graph is <strong>compressed horizontally</strong> or pushed closer to the <strong>y-axis</strong>.
+<ul>
+<li>Multiply k to each x-value in the table.</li>
+<li>Multiply k to the inside of the function.</li>
+</ul>
+</li>
+<li>If \(0&lt;k&lt;1\), then the graph is <strong>stretched vertically</strong> or pushed closer to the <strong>x-axis</strong>.
+<ul>
+<li>Multiply k to each x-value in the table.</li>
+<li>Multiply k to the inside of the function.</li>
+</ul>
+</li>
+</ul>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>The parent function \(f(x)=\sqrt[3]{x}\) is transformed as shown in the graph.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/dpzvfvokc9?embed" width="400" height="400" loading="lazy"></iframe></p>
+<p data-start="3361" data-end="3394"><strong data-start="3361" data-end="3394">What transformation occurred?</strong></p>
+<p data-start="3396" data-end="3515">A. Vertical shift down 2 units<br data-start="3421" data-end="3424">B. Vertical shift<strong> </strong>up 2 units<br data-start="3450" data-end="3453">C. Horizontal shift left 2 units<br data-start="3479" data-end="3482">D. Vertical stretch by factor 3</p>
+<p data-start="3396" data-end="3515"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="3396" data-end="3515">Observe what happened to the center point of the graph. In the parent function, the center point is at \((0,0)\).</p>
+<p data-start="3396" data-end="3515">In this graph, the center point shifted down 2 units.</p>
+<p data-start="3396" data-end="3515"><span style="color: #e62429;"><strong>Answer:</strong></span> A</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p>The parent function \(f(x)=\sqrt[3]{x}\) is transformed as shown in the graph.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/nj4wymv2u6?embed" width="400" height="400" loading="lazy"></iframe></p>
+<p data-start="514" data-end="587">Identify the transformation(s) that were applied to create the new graph.</p>
+<p data-start="589" data-end="937"><strong data-start="589" data-end="595">a.</strong> The graph was shifted right 3 units and vertically stretched by a factor of 3.<br data-start="674" data-end="677"><strong data-start="677" data-end="683">b.</strong> The graph was shifted up 3 units and vertically stretched by a factor of \(\frac{1}{3}\).<br data-start="762" data-end="765"><strong data-start="765" data-end="771">c.</strong> The graph was shifted left 3 units and vertically compressed by a factor of \(\frac{1}{3}\).<br data-start="850" data-end="853"><strong data-start="853" data-end="859">d.</strong> The graph was shifted down 3 units and vertically compressed by a factor of 3.</p>
+<p data-start="589" data-end="937"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="589" data-end="937">The red graph is the parent function. So, we will compare the purple transformed function with the parent function.</p>
+<p data-start="589" data-end="937">First, we notice that the starting point has been shifted to the left 3 units.</p>
+<p data-start="589" data-end="937">Next, we notice that the purple line is flatter than the red. It has been pulled down towards the x-axis which indicates a vertical compression by a factor of \(\frac{1}{3}\).</p>
+<p data-start="589" data-end="937"><span style="color: #e62429;"><strong>Answer:</strong></span> Option c</p>
+<h4 data-start="589" data-end="937"><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>The equation \(g(x)=\sqrt[3]{x+5}+4\) represents a transformation of the parent function \(f(x)=\sqrt[3]{x}\).</p>
+<p>Identify the effect(s) of the transformation on the graph of the parent function.</p>
+<p><strong data-start="401" data-end="407">a.</strong> The graph will shift right 5 units and shift down 4 units.<br data-start="464" data-end="467"><strong data-start="467" data-end="473">b.</strong> The graph will shift left 5 units and shift up 4 units.<br data-start="531" data-end="534"><strong data-start="534" data-end="540">c.</strong> The graph will shift right 5 units and vertically stretch by a factor of 4.<br data-start="616" data-end="619"><strong data-start="619" data-end="625">d.</strong> The graph will shift down 5 units and vertically stretch by a factor of 4.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>The +5 inside the function with x indicates a horizontal shift LEFT 5 units.</p>
+<p>The +4 on the outside of the function indicates a vertical shift of UP 4 units.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Option b</p>
+<h4><br><br><span style="color: #f6a50d;">Example 4</span></h4>
+<p>The table of values represents a transformed function of the parent function \(f(x)=\sqrt[3]{x}\).</p>
+<table style="border-collapse: collapse; width: 6.91857%; height: 137px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50%; text-align: center;"><strong>x</strong></td>
+<td style="width: 50%; text-align: center;"><strong>g(x)</strong></td>
+</tr>
+<tr>
+<td style="width: 50%; text-align: center;">-8</td>
+<td style="width: 50%; text-align: center;">-7</td>
+</tr>
+<tr>
+<td style="width: 50%; text-align: center;">-1</td>
+<td style="width: 50%; text-align: center;">-6</td>
+</tr>
+<tr>
+<td style="width: 50%; text-align: center;">0</td>
+<td style="width: 50%; text-align: center;">-5</td>
+</tr>
+<tr>
+<td style="width: 50%; text-align: center;">1</td>
+<td style="width: 50%; text-align: center;">-4</td>
+</tr>
+<tr>
+<td style="width: 50%; text-align: center;">8</td>
+<td style="width: 50%; text-align: center;">-3</td>
+</tr>
+</tbody>
+</table>
+<p>Identify the transformation that was applied to the parent function to create the table of values.</p>
+<p>a. The function was translated right 5 units.</p>
+<p>b. The function was translated down 5 units.</p>
+<p>c. The function was vertically stretched by a factor 5.</p>
+<p>d. The function was horizontally compressed by a factor of 5.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Begin by identifying if the x or y values changed from the parent function table of values.<br>We notice that the x values are the same, but the y values are different.<br>Now, we need to observe if a value was added or subtracted or multiplied by the y-values.<br>We notice that 5 was subtract from 0 to create -5. So, we will see if this is true for all other y-values.<br>Each y-value had 5 subtracted from them to create the transformed table of values.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Option b</p>
+<h4><br><br><span style="color: #f6a50d;">Example 5</span></h4>
+<p>The table of values for the parent function \(f(x)=\sqrt[3]{x}\) is given.</p>
+<table style="border-collapse: collapse; width: 8.14263%; height: 83.0002px;" border="1">
+<tbody>
+<tr style="height: 33.6094px;">
+<td style="width: 50%; text-align: center; height: 33.6094px;"><strong>x</strong></td>
+<td style="width: 50%; text-align: center; height: 33.6094px;"><strong>f(x)</strong></td>
+</tr>
+<tr style="height: 12.3438px;">
+<td style="width: 50%; text-align: center; height: 12.3438px;">-8</td>
+<td style="width: 50%; text-align: center; height: 12.3438px;">-2</td>
+</tr>
+<tr style="height: 12.3438px;">
+<td style="width: 50%; text-align: center; height: 12.3438px;">-2</td>
+<td style="width: 50%; text-align: center; height: 12.3438px;">-1</td>
+</tr>
+<tr style="height: 12.3438px;">
+<td style="width: 50%; text-align: center; height: 12.3438px;">0</td>
+<td style="width: 50%; text-align: center; height: 12.3438px;">0</td>
+</tr>
+<tr style="height: 12.3594px;">
+<td style="width: 50%; text-align: center; height: 12.3594px;">2</td>
+<td style="width: 50%; text-align: center; height: 12.3594px;">1</td>
+</tr>
+<tr>
+<td style="width: 50%; text-align: center;">8</td>
+<td style="width: 50%; text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p>If the function is shifted horizontally left 5 units using the transformed function \(g(x)=f(x+5)\), create the table of values representing the new \(x\) and \(g(x)\) values.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>To create a table of values representing the transformed function of \(g(x)=f(x+5)\), we need to subtract 5 from all of the x-values.</p>
+<table style="border-collapse: collapse; width: 18.4932%; height: 150px;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3105%; text-align: center;"><strong>x</strong></td>
+<td style="width: 33.3105%; text-align: center;"><span style="color: #e62429;"><strong>f(x+5)</strong></span></td>
+<td style="width: 33.3105%; text-align: center;"><strong>g(x)</strong></td>
+</tr>
+<tr>
+<td style="width: 33.3105%; text-align: center;">-8</td>
+<td style="width: 33.3105%; text-align: center;"><span style="color: #e62429;">-8-5</span></td>
+<td style="width: 33.3105%; text-align: center;">-2</td>
+</tr>
+<tr>
+<td style="width: 33.3105%; text-align: center;">-1</td>
+<td style="width: 33.3105%; text-align: center;"><span style="color: #e62429;">-1-5</span></td>
+<td style="width: 33.3105%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 33.3105%; text-align: center;">0</td>
+<td style="width: 33.3105%; text-align: center;"><span style="color: #e62429;">0-5</span></td>
+<td style="width: 33.3105%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 33.3105%; text-align: center;">1</td>
+<td style="width: 33.3105%; text-align: center;"><span style="color: #e62429;">1-5</span></td>
+<td style="width: 33.3105%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 33.3105%; text-align: center;">8</td>
+<td style="width: 33.3105%; text-align: center;"><span style="color: #e62429;">8-5</span></td>
+<td style="width: 33.3105%; text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<table style="border-collapse: collapse; width: 10%; height: 111px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.0343%; text-align: center;"><strong>x</strong></td>
+<td style="width: 50.0343%; text-align: center;"><strong>g(x)</strong></td>
+</tr>
+<tr>
+<td style="width: 50.0343%; text-align: center;">-13</td>
+<td style="width: 50.0343%; text-align: center;">-2</td>
+</tr>
+<tr>
+<td style="width: 50.0343%; text-align: center;">-7</td>
+<td style="width: 50.0343%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.0343%; text-align: center;">-5</td>
+<td style="width: 50.0343%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.0343%; text-align: center;">-3</td>
+<td style="width: 50.0343%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.0343%; text-align: center;">3</td>
+<td style="width: 50.0343%; text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<h4><br><br><span style="color: #f6a50d;">Example 6</span></h4>
+<p>The graph of the parent function \(f(x)=\sqrt[3]{x}\) is shown.</p>
+<p>Graph the transformed function \(g(x)=\sqrt[3]{x}+4\).</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/yfbhyongtc?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>To graph the transformed function \(g(x)=\sqrt[3]{x}+4\), we notice that 4 is added from the outside of the function.</p>
+<p>This tells us that it represents a vertical shift of up 4 units.</p>
+<p>So, we move each point on the graph up 4 units to create the transformed graph.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<h4><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/jp87fsropp?embed" width="500" height="500" loading="lazy"></iframe><br><strong data-start="5831" data-end="5845"><br><br>Conclusion</strong></h4>
+<p data-start="5847" data-end="6398">Transformations allow us to modify the appearance of the cube root parent function by shifting, stretching, compressing, or reflecting the graph. By learning how each transformation affects the equation, the graph, and the table of values, you gain the ability to move easily among these representations. Whether you’re identifying transformations from a graph, constructing tables from an equation, or sketching transformed curves, the rules you learned in this lesson will guide you in analyzing and creating cube root functions with confidence.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1298" data-end="1403">1. How does shifting a cube root function horizontally or vertically change the appearance of its graph?</p>
+<p data-start="1298" data-end="1403"><span style="font-size: 1rem;">2. What is the effect of multiplying a function input or output by a constant on the graph’s shape and direction?</span></p>
+<p data-start="1298" data-end="1403"><span style="font-size: 1rem;">&nbsp;3.How can we identify the value of \(k\) </span><span style="font-size: 1rem;">and the type of transformation by comparing \(f(x)\) </span><span style="font-size: 1rem;">to its transformed version?</span></p>
+<p data-start="1298" data-end="1403"><span style="font-size: 1rem;">4. How do multiple transformations combine to alter the graph of a cube root function?</span></p>
+<p data-start="1298" data-end="1403"><span style="font-size: 1rem;">5. How can a table, graph, or equation of a function help us construct a corresponding representation of its transformation?</span></p>
+<p data-start="1298" data-end="1403"><span style="font-size: 1rem;">6. How do transformations change the key features of a cube root function, such as its starting point, domain, and range?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">7.05 &middot; Transforming Cube Root Functions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

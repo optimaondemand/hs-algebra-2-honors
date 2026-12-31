@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.05 Creating Transformed Functions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Quadratic Functions and Inequalities in Two Variables</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Quadratic Functions and Inequalities in Two Variables</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Creating Transformed Functions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="298" data-end="313">Compression</strong>: A transformation that decreases the distance between points on a graph, making it appear flatter.</p>
+<p><strong data-start="415" data-end="434">Coordinate Pair</strong>: A pair of numbers written as <img class="equation_image" title="(x,y)" src="https://optimadomi.instructure.com/equation_images/(x%252Cy)?scale=1" alt="LaTeX: (x,y)" data-equation-content="(x,y)" data-ignore-a11y-check="" loading="lazy"> that represents a point on the coordinate plane.</p>
+<p><strong data-start="529" data-end="550">Function Notation</strong>: A way to write functions using symbols like <img class="equation_image" title="f(x)" src="https://optimadomi.instructure.com/equation_images/f(x)?scale=1" alt="LaTeX: f(x)" data-equation-content="f(x)" data-ignore-a11y-check="" loading="lazy"> to represent the output value for a given input <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="666" data-end="678">Graphing</strong>: The process of plotting points or drawing a curve on a coordinate plane to represent a function.</p>
+<p><strong data-start="779" data-end="798">Parent Function</strong>: The simplest form of a function in a family of functions; for quadratics, the parent function is <img class="equation_image" title="f(x)=x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2?scale=1" alt="LaTeX: f(x)=x^2" data-equation-content="f(x)=x^2" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="917" data-end="926">Shift</strong>: A transformation that moves a graph horizontally or vertically without changing its shape.</p>
+<p><strong data-start="1021" data-end="1032">Stretch</strong>: A transformation that increases the distance between points on a graph, making it appear narrower.</p>
+<p><strong data-start="1135" data-end="1154">Table of Values</strong>: A chart that lists input values and their corresponding output values for a function.</p>
+<p><strong data-start="1244" data-end="1268">Transformed Function</strong>: A new function resulting from applying a transformation to the parent function.</p>
+<p><strong data-start="1352" data-end="1375">Transformation Rule</strong>: An algebraic rule such as <img class="equation_image" title="f(x)+k" src="https://optimadomi.instructure.com/equation_images/f(x)%252Bk?scale=1" alt="LaTeX: f(x)+k" data-equation-content="f(x)+k" data-ignore-a11y-check="" loading="lazy">, <img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">, <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy">, or <img class="equation_image" title="f(x+k)" src="https://optimadomi.instructure.com/equation_images/f(x%252Bk)?scale=1" alt="LaTeX: f(x+k)" data-equation-content="f(x+k)" data-ignore-a11y-check="" loading="lazy"> used to generate a new function from an existing one.</p>
+<p><strong data-start="1519" data-end="1534">Translation</strong>: A transformation that shifts the graph of a function left, right, up, or down.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how to apply <strong data-start="1770" data-end="1789">transformations</strong> to a <strong data-start="1795" data-end="1824">quadratic parent function</strong> to generate a new function. These transformations include shifts, stretches, and compressions, and can be written using function notation such as <img class="equation_image" title="f(x)+k" src="https://optimadomi.instructure.com/equation_images/f(x)%252Bk?scale=1" alt="LaTeX: f(x)+k" data-equation-content="f(x)+k" data-ignore-a11y-check="" loading="lazy">, <img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">, <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy">, or <img class="equation_image" title="f(x+k)" src="https://optimadomi.instructure.com/equation_images/f(x%252Bk)?scale=1" alt="LaTeX: f(x+k)" data-equation-content="f(x+k)" data-ignore-a11y-check="" loading="lazy">. We will focus on how to apply these changes algebraically, numerically using a <strong data-start="2112" data-end="2131">table of values</strong>, and visually by <strong data-start="2149" data-end="2161">graphing</strong>. Understanding how each rule affects the function’s output allows us to model transformations confidently.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;">Applying Transformations</h4>
+<p>When using transformations to generate a new table of values, graph, or equation, we will apply the transformations to either the x or the y-value depending on the type of transformation.</p>
+<ul>
+<li data-start="4795" data-end="4852">
+<p data-start="4797" data-end="4852">A vertical shift changes the <strong data-start="4826" data-end="4837">y-values</strong>.</p>
+<ul>
+<li data-start="4795" data-end="4852"><img class="equation_image" title="f(x)+k" src="https://optimadomi.instructure.com/equation_images/f(x)%252Bk?scale=1" alt="LaTeX: f(x)+k" data-equation-content="f(x)+k" data-ignore-a11y-check="" loading="lazy"> - add k to all y-values</li>
+<li data-start="4795" data-end="4852"><img class="equation_image" title="f(x)-k" src="https://optimadomi.instructure.com/equation_images/f(x)-k?scale=1" alt="LaTeX: f(x)-k" data-equation-content="f(x)-k" data-ignore-a11y-check="" loading="lazy"> - subtract k from all y-values</li>
+</ul>
+</li>
+<li data-start="4853" data-end="4912">
+<p data-start="4855" data-end="4912">A horizontal shift changes the <strong data-start="4886" data-end="4897">x-values</strong>.</p>
+<ul>
+<li data-start="4853" data-end="4912"><img class="equation_image" title="f(x+k)" src="https://optimadomi.instructure.com/equation_images/f(x%252Bk)?scale=1" alt="LaTeX: f(x+k)" data-equation-content="f(x+k)" data-ignore-a11y-check="" loading="lazy"> - subtract k from all x-values</li>
+<li data-start="4853" data-end="4912"><img class="equation_image" title="f(x-k)" src="https://optimadomi.instructure.com/equation_images/f(x-k)?scale=1" alt="LaTeX: f(x-k)" data-equation-content="f(x-k)" data-ignore-a11y-check="" loading="lazy"> - add k to all x-values</li>
+</ul>
+</li>
+<li data-start="4913" data-end="4991">
+<p data-start="4915" data-end="4991">A vertical stretch or compression affects the <strong data-start="4961" data-end="4972">"width"</strong> of the parabola.</p>
+<ul>
+<li data-start="4913" data-end="4991"><img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy"> - multiply k to all y-values</li>
+</ul>
+</li>
+<li data-start="4992" data-end="5039">
+<p data-start="4994" data-end="5039">A reflection flips the graph over the x-axis.</p>
+<ul>
+<li data-start="4992" data-end="5039"><img class="equation_image" title="-f(x)" src="https://optimadomi.instructure.com/equation_images/-f(x)?scale=1" alt="LaTeX: -f(x)" data-equation-content="-f(x)" data-ignore-a11y-check="" loading="lazy"> - multiply all y-values by <img class="equation_image" title="-1" src="https://optimadomi.instructure.com/equation_images/-1?scale=1" alt="LaTeX: -1" data-equation-content="-1" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+</div>
+<h4><br><span style="color: #f7881e;">Example 1</span></h4>
+<p>A table of values for the parent function <img class="equation_image" title="f(x)=x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2?scale=1" alt="LaTeX: f(x)=x^2" data-equation-content="f(x)=x^2" data-ignore-a11y-check="" loading="lazy"> is given.</p>
+<table style="border-collapse: collapse; width: 12.2148%; height: 141px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.0336%; text-align: center;"><strong>x</strong></td>
+<td style="width: 50.0336%; text-align: center;"><strong>f(x)</strong></td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">-3</td>
+<td style="width: 50.0336%; text-align: center;">9</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">-2</td>
+<td style="width: 50.0336%; text-align: center;">4</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">0</td>
+<td style="width: 50.0336%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">2</td>
+<td style="width: 50.0336%; text-align: center;">4</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">5</td>
+<td style="width: 50.0336%; text-align: center;">25</td>
+</tr>
+</tbody>
+</table>
+<p>If the function is shifted vertically down 5 units for the transformation <img class="equation_image" title="g(x)=f(x)-5" src="https://optimadomi.instructure.com/equation_images/g(x)%253Df(x)-5?scale=1" alt="LaTeX: g(x)=f(x)-5" data-equation-content="g(x)=f(x)-5" data-ignore-a11y-check="" loading="lazy">, generate a new table of values for the transformed function <img class="equation_image" title="g(x)" src="https://optimadomi.instructure.com/equation_images/g(x)?scale=1" alt="LaTeX: g(x)" data-equation-content="g(x)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>This rule subtracts 5 from all y-values to shift the function down 5 units.</li>
+<li>New table of values for the transformed function <img class="equation_image" title="g(x)" src="https://optimadomi.instructure.com/equation_images/g(x)?scale=1" alt="LaTeX: g(x)" data-equation-content="g(x)" data-ignore-a11y-check="" loading="lazy">.</li>
+</ul>
+<table style="border-collapse: collapse; width: 12.2148%; height: 141px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.0336%; text-align: center;"><strong>x</strong></td>
+<td style="width: 50.0336%; text-align: center;"><strong>g(x)</strong></td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">-3</td>
+<td style="width: 50.0336%; text-align: center;">4</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">-2</td>
+<td style="width: 50.0336%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">0</td>
+<td style="width: 50.0336%; text-align: center;">-5</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">2</td>
+<td style="width: 50.0336%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">5</td>
+<td style="width: 50.0336%; text-align: center;">20</td>
+</tr>
+</tbody>
+</table>
+<h4><span style="color: #f7881e;"><br><br>Example 2</span></h4>
+<p>A graph of the parent function <img class="equation_image" title="f(x)=x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2?scale=1" alt="LaTeX: f(x)=x^2" data-equation-content="f(x)=x^2" data-ignore-a11y-check="" loading="lazy"> is shown.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/5q20spoavu?embed" width="400" height="400" loading="lazy"></iframe></p>
+<p>If the function is shifted horizontally 4 units right for the transformation <img class="equation_image" title="g(x)=f(x-4)" src="https://optimadomi.instructure.com/equation_images/g(x)%253Df(x-4)?scale=1" alt="LaTeX: g(x)=f(x-4)" data-equation-content="g(x)=f(x-4)" data-ignore-a11y-check="" loading="lazy">, generate a new graph for the transformed function <img class="equation_image" title="g(x)" src="https://optimadomi.instructure.com/equation_images/g(x)?scale=1" alt="LaTeX: g(x)" data-equation-content="g(x)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>This rule ADDS 4 to all x-values to shift the function 4 units right.</li>
+<li>Identify key points (-2,4), (-1,1), (0,0), (1,1), and (2,4).</li>
+<li>Add 4 to all x-values in the identified points. Plot the new points and connect to create the transformed quadratic function.</li>
+<li>New graph for the transformed function <img class="equation_image" title="g(x)" src="https://optimadomi.instructure.com/equation_images/g(x)?scale=1" alt="LaTeX: g(x)" data-equation-content="g(x)" data-ignore-a11y-check="" loading="lazy">.</li>
+<li><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/qngnycog9q?embed" width="400" height="400" loading="lazy"></iframe></li>
+</ul>
+<h4><span style="color: #f7881e;"><br><br>Example 3</span></h4>
+<p>The parent function <img class="equation_image" title="f(x)=x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2?scale=1" alt="LaTeX: f(x)=x^2" data-equation-content="f(x)=x^2" data-ignore-a11y-check="" loading="lazy"> is transformed by the rule <img class="equation_image" title="2\cdot f(x+1)" src="https://optimadomi.instructure.com/equation_images/2%255Ccdot%2520f(x%252B1)?scale=1" alt="LaTeX: 2\cdot f(x+1)" data-equation-content="2\cdot f(x+1)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Write a new function to represent the transformed function <img class="equation_image" title="g(x)" src="https://optimadomi.instructure.com/equation_images/g(x)?scale=1" alt="LaTeX: g(x)" data-equation-content="g(x)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Inside the parenthesis, <img class="equation_image" title="x+1" src="https://optimadomi.instructure.com/equation_images/x%252B1?scale=1" alt="LaTeX: x+1" data-equation-content="x+1" data-ignore-a11y-check="" loading="lazy"> represents a shift left 1 unit.</li>
+<li><img class="equation_image" title="f(x)=x^2 \\
+f(x+1)=(x+1)^2 \\" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2%2520%255C%255C%250Af(x%252B1)%253D(x%252B1)%255E2%2520%255C%255C?scale=1" alt="LaTeX: f(x)=x^2 \\
+f(x+1)=(x+1)^2 \\" data-equation-content="f(x)=x^2 \\
+f(x+1)=(x+1)^2 \\" data-ignore-a11y-check="" loading="lazy"></li>
+<li>The 2 outside the parenthesis represents a vertical stretch by a factor of 2.</li>
+<li><img class="equation_image" title="2\cdot f(x+1)=2(x+1)^2" src="https://optimadomi.instructure.com/equation_images/2%255Ccdot%2520f(x%252B1)%253D2(x%252B1)%255E2?scale=1" alt="LaTeX: 2\cdot f(x+1)=2(x+1)^2" data-equation-content="2\cdot f(x+1)=2(x+1)^2" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span></p>
+<p>Transformed function: <img class="equation_image" title="g(x)=2(x+1)^2" src="https://optimadomi.instructure.com/equation_images/g(x)%253D2(x%252B1)%255E2?scale=1" alt="LaTeX: g(x)=2(x+1)^2" data-equation-content="g(x)=2(x+1)^2" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="4049" data-end="4066"><strong><br><br>Conclusion</strong></h4>
+<p data-start="4068" data-end="4494">By applying transformations like shifting, stretching, or compressing, we can create new functions from the parent quadratic function. These transformations affect the graph, table of values, and the function's equation in predictable ways. Recognizing and applying the rules <img class="equation_image" title="f(x)+k" src="https://optimadomi.instructure.com/equation_images/f(x)%252Bk?scale=1" alt="LaTeX: f(x)+k" data-equation-content="f(x)+k" data-ignore-a11y-check="" loading="lazy">, <img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">, <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy">, and <img class="equation_image" title="f(x+k)" src="https://optimadomi.instructure.com/equation_images/f(x%252Bk)?scale=1" alt="LaTeX: f(x+k)" data-equation-content="f(x+k)" data-ignore-a11y-check="" loading="lazy"> allows us to build new models and understand how quadratic functions behave under change.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="2298" data-end="2400">1. How can you use a table, graph, or equation to create a transformed version of a quadratic function?</p>
+<p data-start="2298" data-end="2400"><span style="font-size: 1rem;">2. What steps are necessary to apply transformations to a function’s graph or table of values?</span></p>
+<p data-start="2298" data-end="2400"><span style="font-size: 1rem;">3. How do the changes in an equation translate into changes in a graph or data table?</span></p>
+<p data-start="2298" data-end="2400"><span style="font-size: 1rem;">4. What are some strategies for determining whether a transformation is vertical or horizontal?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.05 &middot; Creating Transformed Functions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

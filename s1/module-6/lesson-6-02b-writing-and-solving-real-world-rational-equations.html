@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.02b Writing and Solving Real-World Rational Equations</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Rational Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.02b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.02b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Writing and Solving Real-World Rational Equations</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p data-start="2004" data-end="2117"><strong data-start="2004" data-end="2019">Denominator:</strong>&nbsp;The part of a fraction or rational expression below the fraction bar that indicates division.</p>
+<p data-start="2120" data-end="2201"><strong data-start="2120" data-end="2132">Equation:</strong>&nbsp;A mathematical statement showing that two expressions are equal.</p>
+<p data-start="2204" data-end="2320"><strong data-start="2204" data-end="2223">Excluded Values:</strong>&nbsp;Values that make a denominator zero and are not part of the domain of a rational expression.</p>
+<p data-start="2323" data-end="2457"><strong data-start="2323" data-end="2346">Extraneous Solution:</strong>&nbsp;A value that appears to be a solution when solving an equation but does not satisfy the original equation.</p>
+<p data-start="2460" data-end="2602"><strong data-start="2460" data-end="2494">Least Common Denominator (LCD):</strong>&nbsp;The smallest expression that is a common multiple of all denominators in a set of rational expressions.</p>
+<p data-start="2605" data-end="2721"><strong data-start="2605" data-end="2618">Numerator:</strong>&nbsp;The part of a fraction or rational expression above the fraction bar that represents the dividend.</p>
+<p data-start="2724" data-end="2809"><strong data-start="2724" data-end="2745">Rational Equation:</strong>&nbsp;An equation that contains one or more rational expressions.</p>
+<p data-start="2812" data-end="2911"><strong data-start="2812" data-end="2835">Rational Expression:</strong>&nbsp;A fraction in which the numerator and denominator are both polynomials.</p>
+<p data-start="2914" data-end="3028"><strong data-start="2914" data-end="2926">Simplify:</strong>&nbsp;To reduce an expression to its simplest form by combining like terms or canceling common factors.</p>
+<p data-start="3031" data-end="3102"><strong data-start="3031" data-end="3043">Solution:</strong>&nbsp;The value of the variable that makes an equation true.</p>
+<p data-start="3105" data-end="3221"><strong data-start="3105" data-end="3124">Viable Solution:</strong>&nbsp;A solution that is valid both mathematically and within the context of a real-world problem.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p data-start="326" data-end="642">In Algebra 2, you’ve learned how to simplify, add, subtract, multiply, and divide rational expressions. The next step is to write and solve equations that include rational expressions. A rational equation is an equation that contains one or more fractions with polynomials in the numerator and denominator.</p>
+<p data-start="644" data-end="1062">To solve these types of equations, we use strategies similar to those used when working with numerical fractions — but with extra care. Because denominators can include variables, we must always find and state excluded values (the values that make any denominator zero), and check for extraneous solutions (solutions that appear valid algebraically but make a denominator undefined in the original equation).</p>
+<p data-start="1064" data-end="1342">Rational equations appear in many real-world contexts, such as work-rate problems, speed and distance relationships, and proportional reasoning. Understanding how to solve them prepares you to reason through realistic problem situations involving rates, proportions, and change.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Rational Equations in One Variable</strong></h4>
+<p data-start="1403" data-end="1455">A rational equation can take several forms, such as:</p>
+<ul data-start="1457" data-end="1774">
+<li data-start="1457" data-end="1558">
+<p data-start="1459" data-end="1520">A <strong data-start="1461" data-end="1475">proportion</strong>, where two rational expressions are equal.</p>
+</li>
+<li data-start="1457" data-end="1558">A sum or difference of rational expressions is equal to another expression.</li>
+</ul>
+<h4 data-start="1825" data-end="1869"><strong data-start="1829" data-end="1869"><br><br>Steps for Writing and Solving Rational Equations in Proportion Form</strong></h4>
+<ol data-start="1871" data-end="2386">
+<li data-start="1871" data-end="1953"><strong data-start="1874" data-end="1903">Write a rational equation to represent the situation.</strong></li>
+<li data-start="1871" data-end="1953">
+<p data-start="1874" data-end="1953"><strong data-start="1874" data-end="1903">Determine excluded values</strong> — Find any values that make a denominator zero.</p>
+</li>
+<li data-start="1954" data-end="2092">
+<p data-start="1957" data-end="2092"><strong data-start="1957" data-end="2000">Factor Each Rational Expression</strong> — Factor all numerators and denominators.</p>
+</li>
+<li data-start="2093" data-end="2174">
+<p data-start="2096" data-end="2174"><strong data-start="2096" data-end="2118">Cancel Common Factors</strong> in the numerator and denominator in each rational expression.</p>
+</li>
+<li data-start="2093" data-end="2174"><strong>Cross-multiply</strong> what is left after simplifying each expression.</li>
+<li data-start="2175" data-end="2246">
+<p data-start="2178" data-end="2246"><strong data-start="2178" data-end="2190">Multiply</strong> and solve the resulting linear or quadratic equation.</p>
+</li>
+<li data-start="2247" data-end="2342">
+<p data-start="2250" data-end="2342"><strong data-start="2250" data-end="2273">Check all solutions</strong> in the original equation to identify any <strong data-start="2315" data-end="2339">extraneous solutions</strong>.</p>
+</li>
+</ol>
+<ul>
+<li style="list-style-type: none;">
+<ul style="list-style-type: circle;">
+<li>If any values found in Step 1 are algebraic solutions, discard them.</li>
+<li>Check any remaining solutions in the original equation.</li>
+</ul>
+</li>
+</ul>
+<p data-start="2346" data-end="2386"><strong data-start="2346" data-end="2385">State the final, viable solution(s) as a solution set in { }.</strong></p>
+</div>
+<p data-start="1064" data-end="1342">&nbsp;</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Extraneous Solution to a Rational Equation</strong></h4>
+<p><span>An&nbsp;</span><strong>extraneous solution to a rational equation</strong><span>&nbsp;is an algebraic solution that would cause any of the expressions in the original equation to be undefined.</span></p>
+<p><span>We note any possible extraneous solutions, \(c\), by writing \(x\neq c\)<span style="font-family: math;">&nbsp;</span>next to the equation.</span></p>
+<p><span>Example:</span></p>
+<p><span>\(\frac{x}{x+2}=5\) has an extraneous solution where \(x+2\neq 0\) or \(x\neq -2\) since \(-2\) would make the denominator 0, which creates an undefined expression.</span></p>
+</div>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;">Example 1</span></h4>
+<p data-start="1064" data-end="1342">When pediatricians prescribe acetaminophen to children, they prescribe 5 milliliters (ml) of acetaminophen for every 25 pounds of the child's weight.</p>
+<p data-start="1064" data-end="1342">If Zoe weighs 80 pounds, how many milliliters of acetaminophen will her doctor prescribe?</p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">Identify what we have and what we are looking for.</p>
+<p data-start="1064" data-end="1342">We know that you prescribe 5 ml for every 25 pounds. The child weighs 80 pounds, and we need to know how much to prescribe (x). We can create a proportion of the ratio ml to pounds.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{ml}{pounds}=\frac{ml}{pounds}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bml%257D%257Bpounds%257D%253D%255Cfrac%257Bml%257D%257Bpounds%257D?scale=1" alt="LaTeX: \Large \frac{ml}{pounds}=\frac{ml}{pounds}" data-equation-content="\Large \frac{ml}{pounds}=\frac{ml}{pounds}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{5}{25}=\frac{x}{80}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B5%257D%257B25%257D%253D%255Cfrac%257Bx%257D%257B80%257D?scale=1" alt="LaTeX: \Large \frac{5}{25}=\frac{x}{80}" data-equation-content="\Large \frac{5}{25}=\frac{x}{80}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342">Now, we identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">We have no variables in denominators. So, there are no excluded values.</li>
+</ul>
+<p>Now, we will cross-multiply.</p>
+<p><img class="equation_image" title="\Large \frac{5}{25}=\frac{x}{80} \\
+x\cdot 25=5\cdot80" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B5%257D%257B25%257D%253D%255Cfrac%257Bx%257D%257B80%257D%2520%255C%255C%250Ax%255Ccdot%252025%253D5%255Ccdot80?scale=1" alt="LaTeX: \Large \frac{5}{25}=\frac{x}{80} \\
+x\cdot 25=5\cdot80" data-equation-content="\Large \frac{5}{25}=\frac{x}{80} \\
+x\cdot 25=5\cdot80" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;x(25)=5(80) \\
+25x=400 \\
+\underline{25x}=\underline{400} \\
+25\quad\quad 25 \\
+x=16
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526x(25)%253D5(80)%2520%255C%255C%250A25x%253D400%2520%255C%255C%250A%255Cunderline%257B25x%257D%253D%255Cunderline%257B400%257D%2520%255C%255C%250A25%255Cquad%255Cquad%252025%2520%255C%255C%250Ax%253D16%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;x(25)=5(80) \\
+25x=400 \\
+\underline{25x}=\underline{400} \\
+25\quad\quad 25 \\
+x=16
+\end{array}" data-equation-content="\begin{array}
+&amp;x(25)=5(80) \\
+25x=400 \\
+\underline{25x}=\underline{400} \\
+25\quad\quad 25 \\
+x=16
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>No excluded values.</li>
+<li>Check the solution to ensure it is viable.</li>
+<li><img class="equation_image" title="\Large \frac{5}{25}=\frac{x}{80} \\
+where\; x=16 \\
+\frac{5}{25}=\frac{16}{80} \\
+\frac{1}{5}=\frac{1}{5} \; \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B5%257D%257B25%257D%253D%255Cfrac%257Bx%257D%257B80%257D%2520%255C%255C%250Awhere%255C%253B%2520x%253D16%2520%255C%255C%250A%255Cfrac%257B5%257D%257B25%257D%253D%255Cfrac%257B16%257D%257B80%257D%2520%255C%255C%250A%255Cfrac%257B1%257D%257B5%257D%253D%255Cfrac%257B1%257D%257B5%257D%2520%255C%253B%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \Large \frac{5}{25}=\frac{x}{80} \\
+where\; x=16 \\
+\frac{5}{25}=\frac{16}{80} \\
+\frac{1}{5}=\frac{1}{5} \; \textcolor{green}{True}" data-equation-content="\Large \frac{5}{25}=\frac{x}{80} \\
+where\; x=16 \\
+\frac{5}{25}=\frac{16}{80} \\
+\frac{1}{5}=\frac{1}{5} \; \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>The solution is \(x=16\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> The pediatrician would prescribe 16 ml of acetaminophen to Zoe.</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 2</span></h4>
+<p data-start="1064" data-end="1342">For every 1 kilogram (kg) of a child's weight, pediatricians prescribe 15 milligrams (mg) of a fever reducer.</p>
+<p data-start="1064" data-end="1342">If Isabella weighs 12 kg, how many milligrams of the fever reducer will the pediatrician prescribe?</p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">Identify what we have and what we are looking for.</p>
+<p data-start="1064" data-end="1342">We know that for each kg of weight, you prescribe 15 mg of fever reducer. We know that Isabella weighs 12 kg, and we need to know how many mg to give, x.</p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{kg}{mg}=\frac{kg}{mg}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bkg%257D%257Bmg%257D%253D%255Cfrac%257Bkg%257D%257Bmg%257D?scale=1" alt="LaTeX: \Large \frac{kg}{mg}=\frac{kg}{mg}" data-equation-content="\Large \frac{kg}{mg}=\frac{kg}{mg}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342"><img class="equation_image" title="\Large \frac{1}{15}=\frac{12}{x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B1%257D%257B15%257D%253D%255Cfrac%257B12%257D%257Bx%257D?scale=1" alt="LaTeX: \Large \frac{1}{15}=\frac{12}{x}" data-equation-content="\Large \frac{1}{15}=\frac{12}{x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="1064" data-end="1342">Now, we identify any excluded values by setting any variables in the denominator not equal to 0.</p>
+<ul>
+<li data-start="1064" data-end="1342">\(x\neq 0\)</li>
+</ul>
+<p>Now, we will cross-multiply.</p>
+<p><img class="equation_image" title="\Large \frac{1}{15}=\frac{12}{x} \\
+1\cdot x=12\cdot15" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B1%257D%257B15%257D%253D%255Cfrac%257B12%257D%257Bx%257D%2520%255C%255C%250A1%255Ccdot%2520x%253D12%255Ccdot15?scale=1" alt="LaTeX: \Large \frac{1}{15}=\frac{12}{x} \\
+1\cdot x=12\cdot15" data-equation-content="\Large \frac{1}{15}=\frac{12}{x} \\
+1\cdot x=12\cdot15" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;1x=12(15) \\
+x=180
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25261x%253D12(15)%2520%255C%255C%250Ax%253D180%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;1x=12(15) \\
+x=180
+\end{array}" data-equation-content="\begin{array}
+&amp;1x=12(15) \\
+x=180
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>\(x\neq 0\).</li>
+<li>Check the solution to ensure it is viable.</li>
+<li><img class="equation_image" title="\Large \frac{1}{15}=\frac{12}{x} \\
+where\; x=180 \\
+\frac{1}{15}=\frac{12}{180} \\
+\frac{1}{15}=\frac{1}{15} \; \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B1%257D%257B15%257D%253D%255Cfrac%257B12%257D%257Bx%257D%2520%255C%255C%250Awhere%255C%253B%2520x%253D180%2520%255C%255C%250A%255Cfrac%257B1%257D%257B15%257D%253D%255Cfrac%257B12%257D%257B180%257D%2520%255C%255C%250A%255Cfrac%257B1%257D%257B15%257D%253D%255Cfrac%257B1%257D%257B15%257D%2520%255C%253B%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \Large \frac{1}{15}=\frac{12}{x} \\
+where\; x=180 \\
+\frac{1}{15}=\frac{12}{180} \\
+\frac{1}{15}=\frac{1}{15} \; \textcolor{green}{True}" data-equation-content="\Large \frac{1}{15}=\frac{12}{x} \\
+where\; x=180 \\
+\frac{1}{15}=\frac{12}{180} \\
+\frac{1}{15}=\frac{1}{15} \; \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p>The solution is \(x=180\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> You would prescribe 150 mg of a fever reducer to Isabella.</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p data-start="1064" data-end="1342">An airplane can fly 200 miles into a 30 milesperhour (mph) headwind in the same amount of time it takes to fly 300 miles with a 30 mph tailwind. What is the speed of the airplane?</p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">First, we need to consider that we are using the \(d=r\cdot t\) as distance = rate x times. However, we are looking at equal times. So, we will begin by rearranging the formula to show what time equals.</p>
+<p data-start="1064" data-end="1342">\(t=\Large \frac{D}{r}\)</p>
+<p>Now, let's look at a diagram to help us understand headwind versus tailwind and how this affects an airplane's speed.</p>
+<p><img id="1037540" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L02bIMGAirplaneSpeed.png" alt="MAT11M06L02bIMGAirplaneSpeed.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1037540" data-api-returntype="File" loading="lazy"></p>
+<p>We are looking for the speed of the airplane.</p>
+<ul>
+<li>When the plane flies with the wind, the wind increases its speed.</li>
+<li>So, the rate of the airplane flying with a tailwind for 300 miles is \(r+30\)</li>
+<li>When the plane flies against the wind, the wind decreases its speed.</li>
+<li>The rate of the airplane flying into headwind for 200 miles is \(r-30\)</li>
+</ul>
+<p>Now, we can identify the distance and create expressions for the time it takes each way using \(t=\Large \frac{D}{r}\).</p>
+<ul>
+<li>The distance it is flying is \(D=300\)</li>
+<li>Therfore, the time it takes is \(t=\Large \frac{300}{r+30}\)</li>
+<li>The distance flying is \(D=200\)</li>
+<li>Therefore, the time it takes for that is \(t=\Large \frac{200}{r-30}\)</li>
+</ul>
+<p>Using the expressions we have created above, we can now set up a proportion since it takes them the same time.</p>
+<p><img class="equation_image" title="\Large \frac{300}{r+30}=\frac{200}{r-30}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B300%257D%257Br%252B30%257D%253D%255Cfrac%257B200%257D%257Br-30%257D?scale=1" alt="LaTeX: \Large \frac{300}{r+30}=\frac{200}{r-30}" data-equation-content="\Large \frac{300}{r+30}=\frac{200}{r-30}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Using this equation, we can cross-multiply to get a new equation.</p>
+<p><img class="equation_image" title="\Large \frac{300}{r+30}=\frac{200}{r-30} \\
+200(r+30)=300(r-30)" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B300%257D%257Br%252B30%257D%253D%255Cfrac%257B200%257D%257Br-30%257D%2520%255C%255C%250A200(r%252B30)%253D300(r-30)?scale=1" alt="LaTeX: \Large \frac{300}{r+30}=\frac{200}{r-30} \\
+200(r+30)=300(r-30)" data-equation-content="\Large \frac{300}{r+30}=\frac{200}{r-30} \\
+200(r+30)=300(r-30)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;200(r+30)=300(r-30) \\
+200r +6000=300r-9000 \\
+-200r\quad\quad\;\; -200r \\
+\hline
+6000=100r-9000 \\
++9000\quad\quad\quad +9000 \\
+\hline
+15000=100r \\
+\underline{15000}=\underline{100r} \\
+100 \quad\quad 100 \\
+r=150
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%2526200(r%252B30)%253D300(r-30)%2520%255C%255C%250A200r%2520%252B6000%253D300r-9000%2520%255C%255C%250A-200r%255Cquad%255Cquad%255C%253B%255C%253B%2520-200r%2520%255C%255C%250A%255Chline%250A6000%253D100r-9000%2520%255C%255C%250A%252B9000%255Cquad%255Cquad%255Cquad%2520%252B9000%2520%255C%255C%250A%255Chline%250A15000%253D100r%2520%255C%255C%250A%255Cunderline%257B15000%257D%253D%255Cunderline%257B100r%257D%2520%255C%255C%250A100%2520%255Cquad%255Cquad%2520100%2520%255C%255C%250Ar%253D150%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;200(r+30)=300(r-30) \\
+200r +6000=300r-9000 \\
+-200r\quad\quad\;\; -200r \\
+\hline
+6000=100r-9000 \\
++9000\quad\quad\quad +9000 \\
+\hline
+15000=100r \\
+\underline{15000}=\underline{100r} \\
+100 \quad\quad 100 \\
+r=150
+\end{array}" data-equation-content="\begin{array}
+&amp;200(r+30)=300(r-30) \\
+200r +6000=300r-9000 \\
+-200r\quad\quad\;\; -200r \\
+\hline
+6000=100r-9000 \\
++9000\quad\quad\quad +9000 \\
+\hline
+15000=100r \\
+\underline{15000}=\underline{100r} \\
+100 \quad\quad 100 \\
+r=150
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(r\neq -30, 30\)</li>
+<li>Substitute in \(r=150\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="\frac{300}{r+30}=\frac{200}{r-30} \\
+r=150 \\
+\frac{300}{150+30}=\frac{200}{150-30} \\
+\frac{300}{180}=\frac{200}{120} \\
+\frac{5}{3} = \frac{5}{3}\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B300%257D%257Br%252B30%257D%253D%255Cfrac%257B200%257D%257Br-30%257D%2520%255C%255C%250Ar%253D150%2520%255C%255C%250A%255Cfrac%257B300%257D%257B150%252B30%257D%253D%255Cfrac%257B200%257D%257B150-30%257D%2520%255C%255C%250A%255Cfrac%257B300%257D%257B180%257D%253D%255Cfrac%257B200%257D%257B120%257D%2520%255C%255C%250A%255Cfrac%257B5%257D%257B3%257D%2520%253D%2520%255Cfrac%257B5%257D%257B3%257D%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \frac{300}{r+30}=\frac{200}{r-30} \\
+r=150 \\
+\frac{300}{150+30}=\frac{200}{150-30} \\
+\frac{300}{180}=\frac{200}{120} \\
+\frac{5}{3} = \frac{5}{3}\quad \textcolor{green}{True}" data-equation-content="\frac{300}{r+30}=\frac{200}{r-30} \\
+r=150 \\
+\frac{300}{150+30}=\frac{200}{150-30} \\
+\frac{300}{180}=\frac{200}{120} \\
+\frac{5}{3} = \frac{5}{3}\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Since we find that \(\Large \frac{5}{3}=\frac{5}{3}\) is a true statement, the solution \(r=150\) is viable.</li>
+</ul>
+<p>The solution is \(r=150\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> The speed of the airplane is 150 mph.</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br></span></h4>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;">Example 4</span></h4>
+<p data-start="1064" data-end="1342">Jazmine trained for 3 hours on Saturday. She ran 8 miles and then biked 24 miles. Her biking speed is 4 mph faster than her running speed. What is her running speed?</p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">Let's identify what we know and what we are looking for. We know she trained for a total of 3 hours. So, \(t=3\). She ran for 8 miles, where \(d=8\) for running, and biked 24 miles, where \(d=24\) for biking.</p>
+<p data-start="1064" data-end="1342">We need to know her running speed. So, we will call this \(r\). We know her biking speed is 4 mph faster. So, we can call this \(r+4\).</p>
+<p data-start="1064" data-end="1342">We need to consider that we are using the \(d=r\cdot t\) as distance = rate x times. However, we are looking at the total time. So, we will begin by rearranging the formula to show what time equals.</p>
+<p data-start="1064" data-end="1342">\(t=\Large \frac{D}{r}\)</p>
+<p>Now, let's look at a diagram to help us visualize her training.</p>
+<p><img id="1037668" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L02bIMGTraining.png" alt="MAT11M06L02bIMGTraining.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1037668" data-api-returntype="File" loading="lazy"></p>
+<p>We are looking for Jazimine's running speed.</p>
+<ul>
+<li>We know her running speed can be defined by the variable \(r\).</li>
+<li>Since her biking speed is 4 mph faster, that can be defined as \(r+4\)</li>
+</ul>
+<p>Now, we can identify the distance and create expressions for the time it takes each to complete each part of her training.</p>
+<ul>
+<li>The distance she ran is \(D=8\).</li>
+<li>This makes the time she spent running \(t=\Large \frac{8}{r}\).</li>
+<li>The distance she biked is \(D=24\).</li>
+<li>This makes the time she spent running \(\Large \frac{24}{r+4}\).</li>
+</ul>
+<p>Using the expressions we have created above, we can now set up a rational equation. The total time spent training was 3 hours, and she completed 2 activities during training.</p>
+<p><img class="equation_image" title="3=\Large \frac{8}{r}+\frac{24}{r+4}" src="https://optimadomi.instructure.com/equation_images/3%253D%255CLarge%2520%255Cfrac%257B8%257D%257Br%257D%252B%255Cfrac%257B24%257D%257Br%252B4%257D?scale=1" alt="LaTeX: 3=\Large \frac{8}{r}+\frac{24}{r+4}" data-equation-content="3=\Large \frac{8}{r}+\frac{24}{r+4}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Since the denominators are different, the LCD will be the product of them; \(r(r+4)\).</p>
+<p>We will multiply the whole equation by the LCD to eliminate the fractions.</p>
+<p><img class="equation_image" title="r(r+4)\cdot (3=\Large \frac{8}{r}+\frac{24}{r+4}) \cdot r(r+4) \\
+r(r+4)\cdot 3 = r(r+4)\cdot \frac{8}{r} + r(r+4)\cdot \frac{24}{r+4} \\
+3r(r+4)= \cancel{r}(r+4)\cdot \frac{8}{\cancel{r}} + r\cancel{(r+4)}\cdot \frac{24}{\cancel{r+4}} \\
+3r(r+4)=8(r+4)+24(r)" src="https://optimadomi.instructure.com/equation_images/r(r%252B4)%255Ccdot%2520(3%253D%255CLarge%2520%255Cfrac%257B8%257D%257Br%257D%252B%255Cfrac%257B24%257D%257Br%252B4%257D)%2520%255Ccdot%2520r(r%252B4)%2520%255C%255C%250Ar(r%252B4)%255Ccdot%25203%2520%253D%2520r(r%252B4)%255Ccdot%2520%255Cfrac%257B8%257D%257Br%257D%2520%252B%2520r(r%252B4)%255Ccdot%2520%255Cfrac%257B24%257D%257Br%252B4%257D%2520%255C%255C%250A3r(r%252B4)%253D%2520%255Ccancel%257Br%257D(r%252B4)%255Ccdot%2520%255Cfrac%257B8%257D%257B%255Ccancel%257Br%257D%257D%2520%252B%2520r%255Ccancel%257B(r%252B4)%257D%255Ccdot%2520%255Cfrac%257B24%257D%257B%255Ccancel%257Br%252B4%257D%257D%2520%255C%255C%250A3r(r%252B4)%253D8(r%252B4)%252B24(r)?scale=1" alt="LaTeX: r(r+4)\cdot (3=\Large \frac{8}{r}+\frac{24}{r+4}) \cdot r(r+4) \\
+r(r+4)\cdot 3 = r(r+4)\cdot \frac{8}{r} + r(r+4)\cdot \frac{24}{r+4} \\
+3r(r+4)= \cancel{r}(r+4)\cdot \frac{8}{\cancel{r}} + r\cancel{(r+4)}\cdot \frac{24}{\cancel{r+4}} \\
+3r(r+4)=8(r+4)+24(r)" data-equation-content="r(r+4)\cdot (3=\Large \frac{8}{r}+\frac{24}{r+4}) \cdot r(r+4) \\
+r(r+4)\cdot 3 = r(r+4)\cdot \frac{8}{r} + r(r+4)\cdot \frac{24}{r+4} \\
+3r(r+4)= \cancel{r}(r+4)\cdot \frac{8}{\cancel{r}} + r\cancel{(r+4)}\cdot \frac{24}{\cancel{r+4}} \\
+3r(r+4)=8(r+4)+24(r)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;3r(r+4)=8(r+4)+24(r) \\
+3r^2+12r=8r+32+24r \\
+3r^2+12r=32r+32 \\
+\quad -32r -32\; -32r-32 \\
+\hline
+3r^2-20r-32=0
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%25263r(r%252B4)%253D8(r%252B4)%252B24(r)%2520%255C%255C%250A3r%255E2%252B12r%253D8r%252B32%252B24r%2520%255C%255C%250A3r%255E2%252B12r%253D32r%252B32%2520%255C%255C%250A%255Cquad%2520-32r%2520-32%255C%253B%2520-32r-32%2520%255C%255C%250A%255Chline%250A3r%255E2-20r-32%253D0%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;3r(r+4)=8(r+4)+24(r) \\
+3r^2+12r=8r+32+24r \\
+3r^2+12r=32r+32 \\
+\quad -32r -32\; -32r-32 \\
+\hline
+3r^2-20r-32=0
+\end{array}" data-equation-content="\begin{array}
+&amp;3r(r+4)=8(r+4)+24(r) \\
+3r^2+12r=8r+32+24r \\
+3r^2+12r=32r+32 \\
+\quad -32r -32\; -32r-32 \\
+\hline
+3r^2-20r-32=0
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now that we have a quadratic, we need to apply factoring techniques to solve.</p>
+<p><img class="equation_image" title="3r^2-20r-32=0 \\
+\textcolor{red}{3\cdot -32=-96} \\
+\textcolor{blue}{4\cdot -24=-96\; and\; 4+-24=-20} \\
+3r^2+4r+-24r-32=0 \\
+(3r^2+4r)+(-24r-32)=0 \\
+r(3r+4)-8(3r+4)=0 \\
+(3r+4)(r-8) = 0 \\
+3r+4=0\; or\; r-8=0 \\
+r=-\frac{4}{3}\; or\; r=8" src="https://optimadomi.instructure.com/equation_images/3r%255E2-20r-32%253D0%2520%255C%255C%250A%255Ctextcolor%257Bred%257D%257B3%255Ccdot%2520-32%253D-96%257D%2520%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B4%255Ccdot%2520-24%253D-96%255C%253B%2520and%255C%253B%25204%252B-24%253D-20%257D%2520%255C%255C%250A3r%255E2%252B4r%252B-24r-32%253D0%2520%255C%255C%250A(3r%255E2%252B4r)%252B(-24r-32)%253D0%2520%255C%255C%250Ar(3r%252B4)-8(3r%252B4)%253D0%2520%255C%255C%250A(3r%252B4)(r-8)%2520%253D%25200%2520%255C%255C%250A3r%252B4%253D0%255C%253B%2520or%255C%253B%2520r-8%253D0%2520%255C%255C%250Ar%253D-%255Cfrac%257B4%257D%257B3%257D%255C%253B%2520or%255C%253B%2520r%253D8?scale=1" alt="LaTeX: 3r^2-20r-32=0 \\
+\textcolor{red}{3\cdot -32=-96} \\
+\textcolor{blue}{4\cdot -24=-96\; and\; 4+-24=-20} \\
+3r^2+4r+-24r-32=0 \\
+(3r^2+4r)+(-24r-32)=0 \\
+r(3r+4)-8(3r+4)=0 \\
+(3r+4)(r-8) = 0 \\
+3r+4=0\; or\; r-8=0 \\
+r=-\frac{4}{3}\; or\; r=8" data-equation-content="3r^2-20r-32=0 \\
+\textcolor{red}{3\cdot -32=-96} \\
+\textcolor{blue}{4\cdot -24=-96\; and\; 4+-24=-20} \\
+3r^2+4r+-24r-32=0 \\
+(3r^2+4r)+(-24r-32)=0 \\
+r(3r+4)-8(3r+4)=0 \\
+(3r+4)(r-8) = 0 \\
+3r+4=0\; or\; r-8=0 \\
+r=-\frac{4}{3}\; or\; r=8" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(r\neq -4,0\).</li>
+<li>We also need to consider that r is a speed. One answer is a negative value and that does not make sense in the context.</li>
+<li>While \(r=-\frac{3}{4}\) might give a true statement, it is NOT viable in the context of the problem.</li>
+<li>Substitute in \(r=8\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="3=\frac{8}{r}+\frac{24}{r+4} \\
+r=8 \\
+3=\frac{8}{8}+\frac{24}{8+4} \\
+3=1+\frac{24}{12} \\
+3=1+2 \\
+3 = 3\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/3%253D%255Cfrac%257B8%257D%257Br%257D%252B%255Cfrac%257B24%257D%257Br%252B4%257D%2520%255C%255C%250Ar%253D8%2520%255C%255C%250A3%253D%255Cfrac%257B8%257D%257B8%257D%252B%255Cfrac%257B24%257D%257B8%252B4%257D%2520%255C%255C%250A3%253D1%252B%255Cfrac%257B24%257D%257B12%257D%2520%255C%255C%250A3%253D1%252B2%2520%255C%255C%250A3%2520%253D%25203%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: 3=\frac{8}{r}+\frac{24}{r+4} \\
+r=8 \\
+3=\frac{8}{8}+\frac{24}{8+4} \\
+3=1+\frac{24}{12} \\
+3=1+2 \\
+3 = 3\quad \textcolor{green}{True}" data-equation-content="3=\frac{8}{r}+\frac{24}{r+4} \\
+r=8 \\
+3=\frac{8}{8}+\frac{24}{8+4} \\
+3=1+\frac{24}{12} \\
+3=1+2 \\
+3 = 3\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Since we find that \(3=3\) is a true statement, the solution \(r=8\) is viable and makes sense in the context of the problem.</li>
+</ul>
+<p>The solution is \(r=8\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Jazmine's running speed is 8mph.</p>
+<h4 data-start="1064" data-end="1342"><span style="color: #f6a50d;"><br><br>Example 5</span></h4>
+<p data-start="1064" data-end="1342">Hamilton rode his bike downhill 12 miles on the river trail from his house to the ocean. Then he rode uphill to return home. His uphill speed was 8 miles per hour slower than his downhill speed. It took him 2 hours longer to get home than it took him to get to the ocean. Find Hamilton's downhill speed.</p>
+<p data-start="1064" data-end="1342"><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p data-start="1064" data-end="1342">Let's identify what we know and what we are looking for. We know he biked a total distance of 12 miles each way; \(D=12\).</p>
+<p data-start="1064" data-end="1342">We need to know his downhill speed, which we can define as \(r\). We know his uphill speed was 8 mph slower, which we can define as \(r-8\).</p>
+<p data-start="1064" data-end="1342">We know his time coming back was 2 hours longer. This will mean we will add 2 hours to his return trip.</p>
+<p data-start="1064" data-end="1342">We need to consider that we are using the \(d=r\cdot t\) as distance = rate x times. However, we are looking at the total time. So, we will begin by rearranging the formula to show what time equals.</p>
+<p data-start="1064" data-end="1342">\(t=\Large \frac{D}{r}\)</p>
+<p>Now, we can identify the distance and create expressions for the time it takes each to complete each part of her training.</p>
+<ul>
+<li>The distance he rode each way is \(D=12\).</li>
+<li>His trip to the ocean can be defined as \(t=\Large \frac{12}{r}\).</li>
+<li>His return trip can be defined as \(t={\Large \frac{12}{r-8}}+2\) since it took him 2 hours longer.</li>
+</ul>
+<p>Using the expressions we have created above, we can now set up a rational equation by equaling the two expressions.</p>
+<p><img class="equation_image" title="\Large \frac{12}{r-8}=\frac{12}{r}+2" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B12%257D%257Br-8%257D%253D%255Cfrac%257B12%257D%257Br%257D%252B2?scale=1" alt="LaTeX: \Large \frac{12}{r-8}=\frac{12}{r}+2" data-equation-content="\Large \frac{12}{r-8}=\frac{12}{r}+2" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Since the denominators are different, the LCD will be the product of them; \(r(r-8)\).</p>
+<p>We will multiply the whole equation by the LCD to eliminate the fractions.</p>
+<p><img class="equation_image" title="r(r-8)\cdot ({\Large \frac{12}{r-8}}={\Large \frac{12}{r}}+2) \cdot r(r-8) \\
+r(r-8)\cdot {\Large\frac{12}{r-8}} = r(r-8)\cdot {\Large\frac{12}{r}} + r(r-8)\cdot 2 \\
+r\cancel{(r-8)}\cdot \frac{12}{\cancel{r-8}}= \cancel{r}(r-8)\cdot \frac{12}{\cancel{r}} + 2r(r-8) \\
+12(r)=12(r-8)+2r(r-8)" src="https://optimadomi.instructure.com/equation_images/r(r-8)%255Ccdot%2520(%257B%255CLarge%2520%255Cfrac%257B12%257D%257Br-8%257D%257D%253D%257B%255CLarge%2520%255Cfrac%257B12%257D%257Br%257D%257D%252B2)%2520%255Ccdot%2520r(r-8)%2520%255C%255C%250Ar(r-8)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B12%257D%257Br-8%257D%257D%2520%253D%2520r(r-8)%255Ccdot%2520%257B%255CLarge%255Cfrac%257B12%257D%257Br%257D%257D%2520%252B%2520r(r-8)%255Ccdot%25202%2520%255C%255C%250Ar%255Ccancel%257B(r-8)%257D%255Ccdot%2520%255Cfrac%257B12%257D%257B%255Ccancel%257Br-8%257D%257D%253D%2520%255Ccancel%257Br%257D(r-8)%255Ccdot%2520%255Cfrac%257B12%257D%257B%255Ccancel%257Br%257D%257D%2520%252B%25202r(r-8)%2520%255C%255C%250A12(r)%253D12(r-8)%252B2r(r-8)?scale=1" alt="LaTeX: r(r-8)\cdot ({\Large \frac{12}{r-8}}={\Large \frac{12}{r}}+2) \cdot r(r-8) \\
+r(r-8)\cdot {\Large\frac{12}{r-8}} = r(r-8)\cdot {\Large\frac{12}{r}} + r(r-8)\cdot 2 \\
+r\cancel{(r-8)}\cdot \frac{12}{\cancel{r-8}}= \cancel{r}(r-8)\cdot \frac{12}{\cancel{r}} + 2r(r-8) \\
+12(r)=12(r-8)+2r(r-8)" data-equation-content="r(r-8)\cdot ({\Large \frac{12}{r-8}}={\Large \frac{12}{r}}+2) \cdot r(r-8) \\
+r(r-8)\cdot {\Large\frac{12}{r-8}} = r(r-8)\cdot {\Large\frac{12}{r}} + r(r-8)\cdot 2 \\
+r\cancel{(r-8)}\cdot \frac{12}{\cancel{r-8}}= \cancel{r}(r-8)\cdot \frac{12}{\cancel{r}} + 2r(r-8) \\
+12(r)=12(r-8)+2r(r-8)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply and solve the resulting equation.</p>
+<p><img class="equation_image" title="\begin{array}
+&amp;12(r)=12(r-8)+2r(r-8) \\
+12r=12r-96+2r^2-16r \\
+12r=-4r-96+2r^2 \\
+-12r-12r \\
+\hline
+0=2r^2-16r-96
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%250A%252612(r)%253D12(r-8)%252B2r(r-8)%2520%255C%255C%250A12r%253D12r-96%252B2r%255E2-16r%2520%255C%255C%250A12r%253D-4r-96%252B2r%255E2%2520%255C%255C%250A-12r-12r%2520%255C%255C%250A%255Chline%250A0%253D2r%255E2-16r-96%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}
+&amp;12(r)=12(r-8)+2r(r-8) \\
+12r=12r-96+2r^2-16r \\
+12r=-4r-96+2r^2 \\
+-12r-12r \\
+\hline
+0=2r^2-16r-96
+\end{array}" data-equation-content="\begin{array}
+&amp;12(r)=12(r-8)+2r(r-8) \\
+12r=12r-96+2r^2-16r \\
+12r=-4r-96+2r^2 \\
+-12r-12r \\
+\hline
+0=2r^2-16r-96
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Now that we have a quadratic, we need to apply factoring techniques to solve. We can begin by dividing the whole equation by 2 to simplify it before factoring.</p>
+<p><img class="equation_image" title="(0=2r^2-16r-96)\div 2 \\
+0=r^2-8r -48\\
+\textcolor{blue}{4\cdot -12=-48\; and\; 4+-12=-8} \\
+(r+4)(r-12) = 0 \\
+r+4=0\; or\; r-12=0 \\
+r=-4\; or\; r=12" src="https://optimadomi.instructure.com/equation_images/(0%253D2r%255E2-16r-96)%255Cdiv%25202%2520%255C%255C%250A0%253Dr%255E2-8r%2520-48%255C%255C%250A%255Ctextcolor%257Bblue%257D%257B4%255Ccdot%2520-12%253D-48%255C%253B%2520and%255C%253B%25204%252B-12%253D-8%257D%2520%255C%255C%250A(r%252B4)(r-12)%2520%253D%25200%2520%255C%255C%250Ar%252B4%253D0%255C%253B%2520or%255C%253B%2520r-12%253D0%2520%255C%255C%250Ar%253D-4%255C%253B%2520or%255C%253B%2520r%253D12?scale=1" alt="LaTeX: (0=2r^2-16r-96)\div 2 \\
+0=r^2-8r -48\\
+\textcolor{blue}{4\cdot -12=-48\; and\; 4+-12=-8} \\
+(r+4)(r-12) = 0 \\
+r+4=0\; or\; r-12=0 \\
+r=-4\; or\; r=12" data-equation-content="(0=2r^2-16r-96)\div 2 \\
+0=r^2-8r -48\\
+\textcolor{blue}{4\cdot -12=-48\; and\; 4+-12=-8} \\
+(r+4)(r-12) = 0 \\
+r+4=0\; or\; r-12=0 \\
+r=-4\; or\; r=12" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Check the solution and compare it against excluded values to determine if it is an extraneous solution.</p>
+<ul>
+<li>Excluded values are \(r\neq 8,0\).</li>
+<li>We also need to consider that r is a speed. One answer is a negative value, and that does not make sense in the context. Speed cannot be negative.</li>
+<li>While \(r=-4\) might give a true statement, it is NOT viable in the context of the problem.</li>
+<li>Substitute in \(r=12\) to ensure it creates a true statement.</li>
+<li><img class="equation_image" title="\frac{12}{r-8}=\frac{12}{r}+2 \\
+r=12 \\
+\frac{12}{12-8}=\frac{12}{12}+2 \\
+\frac{12}{4}=1+2 \\
+3=1+2 \\
+3 = 3\quad \textcolor{green}{True}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B12%257D%257Br-8%257D%253D%255Cfrac%257B12%257D%257Br%257D%252B2%2520%255C%255C%250Ar%253D12%2520%255C%255C%250A%255Cfrac%257B12%257D%257B12-8%257D%253D%255Cfrac%257B12%257D%257B12%257D%252B2%2520%255C%255C%250A%255Cfrac%257B12%257D%257B4%257D%253D1%252B2%2520%255C%255C%250A3%253D1%252B2%2520%255C%255C%250A3%2520%253D%25203%255Cquad%2520%255Ctextcolor%257Bgreen%257D%257BTrue%257D?scale=1" alt="LaTeX: \frac{12}{r-8}=\frac{12}{r}+2 \\
+r=12 \\
+\frac{12}{12-8}=\frac{12}{12}+2 \\
+\frac{12}{4}=1+2 \\
+3=1+2 \\
+3 = 3\quad \textcolor{green}{True}" data-equation-content="\frac{12}{r-8}=\frac{12}{r}+2 \\
+r=12 \\
+\frac{12}{12-8}=\frac{12}{12}+2 \\
+\frac{12}{4}=1+2 \\
+3=1+2 \\
+3 = 3\quad \textcolor{green}{True}" data-ignore-a11y-check="" loading="lazy"></li>
+<li>Since we find that \(3=3\) is a true statement, the solution \(r=12\) is viable and makes sense in the context of the problem.</li>
+</ul>
+<p>The solution is \(r=12\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Hamilton's downhill speed was 12mph.</p>
+<h4 data-start="5899" data-end="5917"><strong data-start="5903" data-end="5917"><br><br>Conclusion</strong></h4>
+<p data-start="5919" data-end="6226">Solving one-variable rational equations combines skills from earlier algebra topics: factoring, finding least common denominators, and solving linear or quadratic equations. The key is to eliminate denominators carefully, simplify completely, and always check for <strong data-start="6183" data-end="6195">excluded</strong> or <strong data-start="6199" data-end="6223">extraneous solutions</strong>.</p>
+<p data-start="6228" data-end="6634">In real-world contexts—like comparing rates, times, or proportions—you must also determine whether each mathematical solution makes sense in th<strong>e context </strong>of the problem. A <strong data-start="6403" data-end="6422">viable solution</strong> fits both mathematically and logically, while an <strong data-start="6472" data-end="6495">extraneous solution</strong> must be excluded. Mastering these concepts strengthens your ability to reason accurately about relationships involving ratios and rates.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1544" data-end="1611">1. What makes a solution to a rational equation valid or extraneous?</p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">2. How can we eliminate denominators in a rational equation to make solving easier?</span></p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">3. Why is it necessary to check all potential solutions in the original equation?</span></p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">4. How can rational equations be used to represent and solve real-world problems?</span></p>
+<p data-start="1544" data-end="1611"><span style="font-size: 1rem;">5. In a real-world context, how do we determine whether a solution makes sense or is viable?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.02b &middot; Writing and Solving Real-World Rational Equations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

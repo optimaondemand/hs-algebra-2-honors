@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.03a Dividing Polynomials - Long Division</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Polynomial Equations in One Variable</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.03a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Polynomial Equations in One Variable</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.03a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Dividing Polynomials - Long Division</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="0" data-end="15">Coefficient</strong>: The numerical factor multiplied by the variable(s) in a term.</p>
+<p><strong data-start="81" data-end="91">Degree</strong>: The highest exponent of the variable in a polynomial.</p>
+<p><strong data-start="149" data-end="161">Dividend</strong>: The polynomial that is being divided.</p>
+<p><strong data-start="203" data-end="214">Divisor</strong>: The polynomial or monomial that divides into the dividend.</p>
+<p><strong data-start="277" data-end="294">Long Division</strong>: A method of dividing polynomials that follows the same process as long division with numbers, breaking down each term step by step.</p>
+<p><strong data-start="430" data-end="446">Placeholders</strong>: Zero-value terms added to a polynomial to maintain alignment of powers of the variable when terms are missing.</p>
+<p><strong data-start="561" data-end="575">Polynomial</strong>: An algebraic expression made up of one or more terms with real-number coefficients and whole-number exponents.</p>
+<p><strong data-start="690" data-end="702">Quotient</strong>: The result of division; the simplified polynomial expression that results when one polynomial is divided by another.</p>
+<p><strong data-start="823" data-end="836">Remainder</strong>: The part of the dividend left over after division when the divisor does not divide evenly.</p>
+<p><strong data-start="931" data-end="948">Standard Form</strong>: A polynomial written with terms in order from highest to lowest degree.</p>
+<p><strong data-start="1024" data-end="1046">Synthetic Division</strong>: A shortcut method used to divide a polynomial by a linear binomial of the form <em data-start="1127" data-end="1136">(x – c)</em>, covered in the next lesson.</p>
+<p><strong data-start="1168" data-end="1176">Term</strong>: A single part of a polynomial, typically a number, variable, or product of both, separated by + or –.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how to divide polynomials using two methods: dividing by a <strong data-start="1483" data-end="1495">monomial</strong> and dividing by a <strong data-start="1514" data-end="1546">binomial using long division</strong>. Dividing polynomials is an essential algebra skill that helps simplify expressions and solve more complex equations. You’ll begin by dividing a polynomial by a single term, then move on to breaking down a polynomial using long division. By the end of this lesson, you’ll be able to divide polynomials, write your answers in standard form, and express remainders correctly.</p>
+<div style="background-color: #e6f2fb; border-left: 6px solid #3399ff; padding: 16px; border-radius: 10px; font-family: Arial, sans-serif;">
+<h4 style="color: #3399ff;"><strong>Dividing by a Monomial</strong></h4>
+<p>To divide a polynomial by a monomial, divide each term of the polynomial separately by the monomial. Be sure to apply exponent rules and simplify each result. Write the final answer in standard form.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Rewrite the expression as separate fractions for each term.</li>
+<li>Divide the coefficients and apply exponent rules.</li>
+<li>Simplify each term and write the result in standard form.</li>
+</ol>
+<p><strong>Example:</strong> Divide <img class="equation_image" title="(12x^4-6x^3+9x)\div 3x" src="https://optimadomi.instructure.com/equation_images/(12x%255E4-6x%255E3%252B9x)%255Cdiv%25203x?scale=1" alt="LaTeX: (12x^4-6x^3+9x)\div 3x" data-equation-content="(12x^4-6x^3+9x)\div 3x" data-ignore-a11y-check="" loading="lazy"></p>
+<ul style="list-style-type: circle;">
+<li><img class="equation_image" title="12x^4\div 3x\: =\: 4x^3" src="https://optimadomi.instructure.com/equation_images/12x%255E4%255Cdiv%25203x%255C%253A%2520%253D%255C%253A%25204x%255E3?scale=1" alt="LaTeX: 12x^4\div 3x\: =\: 4x^3" data-equation-content="12x^4\div 3x\: =\: 4x^3" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="-6x^3\div 3x\: =\: -2x^2" src="https://optimadomi.instructure.com/equation_images/-6x%255E3%255Cdiv%25203x%255C%253A%2520%253D%255C%253A%2520-2x%255E2?scale=1" alt="LaTeX: -6x^3\div 3x\: =\: -2x^2" data-equation-content="-6x^3\div 3x\: =\: -2x^2" data-ignore-a11y-check="" loading="lazy"></li>
+<li><img class="equation_image" title="9x\div 3x\: =\: 3" src="https://optimadomi.instructure.com/equation_images/9x%255Cdiv%25203x%255C%253A%2520%253D%255C%253A%25203?scale=1" alt="LaTeX: 9x\div 3x\: =\: 3" data-equation-content="9x\div 3x\: =\: 3" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+<p><strong style="font-size: 1rem;">Final Answer:</strong><span style="font-size: 1rem;"> <img class="equation_image" title="4x^3-2x^2+3" src="https://optimadomi.instructure.com/equation_images/4x%255E3-2x%255E2%252B3?scale=1" alt="LaTeX: 4x^3-2x^2+3" data-equation-content="4x^3-2x^2+3" data-ignore-a11y-check="" loading="lazy"></span></p>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 1</span></h4>
+<p>Divide <img class="equation_image" title="(15x^4-10x^3+5x^2-20x)\div 5x" src="https://optimadomi.instructure.com/equation_images/(15x%255E4-10x%255E3%252B5x%255E2-20x)%255Cdiv%25205x?scale=1" alt="LaTeX: (15x^4-10x^3+5x^2-20x)\div 5x" data-equation-content="(15x^4-10x^3+5x^2-20x)\div 5x" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>Rewrite as separate fractions.</p>
+<p><img class="equation_image" title="\Large \frac{15x^4}{5x}-\frac{10x^3}{5x}+\frac{5x^2}{5x}-\frac{20x}{5x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B15x%255E4%257D%257B5x%257D-%255Cfrac%257B10x%255E3%257D%257B5x%257D%252B%255Cfrac%257B5x%255E2%257D%257B5x%257D-%255Cfrac%257B20x%257D%257B5x%257D?scale=1" alt="LaTeX: \Large \frac{15x^4}{5x}-\frac{10x^3}{5x}+\frac{5x^2}{5x}-\frac{20x}{5x}" data-equation-content="\Large \frac{15x^4}{5x}-\frac{10x^3}{5x}+\frac{5x^2}{5x}-\frac{20x}{5x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Divide out each fraction.</p>
+<p><img class="equation_image" title="15x^4\div 5x=3x^3" src="https://optimadomi.instructure.com/equation_images/15x%255E4%255Cdiv%25205x%253D3x%255E3?scale=1" alt="LaTeX: 15x^4\div 5x=3x^3" data-equation-content="15x^4\div 5x=3x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img class="equation_image" title="10x^3\div 5x=2x^2" src="https://optimadomi.instructure.com/equation_images/10x%255E3%255Cdiv%25205x%253D2x%255E2?scale=1" alt="LaTeX: 10x^3\div 5x=2x^2" data-equation-content="10x^3\div 5x=2x^2" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img class="equation_image" title="5x^2\div 5x=x" src="https://optimadomi.instructure.com/equation_images/5x%255E2%255Cdiv%25205x%253Dx?scale=1" alt="LaTeX: 5x^2\div 5x=x" data-equation-content="5x^2\div 5x=x" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img class="equation_image" title="20x\div 5x=4" src="https://optimadomi.instructure.com/equation_images/20x%255Cdiv%25205x%253D4?scale=1" alt="LaTeX: 20x\div 5x=4" data-equation-content="20x\div 5x=4" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Write the polynomial.</p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="3x^2-2x^2+x-4" src="https://optimadomi.instructure.com/equation_images/3x%255E2-2x%255E2%252Bx-4?scale=1" alt="LaTeX: 3x^2-2x^2+x-4" data-equation-content="3x^2-2x^2+x-4" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Divide <img class="equation_image" title="(8x^5+12x^2-4)\div 4x^2" src="https://optimadomi.instructure.com/equation_images/(8x%255E5%252B12x%255E2-4)%255Cdiv%25204x%255E2?scale=1" alt="LaTeX: (8x^5+12x^2-4)\div 4x^2" data-equation-content="(8x^5+12x^2-4)\div 4x^2" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>Rewrite as separate fractions.</p>
+<p><img class="equation_image" title="\Large \frac{8x^5}{4x^2}+\frac{12x^2}{4x^2}-\frac{4}{4x^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B8x%255E5%257D%257B4x%255E2%257D%252B%255Cfrac%257B12x%255E2%257D%257B4x%255E2%257D-%255Cfrac%257B4%257D%257B4x%255E2%257D?scale=1" alt="LaTeX: \Large \frac{8x^5}{4x^2}+\frac{12x^2}{4x^2}-\frac{4}{4x^2}" data-equation-content="\Large \frac{8x^5}{4x^2}+\frac{12x^2}{4x^2}-\frac{4}{4x^2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Divide out each fraction. If a fraction won't completely divide because there are x's in the denominator and not in the numerator, then just reduce the coefficients if possible.</p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="\Large 2x^3+3-\frac{1}{x^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%25202x%255E3%252B3-%255Cfrac%257B1%257D%257Bx%255E2%257D?scale=1" alt="LaTeX: \Large 2x^3+3-\frac{1}{x^2}" data-equation-content="\Large 2x^3+3-\frac{1}{x^2}" data-ignore-a11y-check="" loading="lazy"><br><br><br><br></p>
+<div style="background-color: #e6f2fb; border-left: 6px solid #3399ff; padding: 16px; border-radius: 10px; font-family: Arial, sans-serif;">
+<h4 style="color: #3399ff;"><strong>Dividing Polynomials – Long Division</strong></h4>
+<p>Long division is used when dividing a polynomial by a binomial. It works similarly to numerical long division. Each step involves dividing the leading term, multiplying, subtracting, and bringing down the next term.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Write both the dividend and the divisor in standard form.</li>
+<li>If any terms are missing in the dividend, use zero placeholders.</li>
+<li>Divide the first term of the dividend by the first term of the divisor.</li>
+<li>Multiply the entire divisor by this result and subtract.</li>
+<li>Bring down the next term. Divide the new first term by the divisor.</li>
+<li>Multiply the entire divisor by this new term and subtract.</li>
+<li>Repeat with the new expression until there are no more terms to bring down.</li>
+<li>If there is a remainder, write the answer as: <img src="https://optimaondemand.github.io/hs-algebra-2-honors/media/images-image.png" alt="image.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700365" data-api-returntype="File" loading="lazy">.</li>
+</ol>
+<p><strong>Visual:</strong></p>
+<p>Step 1: Divide the first term of the dividend by the first term of the divisor. Multiply the entire divisor by this and subtract.</p>
+<p><img id="700368" style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivStep1.png" alt="MAT11M01L07aIMGLongDivStep1.png" width="188" height="100" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700368" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li><img class="equation_image" title="6x^3" src="https://optimadomi.instructure.com/equation_images/6x%255E3?scale=1" alt="LaTeX: 6x^3" data-equation-content="6x^3" data-ignore-a11y-check="" loading="lazy"> divided by \(2x\) is \(3x^2\)</li>
+<li>Multiply \(2x-1\) by \(3x^2\) to get \(6x^3-3x^2\)</li>
+<li>Subtract \(6x^3+5x^2-(6x^3-3x^2)\)</li>
+<li>Bring down the next term</li>
+</ul>
+<p>Note that the first terms will cancel, and they should always cancel out. BE SURE to subtract the second term. So, subtracting a negative is adding.</p>
+<p>Step 2: Divide the first term of the new expression by the first term of the divisor. Multiply the entire divisor by this new term and subtract.</p>
+<p><img id="700369" style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivStep2.png" alt="MAT11M01L07aIMGLongDivStep2.png" width="195" height="154" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700369" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>\(8x^2\) divided by \(2x\) is \(4x\)</li>
+<li>Multiply \(2x-1\) by \(4x\) to get \(8x^2-4x\)</li>
+<li>Subtract \(8x^2-4x-(8x^2-4x)\)</li>
+<li>Bring down the next term</li>
+</ul>
+<p>Step 3: Divide the first term of this new expression by the first term of the divisor. Multiply the entire divisor by this new term and subtract.</p>
+<p><img id="700367" style="font-size: 1rem;" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivStep3.png" alt="MAT11M01L07aIMGLongDivStep3.png" width="260" height="202" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700367" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>\(0x\) divided by \(2x\) is \(0\)</li>
+<li>Multiply \(2x-1\) by \(0\) to get \(0x+0\)</li>
+<li>Subtract \(0x+8-(0x+0)\)</li>
+<li>There is a remainder of 8.</li>
+</ul>
+<p>Final Step: Write the remainder as&nbsp;<img src="https://optimaondemand.github.io/hs-algebra-2-honors/media/images-image.png" alt="image.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700365" data-api-returntype="File" loading="lazy"> at the end of the polynomial that represents the quotient.</p>
+<p>**Note: do not write terms with 0 in the final answer.**</p>
+<p><img id="700370" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivFinal.png" alt="MAT11M01L07aIMGLongDivFinal.png" width="287" height="231" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700370" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Answer: </strong></span><strong><img class="equation_image" title="\Large 3x^2+4x+\frac{8}{2x-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%25203x%255E2%252B4x%252B%255Cfrac%257B8%257D%257B2x-1%257D?scale=1" alt="LaTeX: \Large 3x^2+4x+\frac{8}{2x-1}" data-equation-content="\Large 3x^2+4x+\frac{8}{2x-1}" data-ignore-a11y-check="" loading="lazy"></strong></p>
+</div>
+<h4><span style="color: #e67e23;"><br>Example 3</span></h4>
+<p>Divide <img class="equation_image" title="(12x^3-7x^2+5x+10)\div(3x+2)" src="https://optimadomi.instructure.com/equation_images/(12x%255E3-7x%255E2%252B5x%252B10)%255Cdiv(3x%252B2)?scale=1" alt="LaTeX: (12x^3-7x^2+5x+10)\div(3x+2)" data-equation-content="(12x^3-7x^2+5x+10)\div(3x+2)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<table style="border-collapse: collapse; width: 99.0971%; height: 30px;" border="0">
+<tbody>
+<tr>
+<td style="width: 31.4684%;"><img id="700444" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivEx3.png" alt="MAT11M01L07aIMGLongDivEx3.png" width="395" height="284" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700444" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 68.5244%;">
+<ul>
+<li>Begin by dividing <img class="equation_image" title="12x^3\div 3x" src="https://optimadomi.instructure.com/equation_images/12x%255E3%255Cdiv%25203x?scale=1" alt="LaTeX: 12x^3\div 3x" data-equation-content="12x^3\div 3x" data-ignore-a11y-check="" loading="lazy"> which equals <img class="equation_image" title="4x^2" src="https://optimadomi.instructure.com/equation_images/4x%255E2?scale=1" alt="LaTeX: 4x^2" data-equation-content="4x^2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>This will be the first term of our quotient, which you see on top. We then multiply this by both terms in the binomial that is the divisor to get <img class="equation_image" title="12x^3+8x^2" src="https://optimadomi.instructure.com/equation_images/12x%255E3%252B8x%255E2?scale=1" alt="LaTeX: 12x^3+8x^2" data-equation-content="12x^3+8x^2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Next, we subtract this expression from the first two terms of the cubic polynomial dividend. Since we are subtracting, the first terms (<img class="equation_image" title="12x^3-12x^3" src="https://optimadomi.instructure.com/equation_images/12x%255E3-12x%255E3?scale=1" alt="LaTeX: 12x^3-12x^3" data-equation-content="12x^3-12x^3" data-ignore-a11y-check="" loading="lazy">) will cancel out. Next, we will do <img class="equation_image" title="7x^2-8x^2" src="https://optimadomi.instructure.com/equation_images/7x%255E2-8x%255E2?scale=1" alt="LaTeX: 7x^2-8x^2" data-equation-content="7x^2-8x^2" data-ignore-a11y-check="" loading="lazy"> to get <img class="equation_image" title="-15x^2" src="https://optimadomi.instructure.com/equation_images/-15x%255E2?scale=1" alt="LaTeX: -15x^2" data-equation-content="-15x^2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>This creates the first term of the new polynomial we will now divide into. We bring down the third term in the original polynomial, <img class="equation_image" title="5x" src="https://optimadomi.instructure.com/equation_images/5x?scale=1" alt="LaTeX: 5x" data-equation-content="5x" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Now, we divide <img class="equation_image" title="-15x^2\div 3x" src="https://optimadomi.instructure.com/equation_images/-15x%255E2%255Cdiv%25203x?scale=1" alt="LaTeX: -15x^2\div 3x" data-equation-content="-15x^2\div 3x" data-ignore-a11y-check="" loading="lazy"> to get <img class="equation_image" title="-5x" src="https://optimadomi.instructure.com/equation_images/-5x?scale=1" alt="LaTeX: -5x" data-equation-content="-5x" data-ignore-a11y-check="" loading="lazy">. This will be the second term of the quotient, which you see in green on top.</li>
+<li>We will multiply this by the binomial to get <img class="equation_image" title="-15x^2-10x" src="https://optimadomi.instructure.com/equation_images/-15x%255E2-10x?scale=1" alt="LaTeX: -15x^2-10x" data-equation-content="-15x^2-10x" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Once again, we will subtract this. The first terms will again cancel out. Then we will subtract <img class="equation_image" title="5x-(-10x)" src="https://optimadomi.instructure.com/equation_images/5x-(-10x)?scale=1" alt="LaTeX: 5x-(-10x)" data-equation-content="5x-(-10x)" data-ignore-a11y-check="" loading="lazy"> which will get us <img class="equation_image" title="15x" src="https://optimadomi.instructure.com/equation_images/15x?scale=1" alt="LaTeX: 15x" data-equation-content="15x" data-ignore-a11y-check="" loading="lazy"> and we will bring down the +10 for the final step.</li>
+<li>Last, we will divide one more time, <img class="equation_image" title="15x\div 3x" src="https://optimadomi.instructure.com/equation_images/15x%255Cdiv%25203x?scale=1" alt="LaTeX: 15x\div 3x" data-equation-content="15x\div 3x" data-ignore-a11y-check="" loading="lazy"> to get 5 as the final term of our quotient.</li>
+<li>When we multiply 5 by the binomial, we get <img class="equation_image" title="15x+10" src="https://optimadomi.instructure.com/equation_images/15x%252B10?scale=1" alt="LaTeX: 15x+10" data-equation-content="15x+10" data-ignore-a11y-check="" loading="lazy">. We subtract this and both terms will cancel out.</li>
+<li>This gives us a remainder of 0.</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="4x^2-5x+5" src="https://optimadomi.instructure.com/equation_images/4x%255E2-5x%252B5?scale=1" alt="LaTeX: 4x^2-5x+5" data-equation-content="4x^2-5x+5" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><span style="color: #e67e23;">Example 4</span></h4>
+<p>Divide <img class="equation_image" title="(4x^4+9x^2-2)\div (x+3)" src="https://optimadomi.instructure.com/equation_images/(4x%255E4%252B9x%255E2-2)%255Cdiv%2520(x%252B3)?scale=1" alt="LaTeX: (4x^4+9x^2-2)\div (x+3)" data-equation-content="(4x^4+9x^2-2)\div (x+3)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p>For this example, we should first notice that the polynomial being divided is missing the \(x^3\) and \(x\) terms. So, we begin by putting in placeholders for those terms using a coefficient of 0 since 0 times anything is still 0.</p>
+<p>So, the polynomial being divided becomes \(4x^4+0x^3+9x^2+0x-2\).</p>
+<table style="border-collapse: collapse; width: 99.0971%; height: 30px;" border="0">
+<tbody>
+<tr>
+<td style="width: 31.4684%;"><img id="700450" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivEx4.png" alt="MAT11M01L07aIMGLongDivEx4.png" width="423" height="300" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700450" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 68.5244%;">
+<ul>
+<li>Begin by dividing <img class="equation_image" title="4x^4\div x" src="https://optimadomi.instructure.com/equation_images/4x%255E4%255Cdiv%2520x?scale=1" alt="LaTeX: 4x^4\div x" data-equation-content="4x^4\div x" data-ignore-a11y-check="" loading="lazy"> which equals <img class="equation_image" title="4x^3" src="https://optimadomi.instructure.com/equation_images/4x%255E3?scale=1" alt="LaTeX: 4x^3" data-equation-content="4x^3" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>This will be the first term of our quotient, which you see on top. We then multiply this by both terms in the binomial that is the divisor to get <img class="equation_image" title="4x^4+12x^3" src="https://optimadomi.instructure.com/equation_images/4x%255E4%252B12x%255E3?scale=1" alt="LaTeX: 4x^4+12x^3" data-equation-content="4x^4+12x^3" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Next, we subtract this expression from the first two terms of the cubic polynomial dividend. Since we are subtracting, the first terms (<img class="equation_image" title="4x^4-4x^4" src="https://optimadomi.instructure.com/equation_images/4x%255E4-4x%255E4?scale=1" alt="LaTeX: 4x^4-4x^4" data-equation-content="4x^4-4x^4" data-ignore-a11y-check="" loading="lazy">) will cancel out. Next, we will do <img class="equation_image" title="0x^3-12x^3" src="https://optimadomi.instructure.com/equation_images/0x%255E3-12x%255E3?scale=1" alt="LaTeX: 0x^3-12x^3" data-equation-content="0x^3-12x^3" data-ignore-a11y-check="" loading="lazy"> to get <img class="equation_image" title="-12x^3" src="https://optimadomi.instructure.com/equation_images/-12x%255E3?scale=1" alt="LaTeX: -12x^3" data-equation-content="-12x^3" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>This creates the first term of the new polynomial we will now divide into. We bring down the third term in the original polynomial, <img class="equation_image" title="9x^2" src="https://optimadomi.instructure.com/equation_images/9x%255E2?scale=1" alt="LaTeX: 9x^2" data-equation-content="9x^2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Now, we divide <img class="equation_image" title="-12x^3\div x" src="https://optimadomi.instructure.com/equation_images/-12x%255E3%255Cdiv%2520x?scale=1" alt="LaTeX: -12x^3\div x" data-equation-content="-12x^3\div x" data-ignore-a11y-check="" loading="lazy"> to get <img class="equation_image" title="-12x^2" src="https://optimadomi.instructure.com/equation_images/-12x%255E2?scale=1" alt="LaTeX: -12x^2" data-equation-content="-12x^2" data-ignore-a11y-check="" loading="lazy">. This will be the second term of the quotient, which you see in green on top.</li>
+<li>We will multiply this by the binomial to get <img class="equation_image" title="-12x^3-36x^2" src="https://optimadomi.instructure.com/equation_images/-12x%255E3-36x%255E2?scale=1" alt="LaTeX: -12x^3-36x^2" data-equation-content="-12x^3-36x^2" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Once again, we will subtract this. The first terms will again cancel out. Then we will subtract <img class="equation_image" title="9x^2-(-36x^2)" src="https://optimadomi.instructure.com/equation_images/9x%255E2-(-36x%255E2)?scale=1" alt="LaTeX: 9x^2-(-36x^2)" data-equation-content="9x^2-(-36x^2)" data-ignore-a11y-check="" loading="lazy"> which will get us <img class="equation_image" title="45x^2" src="https://optimadomi.instructure.com/equation_images/45x%255E2?scale=1" alt="LaTeX: 45x^2" data-equation-content="45x^2" data-ignore-a11y-check="" loading="lazy"> and we will bring down the <img class="equation_image" title="0x" src="https://optimadomi.instructure.com/equation_images/0x?scale=1" alt="LaTeX: 0x" data-equation-content="0x" data-ignore-a11y-check="" loading="lazy"> for the next step.</li>
+<li>Now, we divide <img class="equation_image" title="45x^2\div x" src="https://optimadomi.instructure.com/equation_images/45x%255E2%255Cdiv%2520x?scale=1" alt="LaTeX: 45x^2\div x" data-equation-content="45x^2\div x" data-ignore-a11y-check="" loading="lazy"> to get <img class="equation_image" title="45x" src="https://optimadomi.instructure.com/equation_images/45x?scale=1" alt="LaTeX: 45x" data-equation-content="45x" data-ignore-a11y-check="" loading="lazy">. This will be the second term of the quotient, which you see in purple on top.</li>
+<li>We will multiply this by the binomial to get <img class="equation_image" title="45x^2+135x" src="https://optimadomi.instructure.com/equation_images/45x%255E2%252B135x?scale=1" alt="LaTeX: 45x^2+135x" data-equation-content="45x^2+135x" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>Once again, we will subtract this. The first terms will again cancel out. Then we will subtract <img class="equation_image" title="0x-135x" src="https://optimadomi.instructure.com/equation_images/0x-135x?scale=1" alt="LaTeX: 0x-135x" data-equation-content="0x-135x" data-ignore-a11y-check="" loading="lazy">&nbsp;which will get us <img class="equation_image" title="45x^2" src="https://optimadomi.instructure.com/equation_images/45x%255E2?scale=1" alt="LaTeX: 45x^2" data-equation-content="45x^2" data-ignore-a11y-check="" loading="lazy"> and we will bring down the <img class="equation_image" title="-2" src="https://optimadomi.instructure.com/equation_images/-2?scale=1" alt="LaTeX: -2" data-equation-content="-2" data-ignore-a11y-check="" loading="lazy"> for the final step.</li>
+<li>Last, we will divide one more time, <img class="equation_image" title="-135x\div x" src="https://optimadomi.instructure.com/equation_images/-135x%255Cdiv%2520x?scale=1" alt="LaTeX: -135x\div x" data-equation-content="-135x\div x" data-ignore-a11y-check="" loading="lazy"> to get -135 as the final term of our quotient.</li>
+<li>When we multiply -135 by the binomial, we get <img class="equation_image" title="135x-405" src="https://optimadomi.instructure.com/equation_images/135x-405?scale=1" alt="LaTeX: 135x-405" data-equation-content="135x-405" data-ignore-a11y-check="" loading="lazy">. We subtract this, but this time we are left with a remainder of -403.</li>
+<li>We must write this remainder as <img class="equation_image" title="\frac{-403}{x+3}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B-403%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: \frac{-403}{x+3}" data-equation-content="\frac{-403}{x+3}" data-ignore-a11y-check="" loading="lazy"> and add it to the quotient polynomial. Since it is negative, we can make it positive and subtract it instead.</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong><span style="color: #e03e2d;">Answer:</span></strong> <img class="equation_image" title="4x^3-12x^2+45x-135+\frac{-403}{x+3}" src="https://optimadomi.instructure.com/equation_images/4x%255E3-12x%255E2%252B45x-135%252B%255Cfrac%257B-403%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: 4x^3-12x^2+45x-135+\frac{-403}{x+3}" data-equation-content="4x^3-12x^2+45x-135+\frac{-403}{x+3}" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="4x^3-12x^2+45x-135-\frac{403}{x+3}" src="https://optimadomi.instructure.com/equation_images/4x%255E3-12x%255E2%252B45x-135-%255Cfrac%257B403%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: 4x^3-12x^2+45x-135-\frac{403}{x+3}" data-equation-content="4x^3-12x^2+45x-135-\frac{403}{x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><span style="color: #e67e23;">Example 5</span></h4>
+<p>Divide <img class="equation_image" title="(5x^5-2x^4+3x^2-7)\div (x-2)" src="https://optimadomi.instructure.com/equation_images/(5x%255E5-2x%255E4%252B3x%255E2-7)%255Cdiv%2520(x-2)?scale=1" alt="LaTeX: (5x^5-2x^4+3x^2-7)\div (x-2)" data-equation-content="(5x^5-2x^4+3x^2-7)\div (x-2)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e03e2d;"><strong>Solution:</strong></span></p>
+<p><img id="700451" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M01L07aIMGLongDivEx5.png" alt="MAT11M01L07aIMGLongDivEx5.png" width="405" height="333" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/700451" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;"><strong>Answer:</strong></span> <img class="equation_image" title="5x^4+8x^3+16x^2+35x+70+\frac{133}{x-2}" src="https://optimadomi.instructure.com/equation_images/5x%255E4%252B8x%255E3%252B16x%255E2%252B35x%252B70%252B%255Cfrac%257B133%257D%257Bx-2%257D?scale=1" alt="LaTeX: 5x^4+8x^3+16x^2+35x+70+\frac{133}{x-2}" data-equation-content="5x^4+8x^3+16x^2+35x+70+\frac{133}{x-2}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><strong data-start="5808" data-end="5822"><br><br>Conclusion</strong></h4>
+<p>In this lesson, you learned how to divide a polynomial by a <strong data-start="5885" data-end="5897">monomial</strong> and how to use <strong data-start="5913" data-end="5930">long division</strong> to divide a polynomial by a <strong data-start="5959" data-end="5971">binomial</strong>. You practiced identifying and using <strong data-start="6009" data-end="6025">placeholders</strong> for missing terms, applying the <strong data-start="6058" data-end="6083">distributive property</strong>, and organizing work step by step. When there is a remainder, your final answer should be written as polynomial + remainder/divisor.</p>
+<p>Mastering these division techniques will prepare you for more advanced polynomial operations and help build the foundation for synthetic division in the next lesson.&nbsp;</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="838" data-end="902">1. How do you divide one polynomial by another using long division?</p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">2. When is it appropriate to use synthetic division instead of long division?</span></p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">3. What do the quotient and remainder represent in polynomial division?</span></p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">4. How can you verify your result after dividing polynomials?</span></p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">5. How does dividing polynomials compare to dividing numbers?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.03a &middot; Dividing Polynomials - Long Division</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

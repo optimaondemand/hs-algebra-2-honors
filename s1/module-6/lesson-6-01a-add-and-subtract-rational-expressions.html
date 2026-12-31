@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.01a Add and Subtract Rational Expressions</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Rational Expressions and Functions</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.01a</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Rational Expressions and Functions</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.01a</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Add and Subtract Rational Expressions</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="40" data-end="63">Common Denominator:</strong> A common multiple of two or more denominators that allows rational expressions or fractions to be added or subtracted.</p>
+<p><strong data-start="185" data-end="201">Denominator:</strong> The part of a fraction or rational expression that appears below the fraction bar and represents the divisor.</p>
+<p><strong data-start="314" data-end="327">Division:</strong> The mathematical operation of separating a number into equal parts or finding how many times one quantity is contained within another.</p>
+<p><strong data-start="465" data-end="492">Equivalent Expressions:</strong> Expressions that have the same value for all values of the variable(s) within their domains.</p>
+<p><strong data-start="588" data-end="608">Excluded Values:</strong> Values of the variable that make the denominator zero and therefore make a rational expression undefined.</p>
+<p><strong data-start="717" data-end="731">Factoring:</strong> The process of rewriting an expression as a product of its factors, often used to simplify or find common denominators.</p>
+<p><strong data-start="854" data-end="889">Least Common Denominator (LCD):</strong> The smallest expression that is a common multiple of the denominators in a set of fractions or rational expressions.</p>
+<p><strong data-start="1009" data-end="1022">Monomial:</strong> An algebraic expression consisting of one term that can include numbers, variables, and exponents.</p>
+<p><strong data-start="1124" data-end="1143">Multiplication:</strong> The mathematical operation of combining equal groups or repeated addition, used to find the product of numbers or expressions.</p>
+<p><strong data-start="1273" data-end="1287">Numerator:</strong> The part of a fraction or rational expression that appears above the fraction bar and represents the dividend.</p>
+<p><strong data-start="1401" data-end="1416">Polynomial:</strong> An algebraic expression made up of one or more terms, each consisting of a variable raised to a nonnegative integer exponent multiplied by a coefficient.</p>
+<p><strong data-start="1573" data-end="1597">Rational Expression:</strong> A fraction in which the numerator and/or the denominator are polynomials.</p>
+<p><strong data-start="1674" data-end="1689">Reciprocal:</strong> The multiplicative inverse of a number or expression, found by switching the numerator and denominator.</p>
+<p><strong data-start="1796" data-end="1809">Simplify:</strong> To reduce an expression to its simplest form by combining like terms, canceling common factors, or performing arithmetic operations.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will be exploring algebraic rational expressions. Rational expressions are expressions in the form of a fraction that will contain variables in either the denominator, the numerator, or both. In order to add or subtract rational expressions, they must have a common denominator. We will look at examples of rational expressions with and without common denominators. We will also explore excluded values, as these skills are necessary when we begin exploring rational functions.</p>
+<p>&nbsp;</p>
+<div style="border: 3px solid #6B3FA0; background-color: #e8daf6; padding: 20px; border-radius: 8px;">
+<h4 style="color: #6b3fa0; margin-top: 0;"><strong>Review: Adding and Subtracting Fractions</strong></h4>
+<p data-start="2078" data-end="2181">Before working with algebraic rational expressions, recall how to add and subtract numerical fractions.</p>
+<p data-start="2183" data-end="2296">When fractions <strong data-start="2198" data-end="2227">have a common denominator</strong>, you add or subtract the numerators and keep the same denominator.</p>
+<p data-start="2183" data-end="2296">Example:</p>
+<p data-start="2183" data-end="2296"><img class="equation_image" title="\frac{3}{7}+\frac{2}{7}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B3%257D%257B7%257D%252B%255Cfrac%257B2%257D%257B7%257D?scale=1" alt="LaTeX: \frac{3}{7}+\frac{2}{7}" data-equation-content="\frac{3}{7}+\frac{2}{7}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="2183" data-end="2296">Since the denominator of 7 is the same in both fractions, we will add the numerators 3+2.</p>
+<p data-start="2183" data-end="2296"><img class="equation_image" title="\frac{3}{7} + \frac{2}{7} = \frac{3+2}{7} = \frac{5}{7}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B3%257D%257B7%257D%2520%252B%2520%255Cfrac%257B2%257D%257B7%257D%2520%253D%2520%255Cfrac%257B3%252B2%257D%257B7%257D%2520%253D%2520%255Cfrac%257B5%257D%257B7%257D?scale=1" alt="LaTeX: \frac{3}{7} + \frac{2}{7} = \frac{3+2}{7} = \frac{5}{7}" data-equation-content="\frac{3}{7} + \frac{2}{7} = \frac{3+2}{7} = \frac{5}{7}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="2183" data-end="2296"><br>When fractions <strong data-start="2359" data-end="2395">do not have a common denominator</strong>, you must first find the <strong data-start="2421" data-end="2455">least common denominator (LCD)</strong>, rewrite each fraction with that denominator, and then add or subtract.</p>
+<p data-start="2183" data-end="2296">Find the sum.</p>
+<p data-start="2183" data-end="2296"><img class="equation_image" title="\frac{1}{4}+\frac{1}{6}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B1%257D%257B4%257D%252B%255Cfrac%257B1%257D%257B6%257D?scale=1" alt="LaTeX: \frac{1}{4}+\frac{1}{6}" data-equation-content="\frac{1}{4}+\frac{1}{6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p data-start="2183" data-end="2296">1. First, we need to look at the factors of the denominators 4 and 6. The factors of 4 are 2·2, and the factors of 6 are 2·3.</p>
+<p data-start="2183" data-end="2296"><img id="1013104" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01aIMGFractionsEx1.png" alt="MAT11M06L01aIMGFractionsEx1.png" width="72" height="94" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1013104" data-api-returntype="File" loading="lazy"></p>
+<p data-start="2183" data-end="2296">2. We multiply each denominator by the factor it is missing that the other one has.</p>
+<p style="padding-left: 40px;" data-start="2183" data-end="2296">4 has two 2s in its factors where 6 only has one 2. So, we need to multiply 6 by another 2.</p>
+<p style="padding-left: 40px;" data-start="2183" data-end="2296">6 has a 2 and a 3 in its factors, where 4 does not have a 3. So, we need to multiply 4 by a 3.</p>
+<p style="padding-left: 40px;" data-start="2183" data-end="2296">This makes the common denominator 2·2·3 = 12.</p>
+<p style="padding-left: 40px;" data-start="2183" data-end="2296"><img id="1013105" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01aIMGFractionsEx1Step2.png" alt="MAT11M06L01aIMGFractionsEx1Step2.png" width="103" height="104" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1013105" data-api-returntype="File" loading="lazy"></p>
+<p data-start="2183" data-end="2296">3. Multiply the denominator and numerator by the additional factor to make the common denominator of 12.</p>
+<p data-start="2183" data-end="2296"><img id="1013106" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01aIMGFractionsEx1Step3.png" alt="MAT11M06L01aIMGFractionsEx1Step3.png" width="92" height="58" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1013106" data-api-returntype="File" loading="lazy"></p>
+<p data-start="2183" data-end="2296">4. Then add the new numerators and keep the new common denominator.</p>
+<p data-start="2183" data-end="2296"><img id="1013107" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M06L01aIMGFractionsEx1Step4.png" alt="MAT11M06L01aIMGFractionsEx1Step4.png" width="128" height="60" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/1013107" data-api-returntype="File" loading="lazy"></p>
+</div>
+<p><br>The same process applies when working with <strong data-start="2675" data-end="2709">rational algebraic expressions</strong>, except the denominators are algebraic expressions instead of just numbers.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Adding and Subtracting Rational Expressions with Common Denominators</strong></h4>
+<p data-start="2870" data-end="3013">When the denominators are <strong data-start="2896" data-end="2916">already the same</strong>, you simply add or subtract the numerators and keep the denominator. Then, simplify if possible.</p>
+<p data-start="3015" data-end="3025"><strong data-start="3015" data-end="3025">Steps:</strong></p>
+<ol data-start="3026" data-end="3252">
+<li data-start="3026" data-end="3073">
+<p data-start="3029" data-end="3073">Verify that the denominators are the same.</p>
+</li>
+<li data-start="3074" data-end="3129">
+<p data-start="3077" data-end="3129">Combine the numerators by addition or subtraction.</p>
+</li>
+<li data-start="3130" data-end="3178">
+<p data-start="3133" data-end="3178">Simplify the resulting rational expression.</p>
+</li>
+<li data-start="3179" data-end="3252">
+<p data-start="3182" data-end="3252">Identify and state any excluded values that make the denominator zero.</p>
+</li>
+</ol>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Find the sum.</p>
+<p><img class="equation_image" title="\Large \frac{3x}{5x^2}+\frac{2x^2}{5x^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3x%257D%257B5x%255E2%257D%252B%255Cfrac%257B2x%255E2%257D%257B5x%255E2%257D?scale=1" alt="LaTeX: \Large \frac{3x}{5x^2}+\frac{2x^2}{5x^2}" data-equation-content="\Large \frac{3x}{5x^2}+\frac{2x^2}{5x^2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. Since the denominators are the same, we can add the numerators and keep the common denominator.</p>
+<p style="padding-left: 40px;">\(\Large \frac{3x+2x^2}{5x^2}\)</p>
+<p>2. Since the terms are not alike, we cannot physically add them together. So, we write them in standard form.</p>
+<p style="padding-left: 40px;">\(\Large \frac{2x^2+3x}{5x^2}\)</p>
+<p>3. We can now look at all 3 terms to see if they have anything in common that we can divide out or reduce. Never reduce before adding or subtracting. This can cause the denominators to not be common anymore.</p>
+<p style="padding-left: 40px;">We see that the two terms in the numerator and the term in the denominator all have an \(x\) in common that we can reduce out.</p>
+<p style="padding-left: 40px;">\(\Large \frac{2x+3}{5x}\)</p>
+<p>4. Last, we cannot have 0s in the denominators. This creates excluded values or restrictions on the domain. So, we set the denominator equal to 0 and solve to identify the excluded values.</p>
+<p style="padding-left: 40px;">\(5x\neq 0 \rightarrow x\neq 0\)</p>
+<p>The sum of <img class="equation_image" title="\Large \frac{3x}{5x^2}+\frac{2x^2}{5x^2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3x%257D%257B5x%255E2%257D%252B%255Cfrac%257B2x%255E2%257D%257B5x%255E2%257D?scale=1" alt="LaTeX: \Large \frac{3x}{5x^2}+\frac{2x^2}{5x^2}" data-equation-content="\Large \frac{3x}{5x^2}+\frac{2x^2}{5x^2}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{2x+3}{5x}\) where \(x\neq 0\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{2x+3}{5x}\)</p>
+<h4><br><br><span style="color: #f6a50d;">Example 2</span></h4>
+<p>Find the difference.</p>
+<p><img class="equation_image" title="\Large \frac{x+2}{x-3}-\frac{4}{x-3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx-3%257D-%255Cfrac%257B4%257D%257Bx-3%257D?scale=1" alt="LaTeX: \Large \frac{x+2}{x-3}-\frac{4}{x-3}" data-equation-content="\Large \frac{x+2}{x-3}-\frac{4}{x-3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. Since the denominators are the same, we can subtract the numerators and keep the common denominator.</p>
+<p style="padding-left: 40px;">\(\Large \frac{x+2-4}{x-3}\)</p>
+<p>2. We have like terms in the constants. So, we will subtract the constants and leave the x.</p>
+<p style="padding-left: 40px;">\(\Large \frac{x-2}{x-3}\)</p>
+<p>3. We can now look at all 3 terms to see if they have anything in common that we can divide out or reduce. ALL terms must have the same factor in common to reduce. There are no common factors.</p>
+<p style="padding-left: 40px;">\(\Large \frac{x-2}{x-3}\)</p>
+<p>4. Last, we cannot have 0s in the denominators. This creates excluded values or restrictions on the domain. So, we set the denominator equal to 0 and solve to identify the excluded values.</p>
+<p style="padding-left: 40px;">\(x-3\neq 0 \rightarrow x\neq 3\)</p>
+<p>The difference of <img class="equation_image" title="\Large \frac{x+2}{x-3}-\frac{4}{x-3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B2%257D%257Bx-3%257D-%255Cfrac%257B4%257D%257Bx-3%257D?scale=1" alt="LaTeX: \Large \frac{x+2}{x-3}-\frac{4}{x-3}" data-equation-content="\Large \frac{x+2}{x-3}-\frac{4}{x-3}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{x-2}{x-3}\) where \(x\neq 3\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{x-2}{x-3}\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Find the difference.</p>
+<p><img class="equation_image" title="\Large \frac{2x-5}{x^2+4x+3}-\frac{x+1}{x^2+4x+3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x-5%257D%257Bx%255E2%252B4x%252B3%257D-%255Cfrac%257Bx%252B1%257D%257Bx%255E2%252B4x%252B3%257D?scale=1" alt="LaTeX: \Large \frac{2x-5}{x^2+4x+3}-\frac{x+1}{x^2+4x+3}" data-equation-content="\Large \frac{2x-5}{x^2+4x+3}-\frac{x+1}{x^2+4x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. Since the denominators are the same, we can subtract the numerators and keep the common denominator.</p>
+<p style="padding-left: 40px;">\(\Large \frac{2x-5-(x+1)}{x^2+4x+3}\)</p>
+<p>2. We have like terms in the x terms and constants. So, we will subtract the x terms and the constants.</p>
+<p style="padding-left: 40px;">\(\Large \frac{(2x-x)+(-5-1)}{x^2+4x+3}\)</p>
+<p style="padding-left: 40px;">\(\Large \frac{x-6}{x^2+4x+3}\)</p>
+<p>3. We can now look at all 3 terms to see if they have anything in common that we can divide out or reduce. ALL terms must have the same factor in common to reduce. We would need to FACTOR the denominator to see if there is a common factor.</p>
+<p style="padding-left: 40px;">\(x^2+4x+3\), the factors of 3 that combine to make 4 are \(3\cdot 1=3\) and \(3+1=4\).</p>
+<p style="padding-left: 40px;">So \(x^2+4x+3\) factors as \((x+3)(x+1)\)</p>
+<p style="padding-left: 40px;">\(\Large \frac{x-6}{(x+3)(x+1)}\)</p>
+<p style="padding-left: 40px;">The factor \((x-6)\) is not the same as either of the factors in the denominator \((x+3)(x+1)\). So, we cannot reduce anything out.</p>
+<p>4. Last, we cannot have 0s in the denominators. This creates excluded values or restrictions on the domain. So, we set the denominator equal to 0 and solve to identify the excluded values.</p>
+<p style="padding-left: 40px;">\(x+3\neq 0 \rightarrow x\neq -3\) and \(x+1\neq 0 \rightarrow x\neq -1\)</p>
+<p>The difference of <img class="equation_image" title="\Large \frac{2x-5}{x^2+4x+3}-\frac{x+1}{x^2+4x+3}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x-5%257D%257Bx%255E2%252B4x%252B3%257D-%255Cfrac%257Bx%252B1%257D%257Bx%255E2%252B4x%252B3%257D?scale=1" alt="LaTeX: \Large \frac{2x-5}{x^2+4x+3}-\frac{x+1}{x^2+4x+3}" data-equation-content="\Large \frac{2x-5}{x^2+4x+3}-\frac{x+1}{x^2+4x+3}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{x-6}{(x+3)(x+1)}\) where \(x\neq -3, -1\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{x-6}{(x+3)(x+1)}\)</p>
+<p><br><br></p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Adding and Subtracting Rational Expressions without Common Denominators</strong></h4>
+<p data-start="4164" data-end="4310">When the denominators are <strong data-start="4190" data-end="4203">different</strong>, you must find the <strong data-start="4223" data-end="4230">LCD</strong>, rewrite each expression with the common denominator, and then add or subtract.</p>
+<p data-start="4312" data-end="4322"><strong data-start="4312" data-end="4322">Steps:</strong></p>
+<ol data-start="4323" data-end="4621">
+<li data-start="4323" data-end="4363">
+<p data-start="4326" data-end="4363">Factor all denominators completely.</p>
+<ul style="list-style-type: disc;" data-start="4323" data-end="4621">
+<li data-start="4323" data-end="4363">Remember factoring techniques.</li>
+<li data-start="4323" data-end="4363">Look for GCF first.</li>
+<li data-start="4323" data-end="4363">Find factors of the constant that combine to make the middle term.</li>
+<li data-start="4323" data-end="4363">Difference of squares: \(x^2-a^2\) factors as \((x+a)(x-a)\)</li>
+</ul>
+</li>
+<li data-start="4364" data-end="4479">
+<p data-start="4367" data-end="4479">Identify the <strong data-start="4380" data-end="4387">LCD</strong> by taking each distinct factor the greatest number of times it occurs in any denominator.</p>
+</li>
+<li data-start="4480" data-end="4554">
+<p data-start="4483" data-end="4554">Rewrite each fraction so that both have the LCD as their denominator.</p>
+</li>
+<li data-start="4555" data-end="4579">
+<p data-start="4558" data-end="4579">Combine numerators.</p>
+</li>
+<li data-start="4580" data-end="4621">
+<p data-start="4583" data-end="4621">Simplify and identify excluded values.</p>
+</li>
+</ol>
+<p><strong data-start="129" data-end="141"><br>Factors:</strong> The quantities multiplied together to form a product. For example, in \(3x(x+2)\), both \(3x\) and \((x+2)\) are factors of the product.</p>
+<p>When we talk about factors to create common denominators, factors are anything created when two algebraic expressions are multiplied.</p>
+<p>For example:</p>
+<ul>
+<li>In \(6x\), the factors are \(2\), \(3\), and \(x\) because \(2\cdot 3\cdot x = 6x\).</li>
+<li>In something like \(5x+10\), there is a GCF of 5 which makes \(5(x+2)\). Both \(5\) and \((x+2)\) are factors of the original binomial \(5x+10\).
+<ul>
+<li>If you compared denominators like \(5x+10\) and \(x+2\), they would have the factor \((x+2)\) in common since \(5x+10=5(x+2)\). The LCD would be \(5(x+2)\). So, the first denominator would be good, the second denominator would need to be multiplied by \(5\) to match.</li>
+</ul>
+</li>
+</ul>
+<p><br>Factors are NOT created with addition or subtraction. Addition and subtraction only separate terms, not factors.</p>
+<p>For example:</p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>If the denominators were \(x+2\) and \(x+3\).</li>
+<li>These are two separate factors that have nothing in common. They have like terms, but no common Factors.</li>
+<li>The LCD would be \((x+2)(x+3)\).</li>
+<li>So, you would multiply the first denominator by \(x+3\) and the second one by \(x+2\).</li>
+<li>That is similar to the numbers 7 and 8, they have no common factors. So, the LCD would be \(7\cdot 8 = 56\).</li>
+</ul>
+</li>
+</ul>
+</div>
+<h4><span style="color: #f6a50d;">Example 1</span></h4>
+<p>Find the sum.</p>
+<p><img class="equation_image" title="\Large \frac{2}{3x}+\frac{5}{2x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%257D%257B3x%257D%252B%255Cfrac%257B5%257D%257B2x%257D?scale=1" alt="LaTeX: \Large \frac{2}{3x}+\frac{5}{2x}" data-equation-content="\Large \frac{2}{3x}+\frac{5}{2x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. The denominators on this problem do not need to be factored since they are monomials.</p>
+<p>2. Compare the factors of the denominators to identify if they have anything in common and what the LCD is.</p>
+<p style="padding-left: 40px;">The denominator \(3x\) has the factors 3 and x in it.</p>
+<p style="padding-left: 40px;">The denominator \(2x\) has the factors 2 and x in it.</p>
+<p style="padding-left: 40px;">They have the factor x in common. The LCD will be \(3\cdot 2\cdot x\) or \(6x\).</p>
+<p style="padding-left: 40px;">So, we can multiply the first denominator by 2 and the second denominator by 3.</p>
+<p>3. Rewrite each fraction so that both have the same denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{2}{2}\cdot \frac{2}{3x} + \frac{5}{2x} \cdot \frac{3}{3} \\
+\Large \quad\quad\frac{4}{6x} + \frac{15}{6x} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%257D%257B2%257D%255Ccdot%2520%255Cfrac%257B2%257D%257B3x%257D%2520%252B%2520%255Cfrac%257B5%257D%257B2x%257D%2520%255Ccdot%2520%255Cfrac%257B3%257D%257B3%257D%2520%255C%255C%250A%255CLarge%2520%255Cquad%255Cquad%255Cfrac%257B4%257D%257B6x%257D%2520%252B%2520%255Cfrac%257B15%257D%257B6x%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{2}{2}\cdot \frac{2}{3x} + \frac{5}{2x} \cdot \frac{3}{3} \\
+\Large \quad\quad\frac{4}{6x} + \frac{15}{6x} \\" data-equation-content="\Large \frac{2}{2}\cdot \frac{2}{3x} + \frac{5}{2x} \cdot \frac{3}{3} \\
+\Large \quad\quad\frac{4}{6x} + \frac{15}{6x} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>4. Combine the numerators.</p>
+<p style="padding-left: 40px;">\(\Large \frac{4+15}{6x} \rightarrow \frac{19}{6x}\)</p>
+<p>5. Simplify if possible and identify excluded values.</p>
+<p style="padding-left: 40px;">The numerator of 19 and the denominator of 6x have no common factors that can be divided out. So, the expression is in its simplest form.</p>
+<p style="padding-left: 40px;">To find the excluded values, we set the denominator not equal to 0 and solve.</p>
+<p style="padding-left: 40px;">\(6x\neq 0 \rightarrow x\neq 0\)</p>
+<p>The sum of <img class="equation_image" title="\Large \frac{2}{3x}+\frac{5}{2x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2%257D%257B3x%257D%252B%255Cfrac%257B5%257D%257B2x%257D?scale=1" alt="LaTeX: \Large \frac{2}{3x}+\frac{5}{2x}" data-equation-content="\Large \frac{2}{3x}+\frac{5}{2x}" data-ignore-a11y-check="" loading="lazy"> is \(\frac{19}{6x}\) where \(x\neq 0\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\frac{19}{6x}\)</p>
+<h4><br><br><span style="color: #f6a50d;">Example 2</span></h4>
+<p>Find the difference.</p>
+<p><img class="equation_image" title="\Large \frac{3}{x+1}-\frac{x-4}{x-2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3%257D%257Bx%252B1%257D-%255Cfrac%257Bx-4%257D%257Bx-2%257D?scale=1" alt="LaTeX: \Large \frac{3}{x+1}-\frac{x-4}{x-2}" data-equation-content="\Large \frac{3}{x+1}-\frac{x-4}{x-2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. The denominators on this problem do not need to be factored since they are linear binomials with no GCF.</p>
+<p>2. Compare the factors of the denominators to identify if they have anything in common and what the LCD is.</p>
+<p style="padding-left: 40px;">The denominator \(x+1\) is the factor \((x+1)\).</p>
+<p style="padding-left: 40px;">The denominator \(x-2\) is the factor \((x-2)\).</p>
+<p style="padding-left: 40px;">They are not the same factors. The LCD will be \((x+1)(x-2)\).</p>
+<p style="padding-left: 40px;">So, we can multiply the first denominator by \((x-2)\) and the second denominator by \((x+1)\).</p>
+<p>3. Rewrite each fraction so that both have the same denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{x-2}{x-2}\cdot \frac{3}{x+1} - \frac{x-4}{x-2} \cdot \frac{x+1}{x+1} \\
+\Large \frac{3(x-2)}{(x+1)(x-2)} - \frac{(x-4)(x+1)}{(x+1)(x-2)} \\
+\Large \frac{3x-6}{(x+1)(x-2)} - \frac{x^2-3x-4}{(x+1)(x-2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx-2%257D%257Bx-2%257D%255Ccdot%2520%255Cfrac%257B3%257D%257Bx%252B1%257D%2520-%2520%255Cfrac%257Bx-4%257D%257Bx-2%257D%2520%255Ccdot%2520%255Cfrac%257Bx%252B1%257D%257Bx%252B1%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B3(x-2)%257D%257B(x%252B1)(x-2)%257D%2520-%2520%255Cfrac%257B(x-4)(x%252B1)%257D%257B(x%252B1)(x-2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B3x-6%257D%257B(x%252B1)(x-2)%257D%2520-%2520%255Cfrac%257Bx%255E2-3x-4%257D%257B(x%252B1)(x-2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{x-2}{x-2}\cdot \frac{3}{x+1} - \frac{x-4}{x-2} \cdot \frac{x+1}{x+1} \\
+\Large \frac{3(x-2)}{(x+1)(x-2)} - \frac{(x-4)(x+1)}{(x+1)(x-2)} \\
+\Large \frac{3x-6}{(x+1)(x-2)} - \frac{x^2-3x-4}{(x+1)(x-2)} \\" data-equation-content="\Large \frac{x-2}{x-2}\cdot \frac{3}{x+1} - \frac{x-4}{x-2} \cdot \frac{x+1}{x+1} \\
+\Large \frac{3(x-2)}{(x+1)(x-2)} - \frac{(x-4)(x+1)}{(x+1)(x-2)} \\
+\Large \frac{3x-6}{(x+1)(x-2)} - \frac{x^2-3x-4}{(x+1)(x-2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>4. Combine the numerators.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{3x-6}{(x+1)(x-2)} - \frac{x^2-3x-4}{(x+1)(x-2)} \\
+\Large \frac{3x-6-(x^2-3x-4)}{(x+1)(x-2)} \\
+\Large \frac{-x^2+6x-2}{(x+1)(x-2)}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3x-6%257D%257B(x%252B1)(x-2)%257D%2520-%2520%255Cfrac%257Bx%255E2-3x-4%257D%257B(x%252B1)(x-2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B3x-6-(x%255E2-3x-4)%257D%257B(x%252B1)(x-2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B-x%255E2%252B6x-2%257D%257B(x%252B1)(x-2)%257D?scale=1" alt="LaTeX: \Large \frac{3x-6}{(x+1)(x-2)} - \frac{x^2-3x-4}{(x+1)(x-2)} \\
+\Large \frac{3x-6-(x^2-3x-4)}{(x+1)(x-2)} \\
+\Large \frac{-x^2+6x-2}{(x+1)(x-2)}" data-equation-content="\Large \frac{3x-6}{(x+1)(x-2)} - \frac{x^2-3x-4}{(x+1)(x-2)} \\
+\Large \frac{3x-6-(x^2-3x-4)}{(x+1)(x-2)} \\
+\Large \frac{-x^2+6x-2}{(x+1)(x-2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>5. Simplify if possible and identify excluded values.</p>
+<p style="padding-left: 40px;">We will factor the numerator to see if it has any factors in common with the denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{-x^2+6x-2}{(x+1)(x-2)} \\
+\space \\
+-x^2+6x-2\implies GCF=-1 \\
+-1(x^2-6x+2)\\
+\space \\
+\Large \frac{-1(x^2-6x+2)}{(x+1)(x-2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B-x%255E2%252B6x-2%257D%257B(x%252B1)(x-2)%257D%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A-x%255E2%252B6x-2%255Cimplies%2520GCF%253D-1%2520%255C%255C%250A-1(x%255E2-6x%252B2)%255C%255C%250A%255Cspace%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B-1(x%255E2-6x%252B2)%257D%257B(x%252B1)(x-2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{-x^2+6x-2}{(x+1)(x-2)} \\
+\space \\
+-x^2+6x-2\implies GCF=-1 \\
+-1(x^2-6x+2)\\
+\space \\
+\Large \frac{-1(x^2-6x+2)}{(x+1)(x-2)} \\" data-equation-content="\Large \frac{-x^2+6x-2}{(x+1)(x-2)} \\
+\space \\
+-x^2+6x-2\implies GCF=-1 \\
+-1(x^2-6x+2)\\
+\space \\
+\Large \frac{-1(x^2-6x+2)}{(x+1)(x-2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">None of the factors in the numerator match the factors in the denominators.</p>
+<p style="padding-left: 40px;">To find the excluded values, we set the denominator not equal to 0 and solve.</p>
+<p style="padding-left: 40px;">\(x+1\neq 0 \rightarrow x\neq -1\) and \(x-2\neq 0 \rightarrow x\neq 2\)</p>
+<p>The difference of <img class="equation_image" title="\Large \frac{3}{x+1}-\frac{x-4}{x-2}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3%257D%257Bx%252B1%257D-%255Cfrac%257Bx-4%257D%257Bx-2%257D?scale=1" alt="LaTeX: \Large \frac{3}{x+1}-\frac{x-4}{x-2}" data-equation-content="\Large \frac{3}{x+1}-\frac{x-4}{x-2}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{-1(x^2-6x+2)}{(x+1)(x-2)}\) where \(x\neq -1, 2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{-1(x^2-6x+2)}{(x+1)(x-2)}\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 3</span></h4>
+<p>Find the difference.</p>
+<p><img class="equation_image" title="\Large \frac{x+1}{x+2}-\frac{3x}{x-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B1%257D%257Bx%252B2%257D-%255Cfrac%257B3x%257D%257Bx-1%257D?scale=1" alt="LaTeX: \Large \frac{x+1}{x+2}-\frac{3x}{x-1}" data-equation-content="\Large \frac{x+1}{x+2}-\frac{3x}{x-1}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. The denominators on this problem do not need to be factored since they are linear binomials with no GCF.</p>
+<p>2. Compare the factors of the denominators to identify if they have anything in common and what the LCD is.</p>
+<p style="padding-left: 40px;">The denominator \(x+2\) is the factor \((x+2)\).</p>
+<p style="padding-left: 40px;">The denominator \(x-1\) is the factor \((x-1)\).</p>
+<p style="padding-left: 40px;">They are not the same factors. The LCD will be \((x+2)(x-1)\).</p>
+<p style="padding-left: 40px;">So, we can multiply the first denominator by \((x-1)\) and the second denominator by \((x+2)\).</p>
+<p>3. Rewrite each fraction so that both have the same denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{x-1}{x-1}\cdot \frac{x+1}{x+2} - \frac{3x}{x-1} \cdot \frac{x+2}{x+2} \\
+\Large \frac{(x-1)(x+1)}{(x-1)(x+2)} - \frac{3x(x+2)}{(x-1)(x+2)} \\
+\Large \frac{x^2-1}{(x-1)(x+2)} - \frac{3x^2+6x}{(x-1)(x+2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx-1%257D%257Bx-1%257D%255Ccdot%2520%255Cfrac%257Bx%252B1%257D%257Bx%252B2%257D%2520-%2520%255Cfrac%257B3x%257D%257Bx-1%257D%2520%255Ccdot%2520%255Cfrac%257Bx%252B2%257D%257Bx%252B2%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B(x-1)(x%252B1)%257D%257B(x-1)(x%252B2)%257D%2520-%2520%255Cfrac%257B3x(x%252B2)%257D%257B(x-1)(x%252B2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257Bx%255E2-1%257D%257B(x-1)(x%252B2)%257D%2520-%2520%255Cfrac%257B3x%255E2%252B6x%257D%257B(x-1)(x%252B2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{x-1}{x-1}\cdot \frac{x+1}{x+2} - \frac{3x}{x-1} \cdot \frac{x+2}{x+2} \\
+\Large \frac{(x-1)(x+1)}{(x-1)(x+2)} - \frac{3x(x+2)}{(x-1)(x+2)} \\
+\Large \frac{x^2-1}{(x-1)(x+2)} - \frac{3x^2+6x}{(x-1)(x+2)} \\" data-equation-content="\Large \frac{x-1}{x-1}\cdot \frac{x+1}{x+2} - \frac{3x}{x-1} \cdot \frac{x+2}{x+2} \\
+\Large \frac{(x-1)(x+1)}{(x-1)(x+2)} - \frac{3x(x+2)}{(x-1)(x+2)} \\
+\Large \frac{x^2-1}{(x-1)(x+2)} - \frac{3x^2+6x}{(x-1)(x+2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>4. Combine the numerators.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{x^2-1}{(x-1)(x+2)} - \frac{3x^2+6x}{(x-1)(x+2)} \\
+\Large \frac{x^2-1-(3x^2+6x)}{(x-1)(x+2)} \\
+\Large \frac{-2x^2-6x-1}{(x-1)(x+2)}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%255E2-1%257D%257B(x-1)(x%252B2)%257D%2520-%2520%255Cfrac%257B3x%255E2%252B6x%257D%257B(x-1)(x%252B2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257Bx%255E2-1-(3x%255E2%252B6x)%257D%257B(x-1)(x%252B2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B-2x%255E2-6x-1%257D%257B(x-1)(x%252B2)%257D?scale=1" alt="LaTeX: \Large \frac{x^2-1}{(x-1)(x+2)} - \frac{3x^2+6x}{(x-1)(x+2)} \\
+\Large \frac{x^2-1-(3x^2+6x)}{(x-1)(x+2)} \\
+\Large \frac{-2x^2-6x-1}{(x-1)(x+2)}" data-equation-content="\Large \frac{x^2-1}{(x-1)(x+2)} - \frac{3x^2+6x}{(x-1)(x+2)} \\
+\Large \frac{x^2-1-(3x^2+6x)}{(x-1)(x+2)} \\
+\Large \frac{-2x^2-6x-1}{(x-1)(x+2)}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>5. Simplify if possible and identify excluded values.</p>
+<p style="padding-left: 40px;">We will factor the numerator to see if it has any factors in common with the denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{-2x^2-6x-1}{(x-1)(x+2)} \\
+\space \\
+-2x^2-6x-1\implies GCF=-1 \\
+-1(2x^2+6x+1)\; \implies2\cdot1=2\implies no\; factors\; of\; 2\; will\; make\; 6 \\
+\space \\
+\Large \frac{-2x^2-6x-1}{(x-1)(x+2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B-2x%255E2-6x-1%257D%257B(x-1)(x%252B2)%257D%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A-2x%255E2-6x-1%255Cimplies%2520GCF%253D-1%2520%255C%255C%250A-1(2x%255E2%252B6x%252B1)%255C%253B%2520%255Cimplies2%255Ccdot1%253D2%255Cimplies%2520no%255C%253B%2520factors%255C%253B%2520of%255C%253B%25202%255C%253B%2520will%255C%253B%2520make%255C%253B%25206%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B-2x%255E2-6x-1%257D%257B(x-1)(x%252B2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{-2x^2-6x-1}{(x-1)(x+2)} \\
+\space \\
+-2x^2-6x-1\implies GCF=-1 \\
+-1(2x^2+6x+1)\; \implies2\cdot1=2\implies no\; factors\; of\; 2\; will\; make\; 6 \\
+\space \\
+\Large \frac{-2x^2-6x-1}{(x-1)(x+2)} \\" data-equation-content="\Large \frac{-2x^2-6x-1}{(x-1)(x+2)} \\
+\space \\
+-2x^2-6x-1\implies GCF=-1 \\
+-1(2x^2+6x+1)\; \implies2\cdot1=2\implies no\; factors\; of\; 2\; will\; make\; 6 \\
+\space \\
+\Large \frac{-2x^2-6x-1}{(x-1)(x+2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">None of the factors in the numerator match the factors in the denominators.</p>
+<p style="padding-left: 40px;">To find the excluded values, we set the denominator not equal to 0 and solve.</p>
+<p style="padding-left: 40px;">\(x-1\neq 0 \rightarrow x\neq 1\) and \(x+2\neq 0 \rightarrow x\neq -2\)</p>
+<p>The difference of <img class="equation_image" title="\Large \frac{x+1}{x+2}-\frac{3x}{x-1}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B1%257D%257Bx%252B2%257D-%255Cfrac%257B3x%257D%257Bx-1%257D?scale=1" alt="LaTeX: \Large \frac{x+1}{x+2}-\frac{3x}{x-1}" data-equation-content="\Large \frac{x+1}{x+2}-\frac{3x}{x-1}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{-2x^2-6x-1}{(x-1)(x+2)}\) where \(x\neq 1, -2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{-2x^2-6x-1}{(x-1)(x+2)}\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 4</span></h4>
+<p>Find the sum.</p>
+<p><img class="equation_image" title="\Large \frac{2x}{x^2-4}+\frac{2}{x^2+2x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%257D%257Bx%255E2-4%257D%252B%255Cfrac%257B2%257D%257Bx%255E2%252B2x%257D?scale=1" alt="LaTeX: \Large \frac{2x}{x^2-4}+\frac{2}{x^2+2x}" data-equation-content="\Large \frac{2x}{x^2-4}+\frac{2}{x^2+2x}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. First, we will begin by factoring the denominators so we can identify their factors.</p>
+<p style="padding-left: 40px;">\(x^2-4\) is a difference of squares. It factors as such \((x+2)(x-2)\)</p>
+<p style="padding-left: 40px;">\(x^2+2x\) has a GCF of x and factors as such \(x(x+2)\)</p>
+<p>2. Compare the factors of the denominators to identify if they have anything in common and what the LCD is.</p>
+<p style="padding-left: 40px;">The denominator \(x^2-4\) is the factors \((x+2)(x-2)\).</p>
+<p style="padding-left: 40px;">The denominator \(x^2+2x\) is the factors \(x(x+2)\).</p>
+<p style="padding-left: 40px;">They have the factor \((x+2)\) in common. The LCD will be \(x(x+2)(x-2)\).</p>
+<p style="padding-left: 40px;">So, we can multiply the first denominator by \(x\) and the second denominator by \((x-2)\).</p>
+<p>3. Rewrite each fraction so that both have the same denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{x}{x}\cdot \frac{2x}{(x+2)(x-2)} + \frac{2}{x(x+2)} \cdot \frac{x-2}{x-2} \\
+\Large \frac{x\cdot 2x}{x(x+2)(x-2)}+ \frac{2(x-2)}{x(x+2)(x-2)} \\
+\Large \frac{2x^2}{x(x+2)(x-2)}+ \frac{2x-4}{x(x+2)(x-2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%257D%257Bx%257D%255Ccdot%2520%255Cfrac%257B2x%257D%257B(x%252B2)(x-2)%257D%2520%252B%2520%255Cfrac%257B2%257D%257Bx(x%252B2)%257D%2520%255Ccdot%2520%255Cfrac%257Bx-2%257D%257Bx-2%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257Bx%255Ccdot%25202x%257D%257Bx(x%252B2)(x-2)%257D%252B%2520%255Cfrac%257B2(x-2)%257D%257Bx(x%252B2)(x-2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B2x%255E2%257D%257Bx(x%252B2)(x-2)%257D%252B%2520%255Cfrac%257B2x-4%257D%257Bx(x%252B2)(x-2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{x}{x}\cdot \frac{2x}{(x+2)(x-2)} + \frac{2}{x(x+2)} \cdot \frac{x-2}{x-2} \\
+\Large \frac{x\cdot 2x}{x(x+2)(x-2)}+ \frac{2(x-2)}{x(x+2)(x-2)} \\
+\Large \frac{2x^2}{x(x+2)(x-2)}+ \frac{2x-4}{x(x+2)(x-2)} \\" data-equation-content="\Large \frac{x}{x}\cdot \frac{2x}{(x+2)(x-2)} + \frac{2}{x(x+2)} \cdot \frac{x-2}{x-2} \\
+\Large \frac{x\cdot 2x}{x(x+2)(x-2)}+ \frac{2(x-2)}{x(x+2)(x-2)} \\
+\Large \frac{2x^2}{x(x+2)(x-2)}+ \frac{2x-4}{x(x+2)(x-2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>4. Combine the numerators.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{2x^2}{x(x+2)(x-2)}+ \frac{2x-4}{x(x+2)(x-2)} \\
+\Large \frac{2x^2+2x-4}{x(x+2)(x-2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%255E2%257D%257Bx(x%252B2)(x-2)%257D%252B%2520%255Cfrac%257B2x-4%257D%257Bx(x%252B2)(x-2)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B2x%255E2%252B2x-4%257D%257Bx(x%252B2)(x-2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{2x^2}{x(x+2)(x-2)}+ \frac{2x-4}{x(x+2)(x-2)} \\
+\Large \frac{2x^2+2x-4}{x(x+2)(x-2)} \\" data-equation-content="\Large \frac{2x^2}{x(x+2)(x-2)}+ \frac{2x-4}{x(x+2)(x-2)} \\
+\Large \frac{2x^2+2x-4}{x(x+2)(x-2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>5. Simplify if possible and identify excluded values.</p>
+<p style="padding-left: 40px;">We will factor the numerator to see if it has any factors in common with the denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{2x^2+2x-4}{x(x+2)(x-2)} \\
+\space \\
+2x^2+2x-4\implies GCF=2 \\
+2(x^2+x-2)\; \implies2\cdot-1=-2\; and\;  2+-1=1 \\
+\space \\
+\Large \frac{2(x+2)(x-1)}{x(x+2)(x-2)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%255E2%252B2x-4%257D%257Bx(x%252B2)(x-2)%257D%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A2x%255E2%252B2x-4%255Cimplies%2520GCF%253D2%2520%255C%255C%250A2(x%255E2%252Bx-2)%255C%253B%2520%255Cimplies2%255Ccdot-1%253D-2%255C%253B%2520and%255C%253B%2520%25202%252B-1%253D1%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B2(x%252B2)(x-1)%257D%257Bx(x%252B2)(x-2)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{2x^2+2x-4}{x(x+2)(x-2)} \\
+\space \\
+2x^2+2x-4\implies GCF=2 \\
+2(x^2+x-2)\; \implies2\cdot-1=-2\; and\;  2+-1=1 \\
+\space \\
+\Large \frac{2(x+2)(x-1)}{x(x+2)(x-2)} \\" data-equation-content="\Large \frac{2x^2+2x-4}{x(x+2)(x-2)} \\
+\space \\
+2x^2+2x-4\implies GCF=2 \\
+2(x^2+x-2)\; \implies2\cdot-1=-2\; and\;  2+-1=1 \\
+\space \\
+\Large \frac{2(x+2)(x-1)}{x(x+2)(x-2)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">Noticed that there is a factor \((x+2)\) on the top and on the bottom. This common factor can be canceled out since \(\frac{(x+2)}{(x+2)}=1\).</p>
+<p style="padding-left: 40px;">\(\Large \frac{2(x-1)}{x(x-2)}\)</p>
+<p style="padding-left: 40px;">To find the excluded values, we set the denominator not equal to 0 and solve.</p>
+<p style="padding-left: 40px;">\(x\neq 0\) and \(x-2\neq 0 \rightarrow x\neq 2\)</p>
+<p>The sum of <img class="equation_image" title="\Large \frac{2x}{x^2-4}+\frac{2}{x^2+2x}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%257D%257Bx%255E2-4%257D%252B%255Cfrac%257B2%257D%257Bx%255E2%252B2x%257D?scale=1" alt="LaTeX: \Large \frac{2x}{x^2-4}+\frac{2}{x^2+2x}" data-equation-content="\Large \frac{2x}{x^2-4}+\frac{2}{x^2+2x}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{2(x-1)}{x(x-2)}\) where \(x\neq 0, 2\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{2(x-1)}{x(x-2)}\)</p>
+<h4><span style="color: #f6a50d;"><br><br>Example 5</span></h4>
+<p>Find the sum.</p>
+<p><img class="equation_image" title="\Large \frac{2x+1}{x^2+3x+2}+\frac{x}{x^2+5x+6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%252B1%257D%257Bx%255E2%252B3x%252B2%257D%252B%255Cfrac%257Bx%257D%257Bx%255E2%252B5x%252B6%257D?scale=1" alt="LaTeX: \Large \frac{2x+1}{x^2+3x+2}+\frac{x}{x^2+5x+6}" data-equation-content="\Large \frac{2x+1}{x^2+3x+2}+\frac{x}{x^2+5x+6}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>1. First, we will begin by factoring the denominators so we can identify their factors.</p>
+<p style="padding-left: 40px;">\(x^2+3x+2\) is a typical quadratic where \(2\cdot 1=2\) and \(2+1=3\). It factors as such \((x+2)(x+1)\)</p>
+<p style="padding-left: 40px;">\(x^2+5x+6\) is also a typical quadratic where \(2\cdot 3=6\) and \(2+3=5\). It factors as such \((x+2)(x+3)\)</p>
+<p>2. Compare the factors of the denominators to identify if they have anything in common and what the LCD is.</p>
+<p style="padding-left: 40px;">The denominator \(x^2+3x+2\) is the factors \((x+2)(x+1)\).</p>
+<p style="padding-left: 40px;">The denominator \(x^2+5x+6\) is the factors \((x+2)(x+3)\).</p>
+<p style="padding-left: 40px;">They have the factor \((x+2)\) in common. The LCD will be \((x+2)(x+1)(x+3)\).</p>
+<p style="padding-left: 40px;">So, we can multiply the first denominator by \((x+3)\) and the second denominator by \((x+1)\).</p>
+<p>3. Rewrite each fraction so that both have the same denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{x+3}{x+3}\cdot \frac{2x+1}{(x+2)(x+1)} + \frac{x}{(x+3)(x+2)} \cdot \frac{x+1}{x+1} \\
+\Large \frac{(x+3)(2x+1)}{(x+3)(x+2)(x+1)}+ \frac{x(x+1)}{(x+3)(x+2)(x+1)} \\
+\Large \frac{2x^2+7x+3}{(x+3)(x+2)(x+1)}+ \frac{x^2+x}{(x+3)(x+2)(x+1)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257Bx%252B3%257D%257Bx%252B3%257D%255Ccdot%2520%255Cfrac%257B2x%252B1%257D%257B(x%252B2)(x%252B1)%257D%2520%252B%2520%255Cfrac%257Bx%257D%257B(x%252B3)(x%252B2)%257D%2520%255Ccdot%2520%255Cfrac%257Bx%252B1%257D%257Bx%252B1%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B(x%252B3)(2x%252B1)%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%252B%2520%255Cfrac%257Bx(x%252B1)%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B2x%255E2%252B7x%252B3%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%252B%2520%255Cfrac%257Bx%255E2%252Bx%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{x+3}{x+3}\cdot \frac{2x+1}{(x+2)(x+1)} + \frac{x}{(x+3)(x+2)} \cdot \frac{x+1}{x+1} \\
+\Large \frac{(x+3)(2x+1)}{(x+3)(x+2)(x+1)}+ \frac{x(x+1)}{(x+3)(x+2)(x+1)} \\
+\Large \frac{2x^2+7x+3}{(x+3)(x+2)(x+1)}+ \frac{x^2+x}{(x+3)(x+2)(x+1)} \\" data-equation-content="\Large \frac{x+3}{x+3}\cdot \frac{2x+1}{(x+2)(x+1)} + \frac{x}{(x+3)(x+2)} \cdot \frac{x+1}{x+1} \\
+\Large \frac{(x+3)(2x+1)}{(x+3)(x+2)(x+1)}+ \frac{x(x+1)}{(x+3)(x+2)(x+1)} \\
+\Large \frac{2x^2+7x+3}{(x+3)(x+2)(x+1)}+ \frac{x^2+x}{(x+3)(x+2)(x+1)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>4. Combine the numerators.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{2x^2+7x+3}{(x+3)(x+2)(x+1)}+ \frac{x^2+x}{(x+3)(x+2)(x+1)} \\
+\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%255E2%252B7x%252B3%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%252B%2520%255Cfrac%257Bx%255E2%252Bx%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B3x%255E2%252B8x%252B3%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{2x^2+7x+3}{(x+3)(x+2)(x+1)}+ \frac{x^2+x}{(x+3)(x+2)(x+1)} \\
+\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\" data-equation-content="\Large \frac{2x^2+7x+3}{(x+3)(x+2)(x+1)}+ \frac{x^2+x}{(x+3)(x+2)(x+1)} \\
+\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p>5. Simplify if possible and identify excluded values.</p>
+<p style="padding-left: 40px;">We will factor the numerator to see if it has any factors in common with the denominator.</p>
+<p style="padding-left: 40px;"><img class="equation_image" title="\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\
+\space \\
+3x^2+8x+3\;first\; 3\cdot3=9 \\
+no\; factors\; of\; 9\; that\; combine\; to\; 8 \\
+\space \\
+\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B3x%255E2%252B8x%252B3%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A3x%255E2%252B8x%252B3%255C%253Bfirst%255C%253B%25203%255Ccdot3%253D9%2520%255C%255C%250Ano%255C%253B%2520factors%255C%253B%2520of%255C%253B%25209%255C%253B%2520that%255C%253B%2520combine%255C%253B%2520to%255C%253B%25208%2520%255C%255C%250A%255Cspace%2520%255C%255C%250A%255CLarge%2520%255Cfrac%257B3x%255E2%252B8x%252B3%257D%257B(x%252B3)(x%252B2)(x%252B1)%257D%2520%255C%255C?scale=1" alt="LaTeX: \Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\
+\space \\
+3x^2+8x+3\;first\; 3\cdot3=9 \\
+no\; factors\; of\; 9\; that\; combine\; to\; 8 \\
+\space \\
+\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\" data-equation-content="\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\
+\space \\
+3x^2+8x+3\;first\; 3\cdot3=9 \\
+no\; factors\; of\; 9\; that\; combine\; to\; 8 \\
+\space \\
+\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)} \\" data-ignore-a11y-check="" loading="lazy"></p>
+<p style="padding-left: 40px;">Since the numerator cannot be factored, there are no factors to reduce out.</p>
+<p style="padding-left: 40px;">To find the excluded values, we set the denominator not equal to 0 and solve.</p>
+<p style="padding-left: 40px;">\(x+3\neq 0 \rightarrow x\neq-3\) and \(x+2\neq 0 \rightarrow x\neq -2\) and \(x+1\neq 0 \rightarrow x\neq -1\)</p>
+<p>The sum of <img class="equation_image" title="\Large \frac{2x+1}{x^2+3x+2}+\frac{x}{x^2+5x+6}" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520%255Cfrac%257B2x%252B1%257D%257Bx%255E2%252B3x%252B2%257D%252B%255Cfrac%257Bx%257D%257Bx%255E2%252B5x%252B6%257D?scale=1" alt="LaTeX: \Large \frac{2x+1}{x^2+3x+2}+\frac{x}{x^2+5x+6}" data-equation-content="\Large \frac{2x+1}{x^2+3x+2}+\frac{x}{x^2+5x+6}" data-ignore-a11y-check="" loading="lazy"> is \(\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)}\) where \(x\neq -3,-2,-1\).</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> \(\Large \frac{3x^2+8x+3}{(x+3)(x+2)(x+1)}\)</p>
+<h4 data-start="6217" data-end="6232"><strong data-start="6221" data-end="6232"><br><br>Conclusion</strong></h4>
+<p data-start="6233" data-end="6635">Adding and subtracting rational algebraic expressions works exactly like adding and subtracting fractions—<strong data-start="6339" data-end="6376">the denominators must be the same</strong>.<br data-start="6377" data-end="6380">When denominators are not the same, you <strong data-start="6420" data-end="6430">factor</strong> them and find the <strong data-start="6449" data-end="6456">LCD</strong>, rewrite each expression, and then <strong data-start="6492" data-end="6516">combine and simplify</strong>.<br data-start="6517" data-end="6520">Always remember to state <strong data-start="6545" data-end="6564">excluded values</strong>, since any denominator equal to zero makes the expression undefined.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="1408" data-end="1528">1. How are operations with rational algebraic expressions similar to and different from operations with rational numbers?</p>
+<p data-start="1408" data-end="1528"><span style="font-size: 1rem;">2. Why must rational expressions have a common denominator before they can be added or subtracted?</span></p>
+<p data-start="1408" data-end="1528"><span style="font-size: 1rem;">3. How can factoring help in finding a least common denominator?</span></p>
+<p data-start="1408" data-end="1528"><span style="font-size: 1rem;">4. Why is it important to identify and exclude values that make the denominator zero?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.01a &middot; Add and Subtract Rational Expressions</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

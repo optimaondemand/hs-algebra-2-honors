@@ -1,0 +1,1150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.03 Identifying Transformations of Cubics</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Polynomial Functions in Two Variables</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Polynomial Functions in Two Variables</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Identifying Transformations of Cubics</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="351" data-end="377">Horizontal Compression</strong>: A transformation that squeezes the graph of a function toward the y-axis by multiplying the input by a number greater than 1.</p>
+<p><strong data-start="507" data-end="527">Horizontal Shift</strong>: A transformation that moves the graph left or right, based on a change to the input inside the function.</p>
+<p><strong data-start="636" data-end="658">Horizontal Stretch</strong>: A transformation that pulls the graph of a function away from the y-axis by multiplying the input by a number between 0 and 1.</p>
+<p><strong data-start="789" data-end="798">Input</strong>: The x-value or independent variable of a function.</p>
+<p><strong data-start="853" data-end="863">Output</strong>: The y-value or dependent variable of a function.</p>
+<p><strong data-start="916" data-end="930">Reflection</strong>: A transformation that flips the graph over the x-axis or y-axis.</p>
+<p><strong data-start="999" data-end="1017">Transformation</strong>: A change made to the graph of a function, including shifts, stretches, compressions, and reflections.</p>
+<p><strong data-start="1123" data-end="1138">Translation</strong>: A transformation that moves the graph up, down, left, or right without changing its shape.</p>
+<p><strong data-start="1233" data-end="1257">Vertical Compression</strong>: A transformation that pushes the graph of a function closer to the x-axis by multiplying the output by a number between 0 and 1.</p>
+<p><strong data-start="1390" data-end="1408">Vertical Shift</strong>: A transformation that moves the graph of a function up or down, based on a change added to or subtracted from the function’s output.</p>
+<p><strong data-start="1545" data-end="1565">Vertical Stretch</strong>: A transformation that pulls the graph of a function away from the x-axis by multiplying the output by a number greater than 1.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how the graph of a <strong data-start="1851" data-end="1873">cubic function</strong> changes when it undergoes a transformation. The <strong data-start="1922" data-end="1941">parent function</strong> of a cubic is <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy">. By applying different transformations, we can shift, stretch, compress, or reflect the S-shaped curve. These changes affect the shape or position of the graph but keep its basic S-shape form. Understanding how transformations relate to the equation and graph helps us quickly identify and describe changes in quadratic functions.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Transformation of a Parent Function</strong></h4>
+<p>A transformation is any change to a function that affects its graph. For cubic functions, the parent function is:</p>
+<p><img class="equation_image" title="\Large f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/%255CLarge%2520f(x)%253Dx%255E3?scale=1" alt="LaTeX: \Large f(x)=x^3" data-equation-content="\Large f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>We apply transformations by modifying the equation.</p>
+<p>Here are the different types of transformations.</p>
+<ul>
+<li>Vertical Translation (Shift)
+<ul>
+<li><img class="equation_image" title="f(x)+k" src="https://optimadomi.instructure.com/equation_images/f(x)%252Bk?scale=1" alt="LaTeX: f(x)+k" data-equation-content="f(x)+k" data-ignore-a11y-check="" loading="lazy">: Moves the graph UP <img class="equation_image" title="k" src="https://optimadomi.instructure.com/equation_images/k?scale=1" alt="LaTeX: k" data-equation-content="k" data-ignore-a11y-check="" loading="lazy"> units</li>
+<li><img class="equation_image" title="f(x)-k" src="https://optimadomi.instructure.com/equation_images/f(x)-k?scale=1" alt="LaTeX: f(x)-k" data-equation-content="f(x)-k" data-ignore-a11y-check="" loading="lazy">: Moved the graph DOWN&nbsp;<img class="equation_image" title="k" src="https://optimadomi.instructure.com/equation_images/k?scale=1" alt="LaTeX: k" data-equation-content="k" data-ignore-a11y-check="" loading="lazy"> units<br><br></li>
+</ul>
+</li>
+<li>Horizontal Translation (Shift)
+<ul>
+<li><img class="equation_image" title="f(x+k)" src="https://optimadomi.instructure.com/equation_images/f(x%252Bk)?scale=1" alt="LaTeX: f(x+k)" data-equation-content="f(x+k)" data-ignore-a11y-check="" loading="lazy">: Moves the graph LEFT by <img class="equation_image" title="k" src="https://optimadomi.instructure.com/equation_images/k?scale=1" alt="LaTeX: k" data-equation-content="k" data-ignore-a11y-check="" loading="lazy"> units</li>
+<li><img class="equation_image" title="f(x-k)" src="https://optimadomi.instructure.com/equation_images/f(x-k)?scale=1" alt="LaTeX: f(x-k)" data-equation-content="f(x-k)" data-ignore-a11y-check="" loading="lazy">: Moves the graph RIGHT by <img class="equation_image" title="k" src="https://optimadomi.instructure.com/equation_images/k?scale=1" alt="LaTeX: k" data-equation-content="k" data-ignore-a11y-check="" loading="lazy"> units<br><br></li>
+</ul>
+</li>
+<li>Vertical Stretch/Compression
+<ul>
+<li><img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>If <img class="equation_image" title="k>1" src="https://optimadomi.instructure.com/equation_images/k%253E1?scale=1" alt="LaTeX: k>1" data-equation-content="k>1" data-ignore-a11y-check="" loading="lazy">: Stretches the graph vertically</li>
+<li>If <img class="equation_image" title="0<k<1" src="https://optimadomi.instructure.com/equation_images/0%253Ck%253C1?scale=1" alt="LaTeX: 0<k<1" data-equation-content="0<k<1" data-ignore-a11y-check="" loading="lazy">: Compresses the graph vertically<br><br></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Horizontal Stretch/Compression
+<ul>
+<li><img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>If <img class="equation_image" title="k>1" src="https://optimadomi.instructure.com/equation_images/k%253E1?scale=1" alt="LaTeX: k>1" data-equation-content="k>1" data-ignore-a11y-check="" loading="lazy">: Compresses the graph horizontally</li>
+<li>If <img class="equation_image" title="0< k<1" src="https://optimadomi.instructure.com/equation_images/0%253C%2520k%253C1?scale=1" alt="LaTeX: 0< k<1" data-equation-content="0< k<1" data-ignore-a11y-check="" loading="lazy">: Stretches the graph horizontally<br><br></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Reflection
+<ul>
+<li><img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">: Reflected over the x-axis when <img class="equation_image" title="k<0" src="https://optimadomi.instructure.com/equation_images/k%253C0?scale=1" alt="LaTeX: k<0" data-equation-content="k<0" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><br><strong>Parent Function <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></strong></p>
+<p><strong>Graph:</strong></p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/c6repiaw4i?embed" width="400" height="400" loading="lazy"></iframe></p>
+<p><strong><span style="font-size: 1rem;">Table of Values:</span></strong></p>
+<table style="border-collapse: collapse; width: 15.5817%; height: 129px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.0346%; text-align: center;"><img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"></td>
+<td style="width: 50.0346%; text-align: center;"><img class="equation_image" title="f(x)=x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2?scale=1" alt="LaTeX: f(x)=x^2" data-equation-content="f(x)=x^2" data-ignore-a11y-check="" loading="lazy"></td>
+</tr>
+<tr>
+<td style="width: 50.0346%; text-align: center;">-2</td>
+<td style="width: 50.0346%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 50.0346%; text-align: center;">-1</td>
+<td style="width: 50.0346%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.0346%; text-align: center;">0</td>
+<td style="width: 50.0346%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.0346%; text-align: center;">1</td>
+<td style="width: 50.0346%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.0346%; text-align: center;">2</td>
+<td style="width: 50.0346%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Identifying and Describing Transformations</strong></h4>
+<p>When observing graphs and equations, you can identify if the function has been translated, stretched, or compressed.</p>
+<p>Cubic functions have a center point and an S-shape curved graph. You can observe the curve's center point and shape to see:</p>
+<ul>
+<li>did the center point move left/right or up/down, showing a translation or shift</li>
+<li>did the shape of the S change in width to show a stretch or compression</li>
+</ul>
+<p>In a graph, a vertical stretch and a horizontal compression would look the same. The key difference would be that a horizontal compression of the same factor would have less width. As well as a vertical compression and a horizontal stretch, note that the horizontal stretch of the same factor would have a greater width than the vertical compression.</p>
+<h4><strong><br>Examples</strong></h4>
+<strong><span style="color: #e59b10;">Vertical Translations Up and Down:</span></strong>
+<table style="border-collapse: collapse; width: 92.1649%; height: 672px;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.2875%;">
+<p>Vertically Translated Up k units</p>
+<p>\(f(x)+k\)</p>
+<p>Pay close attention to what happens to the center point of the parent function in both the graph and the table.</p>
+<p>The center point of the parent function is \((0,0)\).</p>
+<ul>
+<li><span style="color: #0e68b3;">The transformed function was translated <strong>UP</strong></span>
+<ul>
+<li style="text-align: left;"><strong>Notice that the graph moved up 3 units, and the y-values in the table increased by 3 units.</strong></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.425%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkblue}{g(x)=x^3+3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkblue%257D%257Bg(x)%253Dx%255E3%252B3%257D?scale=1" alt="LaTeX: \textcolor{darkblue}{g(x)=x^3+3}" data-equation-content="\textcolor{darkblue}{g(x)=x^3+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/mjvmdxmcak?embed" width="300" height="300" loading="lazy"></iframe></p>
+<p>Take note that the center point of the parent function \((0,0)\) shifted up 3 units to \(\textcolor{darkblue}{(0,3)}\)</p>
+</td>
+<td style="width: 33.2875%;">
+<p>Table of Values</p>
+<table style="border-collapse: collapse; width: 48.6716%; height: 179px; margin-left: auto; margin-right: auto;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3333%; text-align: center;">x</td>
+<td style="width: 33.3333%; text-align: center;">f(x)</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #0e68b3;"><strong>g(x)</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">-2</td>
+<td style="width: 33.3333%; text-align: center;">-8</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #0e68b3;"><strong>-5</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">-1</td>
+<td style="width: 33.3333%; text-align: center;">-1</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #0e68b3;"><strong>2</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">0</td>
+<td style="width: 33.3333%; text-align: center;">0</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #0e68b3;"><strong>3</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">1</td>
+<td style="width: 33.3333%; text-align: center;">1</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #0e68b3;"><strong>4</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">2</td>
+<td style="width: 33.3333%; text-align: center;">8</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #0e68b3;"><strong>11</strong></span></td>
+</tr>
+</tbody>
+</table>
+<p>Note that the y-values (\(f(x)\)) had 3 added to them. When a number, k, is added to the y-values, this signifies a shift of up k units.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.2875%;">
+<p>Vertically Translated Down k units</p>
+<p>\(f(x)-k\)</p>
+<p>Pay close attention to what happens to the center point of the parent function in both the graph and the table.</p>
+<p>The center point of the parent function is \((0,0)\).</p>
+<ul>
+<li><span style="color: #c71f23;">The transformed function was translated <strong>DOWN</strong></span>
+<ul>
+<li style="text-align: left;"><span style="color: #000000;"><strong>Notice that the graph moved down 3 units, and the y-values in the table decreased by 3 units.</strong></span></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.425%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkred}{g(x)=x^3-3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkred%257D%257Bg(x)%253Dx%255E3-3%257D?scale=1" alt="LaTeX: \textcolor{darkred}{g(x)=x^3-3}" data-equation-content="\textcolor{darkred}{g(x)=x^3-3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/0b3dbz1msr?embed" width="300" height="300" loading="lazy"></iframe></p>
+<p>Take note that the center point of the parent function \((0,0)\) shifted down 3 units to \(\textcolor{darkred}{(0,-3)}\)</p>
+</td>
+<td style="width: 33.2875%;">
+<p>Table of Values</p>
+<table style="border-collapse: collapse; width: 48.6716%; height: 179px; margin-left: auto; margin-right: auto;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3333%; text-align: center;">x</td>
+<td style="width: 33.3333%; text-align: center;">f(x)</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #c71f23;"><strong>g(x)</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">-2</td>
+<td style="width: 33.3333%; text-align: center;">-8</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #c71f23;"><strong>-11</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">-1</td>
+<td style="width: 33.3333%; text-align: center;">-1</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #c71f23;"><strong>-4</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">0</td>
+<td style="width: 33.3333%; text-align: center;">0</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #c71f23;"><strong>-3</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">1</td>
+<td style="width: 33.3333%; text-align: center;">1</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #c71f23;"><strong>-2</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;">2</td>
+<td style="width: 33.3333%; text-align: center;">8</td>
+<td style="width: 33.3333%; text-align: center;"><span style="color: #c71f23;"><strong>5</strong></span></td>
+</tr>
+</tbody>
+</table>
+<p>Note that the y-values (\(f(x)\)) had 3 subtracted from them. When a number, k, is subtracted from the y-values, this signifies a shift of down k units.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br><strong><span style="color: #e59b10;">Horizontal Translations Left and Right:</span></strong></p>
+<table style="border-collapse: collapse; width: 92.1649%; height: 672px;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.2875%;">
+<p>Horizontally Translated Left k units</p>
+<p>\(f(x+k)\)</p>
+<p>Pay close attention to what happens to the center point of the parent function in both the graph and the table.</p>
+<p>The center point of the parent function is \((0,0)\).</p>
+<ul>
+<li><span style="color: #027634;">The transformed function was translated <strong>LEFT</strong></span>
+<ul>
+<li style="text-align: left;"><strong>In this function, the graph moved left 3 units. In the table, the x-values decreased by 3 units.</strong></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.425%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkgreen}{g(x)=(x+3)^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkgreen%257D%257Bg(x)%253D(x%252B3)%255E3%257D?scale=1" alt="LaTeX: \textcolor{darkgreen}{g(x)=(x+3)^3}" data-equation-content="\textcolor{darkgreen}{g(x)=(x+3)^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/l21mmpdllv?embed" width="300" height="300" loading="lazy"></iframe></p>
+<p>Take note that the center point of the parent function \((0,0)\) shifted left 3 units to \(\textcolor{darkgreen}{(-3,0)}\)</p>
+</td>
+<td style="width: 33.2875%;">
+<p>Table of Values</p>
+<table style="border-collapse: collapse; width: 48.6716%; height: 179px; margin-left: auto; margin-right: auto;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.2285%; text-align: center;">x</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #027634;">x</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">f(x)</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">-2</td>
+<td style="width: 33.2285%; text-align: center;"><span style="color: #027634;"><strong>-5</strong></span></td>
+<td style="width: 33.2285%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">-1</td>
+<td style="width: 33.2285%; text-align: center;"><span style="color: #027634;"><strong>-4</strong></span></td>
+<td style="width: 33.2285%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">0</td>
+<td style="width: 33.2285%; text-align: center;"><span style="color: #027634;"><strong>-3</strong></span></td>
+<td style="width: 33.2285%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">1</td>
+<td style="width: 33.2285%; text-align: center;"><span style="color: #027634;"><strong>-2</strong></span></td>
+<td style="width: 33.2285%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">2</td>
+<td style="width: 33.2285%; text-align: center;"><span style="color: #027634;"><strong>-1</strong></span></td>
+<td style="width: 33.2285%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p>Note that the x-values had 3 subtracted from them. When a number, k, is subtracted from the x-values, this signifies a shift of left k units.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.2875%;">
+<p>Horizontally Translated Right k units</p>
+<p>\(f(x-k)\)</p>
+<p>Pay close attention to what happens to the center point of the parent function in both the graph and the table.</p>
+<p>The center point of the parent function is \((0,0)\).</p>
+<ul>
+<li><span style="color: #e18203;">The transformed function was translated <strong>RIGHT</strong></span>
+<ul>
+<li style="text-align: left;"><strong>In this function, the graph was shifted right 3 units. In the table, the x-values increased by 3 units.</strong></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.425%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkorange}{g(x)=(x-3)^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkorange%257D%257Bg(x)%253D(x-3)%255E3%257D?scale=1" alt="LaTeX: \textcolor{darkorange}{g(x)=(x-3)^3}" data-equation-content="\textcolor{darkorange}{g(x)=(x-3)^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/t7zhhzng8g?embed" width="300" height="300" loading="lazy"></iframe></p>
+<p>Take note that the center point of the parent function \((0,0)\) shifted right 3 units to \(\textcolor{darkorange}{(3,0)}\)</p>
+</td>
+<td style="width: 33.2875%;">
+<p>Table of Values</p>
+<table style="border-collapse: collapse; width: 48.6716%; height: 179px; margin-left: auto; margin-right: auto;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.2285%; text-align: center;">x</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #e59b10;">x</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">f(x)</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">-2</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #e59b10;">1</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">-1</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #e59b10;">2</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">0</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #e59b10;">3</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">1</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #e59b10;">4</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 33.2285%; text-align: center;">2</td>
+<td style="width: 33.2285%; text-align: center;"><strong><span style="color: #e59b10;">5</span></strong></td>
+<td style="width: 33.2285%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p>Note that the x-values had 3 added to them. When a number, k, is added to the x-values, this signifies a shift of right k units.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br><span style="color: #e59b10;"><strong>&nbsp;Observing and Identifying a Stretch or Compression</strong></span></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3097%;">
+<p>Horizontally Compressed by a Factor of k</p>
+<p>\(f(k\cdot x)\) - when \(k&gt;0\)</p>
+<p>Note that the center point does not move, but the curve is compressed on the sides, pushing the sides closer to the y-axis.</p>
+<ul>
+<li><span style="color: #c71f23;"><strong>Horizontally</strong> <strong>Compressed</strong></span>
+<ul>
+<li><span style="color: #c71f23;"><strong>Since the table of values increased by a factor of 4, x was doubled, then squared.</strong></span></li>
+<li><span style="color: #c71f23;"><img class="equation_image" title="f(x)=(2x)^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253D(2x)%255E2?scale=1" alt="LaTeX: f(x)=(2x)^2" data-equation-content="f(x)=(2x)^2" data-ignore-a11y-check="" loading="lazy"> for <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy"></span></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.3097%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkred}{g(x)=(2x)^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkred%257D%257Bg(x)%253D(2x)%255E3%257D?scale=1" alt="LaTeX: \textcolor{darkred}{g(x)=(2x)^3}" data-equation-content="\textcolor{darkred}{g(x)=(2x)^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/hee2n26e5w?embed" width="300" height="300" loading="lazy"></iframe></p>
+</td>
+<td style="width: 33.3119%;">
+<p>Table of Values:</p>
+<table style="border-collapse: collapse; width: 20.4713%; height: 157px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.4099%; text-align: center;">x</td>
+<td style="width: 49.3811%; text-align: center;">f(x)</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-2</td>
+<td style="width: 49.3811%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-1</td>
+<td style="width: 49.3811%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">0</td>
+<td style="width: 49.3811%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">1</td>
+<td style="width: 49.3811%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">2</td>
+<td style="width: 49.3811%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<table style="border-collapse: collapse; width: 20.2624%; height: 174px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">x</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #c71f23;"><strong>g(x)</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #c71f23;"><strong>-64</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #c71f23;"><strong>-8</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">0</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #c71f23;"><strong>0</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #c71f23;"><strong>8</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #c71f23;"><strong>64</strong></span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3097%;">
+<p>Vertical Stretch by a Factor of k</p>
+<p>\(k\cdot f(x)\) - when \(k&gt;0\)</p>
+<p>Note that the center point does not move, but the curve is stretched from the top and bottom, pulling it closer to the y-axis.</p>
+<p>It looks similar to a Horizontal Compression. The difference is that the y-values are slightly smaller.</p>
+<ul>
+<li><span style="color: #03893d;"><strong>Vertically</strong> <strong>Stretched</strong></span>
+<ul>
+<li><span style="color: #03893d;"><strong>Since the y-values in the table increased by a factor of 2, x was squared, then doubled.</strong></span></li>
+<li><span style="color: #03893d;"><img class="equation_image" title="f(x)=2x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253D2x%255E2?scale=1" alt="LaTeX: f(x)=2x^2" data-equation-content="f(x)=2x^2" data-ignore-a11y-check="" loading="lazy"> for <img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">.</span></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.3097%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{green}{g(x)=2\cdot x^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bgreen%257D%257Bg(x)%253D2%255Ccdot%2520x%255E3%257D?scale=1" alt="LaTeX: \textcolor{green}{g(x)=2\cdot x^3}" data-equation-content="\textcolor{green}{g(x)=2\cdot x^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/npodpefalz?embed" width="300" height="300" loading="lazy"></iframe></p>
+</td>
+<td style="width: 33.3119%;">
+<p>Table of Values:</p>
+<table style="border-collapse: collapse; width: 20.4713%; height: 157px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.4099%; text-align: center;">x</td>
+<td style="width: 49.3811%; text-align: center;">f(x)</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-2</td>
+<td style="width: 49.3811%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-1</td>
+<td style="width: 49.3811%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">0</td>
+<td style="width: 49.3811%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">1</td>
+<td style="width: 49.3811%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">2</td>
+<td style="width: 49.3811%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<table style="border-collapse: collapse; width: 20.2624%; height: 174px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">x</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #03893d;"><strong>g(x)</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #03893d;"><strong>-16</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #03893d;"><strong>-2</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">0</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #03893d;"><strong>0</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #03893d;"><strong>2</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #03893d;"><strong>16</strong></span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3097%;">
+<p>Horizontally Stretched by a Factor of k</p>
+<p>\(f(k\cdot x)\) - when \(0&lt; k&lt; 1\)</p>
+<p>Note that the center point does not move, but the sides of the curve are pulled down, pulling the sides closer to the x-axis.</p>
+<p>&nbsp;</p>
+<ul>
+<li><span style="color: #0e68b3;"><strong>Horizontally Stretched</strong></span>
+<ul>
+<li><span style="color: #0e68b3;"><strong>Note that the y-values in the table are decreased by a factor of <img class="equation_image" title="\frac{1}{4}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B1%257D%257B4%257D?scale=1" alt="LaTeX: \frac{1}{4}" data-equation-content="\frac{1}{4}" data-ignore-a11y-check="" loading="lazy">. This is because x is decreased by a factor of <img class="equation_image" title="\frac{1}{2}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B1%257D%257B2%257D?scale=1" alt="LaTeX: \frac{1}{2}" data-equation-content="\frac{1}{2}" data-ignore-a11y-check="" loading="lazy">, then squared.</strong></span></li>
+<li><span style="color: #0e68b3;"><strong>This creates the function <img class="equation_image" title="f(x)=(\frac{1}{2}x)^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253D(%255Cfrac%257B1%257D%257B2%257Dx)%255E2?scale=1" alt="LaTeX: f(x)=(\frac{1}{2}x)^2" data-equation-content="f(x)=(\frac{1}{2}x)^2" data-ignore-a11y-check="" loading="lazy"> for <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy">.</strong></span></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.3097%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkblue}{g(x)=(\frac{1}{2}x)^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkblue%257D%257Bg(x)%253D(%255Cfrac%257B1%257D%257B2%257Dx)%255E3%257D?scale=1" alt="LaTeX: \textcolor{darkblue}{g(x)=(\frac{1}{2}x)^3}" data-equation-content="\textcolor{darkblue}{g(x)=(\frac{1}{2}x)^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/c31z44ucer?embed" width="300" height="300" loading="lazy"></iframe></p>
+</td>
+<td style="width: 33.3119%;">
+<p>Table of Values:</p>
+<table style="border-collapse: collapse; width: 20.4713%; height: 157px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.4099%; text-align: center;">x</td>
+<td style="width: 49.3811%; text-align: center;">f(x)</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-2</td>
+<td style="width: 49.3811%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-1</td>
+<td style="width: 49.3811%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">0</td>
+<td style="width: 49.3811%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">1</td>
+<td style="width: 49.3811%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">2</td>
+<td style="width: 49.3811%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<table style="border-collapse: collapse; width: 20.2624%; height: 174px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">x</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #0e68b3;"><strong>g(x)</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #0e68b3;"><strong>-1</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #0e68b3;"><strong>-0.125</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">0</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #0e68b3;"><strong>0</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #0e68b3;"><strong>0.125</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #0e68b3;"><strong>1</strong></span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3097%;">
+<p>Vertical Compression by a Factor of k</p>
+<p>\(k\cdot f(x)\) - when \(0&lt; k&lt; 1\)</p>
+<p>Note that the center point does not move, but the curve is pressed down on from the top, pushing it closer to the x-axis.</p>
+<p>It looks similar to a Horizontal Stretch. The difference is that the y-values are slightly larger.</p>
+<ul>
+<li><span style="color: #e59b10;"><strong>Vertically</strong> <strong>Compressed</strong></span>
+<ul>
+<li><span style="color: #e59b10;"><strong>Note that the y-values in the table are decreased by a factor of <img class="equation_image" title="\frac{1}{2}" src="https://optimadomi.instructure.com/equation_images/%255Cfrac%257B1%257D%257B2%257D?scale=1" alt="LaTeX: \frac{1}{2}" data-equation-content="\frac{1}{2}" data-ignore-a11y-check="" loading="lazy">. This creates the function <img class="equation_image" title="f(x)=\frac{1}{2}x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255Cfrac%257B1%257D%257B2%257Dx%255E2?scale=1" alt="LaTeX: f(x)=\frac{1}{2}x^2" data-equation-content="f(x)=\frac{1}{2}x^2" data-ignore-a11y-check="" loading="lazy"> for <img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">.</strong></span></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.3097%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{darkorange}{g(x)=\frac{1}{2}x^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bdarkorange%257D%257Bg(x)%253D%255Cfrac%257B1%257D%257B2%257Dx%255E3%257D?scale=1" alt="LaTeX: \textcolor{darkorange}{g(x)=\frac{1}{2}x^3}" data-equation-content="\textcolor{darkorange}{g(x)=\frac{1}{2}x^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/m8szj47ojq?embed" width="300" height="300" loading="lazy"></iframe></p>
+</td>
+<td style="width: 33.3119%;">
+<p>Table of Values:</p>
+<table style="border-collapse: collapse; width: 20.4713%; height: 157px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.4099%; text-align: center;">x</td>
+<td style="width: 49.3811%; text-align: center;">f(x)</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-2</td>
+<td style="width: 49.3811%; text-align: center;">-8</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">-1</td>
+<td style="width: 49.3811%; text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">0</td>
+<td style="width: 49.3811%; text-align: center;">0</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">1</td>
+<td style="width: 49.3811%; text-align: center;">1</td>
+</tr>
+<tr>
+<td style="width: 50.4099%; text-align: center;">2</td>
+<td style="width: 49.3811%; text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<table style="border-collapse: collapse; width: 20.2624%; height: 174px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">x</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #e59b10;"><strong>g(x)</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #e59b10;"><strong>-4</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">-1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #e59b10;"><strong>-0.5</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">0</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #e59b10;"><strong>0</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">1</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #e59b10;"><strong>0.5</strong></span></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 49.9025%; text-align: center;">2</td>
+<td style="width: 49.9025%; text-align: center;"><span style="color: #e59b10;"><strong>4</strong></span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;<br><span style="color: #e59b10;"><strong>Identifying a Reflection</strong></span></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3097%;">
+<p>Reflection over the x-axis</p>
+<p>\(-f(x)\)</p>
+<p>Note that the center point moves, but the curve is flipped over the x-axis.</p>
+<ul>
+<li><span style="color: #9242b4;"><strong>Reflected</strong> over the x-axis</span>
+<ul>
+<li><span style="color: #9242b4;">Note that in the table, the y-values have become the opposite value.</span></li>
+</ul>
+</li>
+</ul>
+</td>
+<td style="width: 33.3097%;">
+<p>Parent Function: <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Translated Function: <img class="equation_image" title="\textcolor{purple}{g(x)=-x^3}" src="https://optimadomi.instructure.com/equation_images/%255Ctextcolor%257Bpurple%257D%257Bg(x)%253D-x%255E3%257D?scale=1" alt="LaTeX: \textcolor{purple}{g(x)=-x^3}" data-equation-content="\textcolor{purple}{g(x)=-x^3}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Graph</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/7vxjt9x33f?embed" width="300" height="300" loading="lazy"></iframe></p>
+</td>
+<td style="width: 33.3119%;">
+<p>Table of Values</p>
+<table style="border-collapse: collapse; width: 48.6716%; height: 179px; margin-left: auto; margin-right: auto;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.1205%; text-align: center;">x</td>
+<td style="width: 33.1205%; text-align: center;">f(x)</td>
+<td style="width: 33.5506%; text-align: center;"><span style="color: #9242b4;"><strong>g(x)</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.1205%; text-align: center;">-2</td>
+<td style="width: 33.1205%; text-align: center;">-8</td>
+<td style="width: 33.5506%; text-align: center;"><span style="color: #9242b4;"><strong>8</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.1205%; text-align: center;">-1</td>
+<td style="width: 33.1205%; text-align: center;">-1</td>
+<td style="width: 33.5506%; text-align: center;"><span style="color: #9242b4;"><strong>1</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.1205%; text-align: center;">0</td>
+<td style="width: 33.1205%; text-align: center;">0</td>
+<td style="width: 33.5506%; text-align: center;"><span style="color: #9242b4;"><strong>0</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.1205%; text-align: center;">1</td>
+<td style="width: 33.1205%; text-align: center;">1</td>
+<td style="width: 33.5506%; text-align: center;"><span style="color: #9242b4;"><strong>-1</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.1205%; text-align: center;">2</td>
+<td style="width: 33.1205%; text-align: center;">8</td>
+<td style="width: 33.5506%; text-align: center;"><span style="color: #9242b4;"><strong>-8</strong></span></td>
+</tr>
+</tbody>
+</table>
+<p>Note that the y-values (\(f(x)\)) have become the opposite. This signifies a reflection over the x-axis.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>&nbsp;</p>
+<p><span style="color: #e18203; font-family: inherit; font-size: 18px;">Example 1</span></p>
+<p>The graph shows a <span style="color: #c71f23;">transformed function</span> of the cubic equation <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/nl4iphhbu6?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>What transformation was applied to the graph?</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Check out what happened to the center point that is at \((0,0)\) in the parent function.</p>
+<p>We notice that the point moved up 7 units.</p>
+<p>Now, check the other points to ensure they also moved up 7 units to ensure there was no stretch or compression.</p>
+<p>The point at \((1,1)\) in the parent function is now at \((1,8)\), which matches a shift of up 7 units.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> The graph or parent function is shifted up 7 units.</p>
+<p><span style="color: #e18203; font-family: inherit; font-size: 18px;"><br><br>Example 2</span></p>
+<p>The graph shows a <span style="color: #c71f23;">transformed function</span> of the cubic equation <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><iframe style="border: 1px solid #ccc;" title="embedded content" src="https://www.desmos.com/calculator/8ulymhstu8?embed" width="500" height="500" loading="lazy"></iframe></p>
+<p>Identify the transformation that was applied to the parent function.</p>
+<p>A. The function was translated up 2 units and compressed by a factor of \(3\).</p>
+<p>B. The function was translated left 2 units and stretched by a factor of \(\frac{1}{3}\).</p>
+<p>C. The function was translated right 2 units and compressed by a factor of \(\frac{1}{3}\).</p>
+<p>D. The function was translated down 2 units and stretched by a factor of \(3\).</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Check out what happened to the center point that is at \((0,0)\) in the parent function.</p>
+<p>We notice that the point moved right 2 units, signifying a horizontal translation.</p>
+<p>Now, check the other points to ensure they also moved right 2 units to ensure there was no stretch or compression.</p>
+<p>Notice that the point at \((1,1)\) in the parent function is NOT at \((3,1)\). It is lower than that, and the S-curve looks like it has been flattened somewhat.</p>
+<p>This signifies a compression.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Option C: The function was translated right 2 units and compressed by a factor of \(\frac{1}{3}\).</p>
+<p><span style="color: #e18203; font-family: inherit; font-size: 18px;"><br><br>Example 3</span></p>
+<p>The table of values represents a <span style="color: #c71f23;">transformed function</span> of the cubic equation <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<table style="border-collapse: collapse; width: 6.04027%; height: 189px;" border="1">
+<tbody>
+<tr>
+<td style="width: 50.0336%; text-align: center;"><strong>x</strong></td>
+<td style="width: 50.0336%; text-align: center;"><strong>y</strong></td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">-2</td>
+<td style="width: 50.0336%; text-align: center;">-12</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">-1</td>
+<td style="width: 50.0336%; text-align: center;">-5</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">0</td>
+<td style="width: 50.0336%; text-align: center;">-4</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">1</td>
+<td style="width: 50.0336%; text-align: center;">-3</td>
+</tr>
+<tr>
+<td style="width: 50.0336%; text-align: center;">2</td>
+<td style="width: 50.0336%; text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p>Identify the transformation that was applied to the parent function.</p>
+<p>A. The function was translated down 4 units.</p>
+<p>B. The function was translated left 4 units.</p>
+<p>C. The function was compressed by a factor of 4.</p>
+<p>D. The function was stretched by a factor of 4.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Check out what happened to the center point that is at \((0,0)\) in the parent function. Also, compare the table of values to the parent function table of values.</p>
+<p>We notice that the y-values changed. If we look at the x-y pair \((0,0)\), we notice that it is now \((0,-4)\). This means that 4 was subtracted from the y-values. This signifies a shift of down 4 units.</p>
+<p>Now, check the other points to ensure they also moved down 4 units to ensure there was no stretch or compression.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> Option A: The function was translated down 4 units.</p>
+<p>&nbsp;</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Identifying the Effects of Transformations</strong></h4>
+<p>When given the equation of the transformed function, we can describe in more detail the transformation.</p>
+<p>Using language like the graph was translated left k units, we are able to describe the effect of the transformation on the function. This detail tells what will happen to the graph of the function which can aid in creating a graph of a transformed function.</p>
+<ul>
+<li><img class="equation_image" title="f(x)+k" src="https://optimadomi.instructure.com/equation_images/f(x)%252Bk?scale=1" alt="LaTeX: f(x)+k" data-equation-content="f(x)+k" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>When <img class="equation_image" title="+k" src="https://optimadomi.instructure.com/equation_images/%252Bk?scale=1" alt="LaTeX: +k" data-equation-content="+k" data-ignore-a11y-check="" loading="lazy"> is on f(x): The function is translated up k units.</li>
+<li>When <img class="equation_image" title="-k" src="https://optimadomi.instructure.com/equation_images/-k?scale=1" alt="LaTeX: -k" data-equation-content="-k" data-ignore-a11y-check="" loading="lazy"> is on f(x): The function is translated down k units.</li>
+</ul>
+</li>
+<li><img class="equation_image" title="f(x+k)" src="https://optimadomi.instructure.com/equation_images/f(x%252Bk)?scale=1" alt="LaTeX: f(x+k)" data-equation-content="f(x+k)" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>When <img class="equation_image" title="+k" src="https://optimadomi.instructure.com/equation_images/%252Bk?scale=1" alt="LaTeX: +k" data-equation-content="+k" data-ignore-a11y-check="" loading="lazy"> is with x: The function is translated left k units.</li>
+<li>When <img class="equation_image" title="-k" src="https://optimadomi.instructure.com/equation_images/-k?scale=1" alt="LaTeX: -k" data-equation-content="-k" data-ignore-a11y-check="" loading="lazy"> is with x: The function is translated right k units.</li>
+</ul>
+</li>
+</ul>
+<p>Note that in this last one, the translation is OPPOSITE of the value of k. Positive k moves it left, and negative k moves it right.</p>
+<ul>
+<li>When <img class="equation_image" title="k\cdot f(x)" src="https://optimadomi.instructure.com/equation_images/k%255Ccdot%2520f(x)?scale=1" alt="LaTeX: k\cdot f(x)" data-equation-content="k\cdot f(x)" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>If <img class="equation_image" title="k>1" src="https://optimadomi.instructure.com/equation_images/k%253E1?scale=1" alt="LaTeX: k>1" data-equation-content="k>1" data-ignore-a11y-check="" loading="lazy">, then the function is stretched vertically by a factor of k.</li>
+<li>If <img class="equation_image" title="0< k<1" src="https://optimadomi.instructure.com/equation_images/0%253C%2520k%253C1?scale=1" alt="LaTeX: 0< k<1" data-equation-content="0< k<1" data-ignore-a11y-check="" loading="lazy">, then the function is compressed vertically by a factor of k.</li>
+</ul>
+</li>
+<li>When <img class="equation_image" title="f(k\cdot x)" src="https://optimadomi.instructure.com/equation_images/f(k%255Ccdot%2520x)?scale=1" alt="LaTeX: f(k\cdot x)" data-equation-content="f(k\cdot x)" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>If <img class="equation_image" title="k>1" src="https://optimadomi.instructure.com/equation_images/k%253E1?scale=1" alt="LaTeX: k>1" data-equation-content="k>1" data-ignore-a11y-check="" loading="lazy">, then the function is compressed horizontally by a factor of k.</li>
+<li>If <img class="equation_image" title="0< k<1" src="https://optimadomi.instructure.com/equation_images/0%253C%2520k%253C1?scale=1" alt="LaTeX: 0< k<1" data-equation-content="0< k<1" data-ignore-a11y-check="" loading="lazy">, then the function is stretched horizontally by a factor of k.</li>
+</ul>
+</li>
+<li>When <img class="equation_image" title="-f(x)" src="https://optimadomi.instructure.com/equation_images/-f(x)?scale=1" alt="LaTeX: -f(x)" data-equation-content="-f(x)" data-ignore-a11y-check="" loading="lazy">
+<ul>
+<li>The function was reflected over the x-axis.</li>
+</ul>
+</li>
+</ul>
+</div>
+<h4><span style="color: #e18203;"><br>Example 4</span></h4>
+<p>The equation <img class="equation_image" title="f(x)=-x^3+11" src="https://optimadomi.instructure.com/equation_images/f(x)%253D-x%255E3%252B11?scale=1" alt="LaTeX: f(x)=-x^3+11" data-equation-content="f(x)=-x^3+11" data-ignore-a11y-check="" loading="lazy"> represents a transformation of the parent function <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Identify the effect on the graph of the given function.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>If the function is multiplied by a negative, representing <img class="equation_image" title="-f(x)" src="https://optimadomi.instructure.com/equation_images/-f(x)?scale=1" alt="LaTeX: -f(x)" data-equation-content="-f(x)" data-ignore-a11y-check="" loading="lazy">, this will reflect the function over the x-axis.</li>
+<li>If a number is added or subtracted to the function, it will shift it up or down.</li>
+<li>So, since we see <img class="equation_image" title="f(x)=-x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253D-x%255E2?scale=1" alt="LaTeX: f(x)=-x^2" data-equation-content="f(x)=-x^2" data-ignore-a11y-check="" loading="lazy"> this will reflect the graph over the x-axis.</li>
+<li>Also, since we see that +11 is at the end of the function, meaning 11 was added to \(f(x)\).</li>
+<li>This will shift the graph up 11 units.</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> The function was reflected over the x-axis and translated up 11 units.</p>
+<h4><span style="color: #e18203;"><br><br>Example 5</span></h4>
+<p>The equation <img class="equation_image" title="f(x)=\frac{2}{3}(x-5)^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253D%255Cfrac%257B2%257D%257B3%257D(x-5)%255E3?scale=1" alt="LaTeX: f(x)=\frac{2}{3}(x-5)^3" data-equation-content="f(x)=\frac{2}{3}(x-5)^3" data-ignore-a11y-check="" loading="lazy"> represents a transformation of the parent function <img class="equation_image" title="f(x)=x^3" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E3?scale=1" alt="LaTeX: f(x)=x^3" data-equation-content="f(x)=x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Identify the effect on the graph of the given function.</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>If the function is multiplied by a factor \(k\cdot f(x)\), this will either stretch or compress the graph vertically.</li>
+<li>So, since we see a factor of \(\frac{2}{3}\) being multiplied to the function, this will compress the graph vertically since the value of k is <img class="equation_image" title="0< k<1" src="https://optimadomi.instructure.com/equation_images/0%253C%2520k%253C1?scale=1" alt="LaTeX: 0< k<1" data-equation-content="0< k<1" data-ignore-a11y-check="" loading="lazy">.</li>
+<li>If a number is added or subtracted to the x of the function, it will shift it left or right.</li>
+<li>Since we see that \(-5\) with the x inside the function, this will shift the graph right 5 units.</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> The function is compressed by a factor of \(\frac{2}{3}\) and translated right 5 units.</p>
+<h4 data-start="5497" data-end="5514"><strong><br><br>Conclusion</strong></h4>
+<p data-start="5516" data-end="5945">By learning how to identify and describe transformations of the parent function <img class="equation_image" title="f(x)=x^2" src="https://optimadomi.instructure.com/equation_images/f(x)%253Dx%255E2?scale=1" alt="LaTeX: f(x)=x^2" data-equation-content="f(x)=x^2" data-ignore-a11y-check="" loading="lazy">, you can understand how changes in an equation affect the shape and position of its graph. Whether the function is translated, stretched, compressed, or reflected, the transformation can be linked directly to its equation. This skill is essential for modeling real-world behavior and analyzing function behavior in various contexts.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How do vertical and horizontal shifts change the graphs of cubic parent functions?</p>
+<p>2. How do vertical and horizontal stretches or compressions affect the shape of the cubic graph?</p>
+<p>3. How can we determine the value of k in a transformation from a graph or table of values?</p>
+<p>4. How does the order of transformations impact the appearance of a function's graph?</p>
+<p>5. Why is it important to recognize and describe transformations when analyzing cubic functions?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.03 &middot; Identifying Transformations of Cubics</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

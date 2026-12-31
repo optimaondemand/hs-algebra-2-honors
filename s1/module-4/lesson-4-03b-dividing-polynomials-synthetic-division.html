@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.03b Dividing Polynomials - Synthetic Division</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Polynomial Equations in One Variable</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.03b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Polynomial Equations in One Variable</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.03b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Dividing Polynomials - Synthetic Division</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="0" data-end="15">Coefficient</strong>: The numerical factor multiplied by the variable(s) in a term.</p>
+<p><strong data-start="81" data-end="91">Degree</strong>: The highest exponent of the variable in a polynomial.</p>
+<p><strong data-start="149" data-end="161">Dividend</strong>: The polynomial that is being divided.</p>
+<p><strong data-start="203" data-end="214">Divisor</strong>: The polynomial or monomial that divides into the dividend.</p>
+<p><strong data-start="277" data-end="294">Long Division</strong>: A method of dividing polynomials that follows the same process as long division with numbers, breaking down each term step by step.</p>
+<p><strong data-start="430" data-end="446">Placeholders</strong>: Zero-value terms added to a polynomial to maintain alignment of powers of the variable when terms are missing.</p>
+<p><strong data-start="561" data-end="575">Polynomial</strong>: An algebraic expression made up of one or more terms with real-number coefficients and whole-number exponents.</p>
+<p><strong data-start="690" data-end="702">Quotient</strong>: The result of division; the simplified polynomial expression that results when one polynomial is divided by another.</p>
+<p><strong data-start="823" data-end="836">Remainder</strong>: The part of the dividend left over after division when the divisor does not divide evenly.</p>
+<p><strong data-start="931" data-end="948">Standard Form</strong>: A polynomial written with terms in order from highest to lowest degree.</p>
+<p><strong data-start="1024" data-end="1046">Synthetic Division</strong>: A shortcut method used to divide a polynomial by a linear binomial of the form (<img class="equation_image" title="x-c" src="https://optimadomi.instructure.com/equation_images/x-c?scale=1" alt="LaTeX: x-c" data-equation-content="x-c" data-ignore-a11y-check="" loading="lazy">), covered in the next lesson.</p>
+<p><strong data-start="1168" data-end="1176">Term</strong>: A single part of a polynomial, typically a number, variable, or product of both, separated by + or –.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will be exploring how to divide <strong data-start="450" data-end="496">cubic, quartic, and 5th-degree polynomials</strong> by a linear binomial in the form <img class="equation_image" title="x+c" src="https://optimadomi.instructure.com/equation_images/x%252Bc?scale=1" alt="LaTeX: x+c" data-equation-content="x+c" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="x-c" src="https://optimadomi.instructure.com/equation_images/x-c?scale=1" alt="LaTeX: x-c" data-equation-content="x-c" data-ignore-a11y-check="" loading="lazy"> using <strong data-start="555" data-end="577">synthetic division</strong>. Synthetic division is a shortcut method that is quicker and more efficient than long division, but it only works when the divisor is a linear binomial with a leading coefficient of 1 (like <img class="equation_image" title="x-3" src="https://optimadomi.instructure.com/equation_images/x-3?scale=1" alt="LaTeX: x-3" data-equation-content="x-3" data-ignore-a11y-check="" loading="lazy">). You’ll see how to set up synthetic division, carry out the process, and interpret both the quotient and remainder.</p>
+<div style="background-color: #e6f4ff; border-left: 5px solid #007acc; padding: 15px; margin: 10px 0; border-radius: 12px; font-family: sans-serif;">
+<h4 style="color: #007acc; margin-top: 0;"><strong>Steps for Synthetic Division</strong></h4>
+<ol style="list-style-type: decimal;">
+<li data-start="944" data-end="1055">
+<p data-start="947" data-end="988"><strong data-start="947" data-end="985">Identify the root from the divisor</strong>:</p>
+<ul data-start="992" data-end="1055">
+<li data-start="992" data-end="1021">
+<p data-start="994" data-end="1021">For <img class="equation_image" title="x-c" src="https://optimadomi.instructure.com/equation_images/x-c?scale=1" alt="LaTeX: x-c" data-equation-content="x-c" data-ignore-a11y-check="" loading="lazy">, use <img class="equation_image" title="c" src="https://optimadomi.instructure.com/equation_images/c?scale=1" alt="LaTeX: c" data-equation-content="c" data-ignore-a11y-check="" loading="lazy">.</p>
+</li>
+<li data-start="1025" data-end="1055">
+<p data-start="1027" data-end="1055">For <img class="equation_image" title="x+c" src="https://optimadomi.instructure.com/equation_images/x%252Bc?scale=1" alt="LaTeX: x+c" data-equation-content="x+c" data-ignore-a11y-check="" loading="lazy">, use <img class="equation_image" title="-c" src="https://optimadomi.instructure.com/equation_images/-c?scale=1" alt="LaTeX: -c" data-equation-content="-c" data-ignore-a11y-check="" loading="lazy">.</p>
+</li>
+</ul>
+</li>
+<li data-start="1056" data-end="1182">
+<p data-start="1059" data-end="1182"><strong data-start="1059" data-end="1085">Write the coefficients</strong> of the dividend polynomial in descending order, using zeros as placeholders for missing terms.</p>
+</li>
+<li data-start="1183" data-end="1247">
+<p data-start="1186" data-end="1247"><strong data-start="1186" data-end="1222">Bring down the first coefficient</strong> to start the quotient.</p>
+</li>
+<li data-start="1248" data-end="1409">
+<p data-start="1251" data-end="1409"><strong data-start="1251" data-end="1271">Multiply and add</strong>: Multiply the divisor root by the value you just wrote down, then add it to the next coefficient. Continue this process across the row.</p>
+</li>
+<li data-start="1410" data-end="1558">
+<p data-start="1413" data-end="1558"><strong data-start="1413" data-end="1434">Interpret results</strong>: The final row of numbers (except the last one) gives the coefficients of the quotient. The last number is the remainder.</p>
+</li>
+</ol>
+<p><strong><br>Example:</strong></p>
+<p>Divide <img class="equation_image" title="2x^3+5x^2-3x+4 \div(x+2)" src="https://optimadomi.instructure.com/equation_images/2x%255E3%252B5x%255E2-3x%252B4%2520%255Cdiv(x%252B2)?scale=1" alt="LaTeX: 2x^3+5x^2-3x+4 \div(x+2)" data-equation-content="2x^3+5x^2-3x+4 \div(x+2)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 1: Identify the root from the divisor.</p>
+<p>Divisor is <img class="equation_image" title="x+2" src="https://optimadomi.instructure.com/equation_images/x%252B2?scale=1" alt="LaTeX: x+2" data-equation-content="x+2" data-ignore-a11y-check="" loading="lazy">, the root is <img class="equation_image" title="-2" src="https://optimadomi.instructure.com/equation_images/-2?scale=1" alt="LaTeX: -2" data-equation-content="-2" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>Step 2: Write in the coefficients in descending order next to the root.</p>
+<p><img id="937454" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M04L03bIMGSynthDivSetUp.png" alt="MAT11M04L03bIMGSynthDivSetUp.png" width="187" height="92" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/937454" data-api-returntype="File" loading="lazy"></p>
+<p>Step 3: Drop down the first coefficient. Then multiply it by the root and write that number under the next coefficient.</p>
+<p><img id="937455" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M04L03bIMGSynthDivStep3.png" alt="MAT11M04L03bIMGSynthDivStep3.png" width="187" height="90" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/937455" data-api-returntype="File" loading="lazy"></p>
+<p>Step 4: Add that product to the coefficient and write it below the line. Then multiply that by the root and write under the next coefficient. Find the sum again. Continue this process until you get to the end.</p>
+<p><img id="937456" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M04L03bIMGSynthDivStep4.png" alt="MAT11M04L03bIMGSynthDivStep4.png" width="189" height="91" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/937456" data-api-returntype="File" loading="lazy"></p>
+<p>Step 5: The bottom row of numbers represents the coefficients of the quotient polynomial. The last number is the remainder. Remember to always write the remainder as a fraction. <img class="equation_image" title="quotient+\frac{remainder}{divisor}" src="https://optimadomi.instructure.com/equation_images/quotient%252B%255Cfrac%257Bremainder%257D%257Bdivisor%257D?scale=1" alt="LaTeX: quotient+\frac{remainder}{divisor}" data-equation-content="quotient+\frac{remainder}{divisor}" data-ignore-a11y-check="" loading="lazy"></p>
+<p><img id="937457" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M04L03bIMGSynthDivAnswer.png" alt="MAT11M04L03bIMGSynthDivAnswer.png" width="193" height="149" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/937457" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Answer:</strong> <img class="equation_image" title="2x^2+x-5+\frac{14}{x+2}" src="https://optimadomi.instructure.com/equation_images/2x%255E2%252Bx-5%252B%255Cfrac%257B14%257D%257Bx%252B2%257D?scale=1" alt="LaTeX: 2x^2+x-5+\frac{14}{x+2}" data-equation-content="2x^2+x-5+\frac{14}{x+2}" data-ignore-a11y-check="" loading="lazy"></p>
+</div>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Divide.</p>
+<p><img class="equation_image" title="2x^3+7x^2+4x+9\div (x+3)" src="https://optimadomi.instructure.com/equation_images/2x%255E3%252B7x%255E2%252B4x%252B9%255Cdiv%2520(x%252B3)?scale=1" alt="LaTeX: 2x^3+7x^2+4x+9\div (x+3)" data-equation-content="2x^3+7x^2+4x+9\div (x+3)" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Identify the root.</p>
+<p><img class="equation_image" title="x+3=0 \\
+x=-3 \\
+root:\; -3" src="https://optimadomi.instructure.com/equation_images/x%252B3%253D0%2520%255C%255C%250Ax%253D-3%2520%255C%255C%250Aroot%253A%255C%253B%2520-3?scale=1" alt="LaTeX: x+3=0 \\
+x=-3 \\
+root:\; -3" data-equation-content="x+3=0 \\
+x=-3 \\
+root:\; -3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Set up synthetic division with the root and coefficients. Bring down the first coefficient.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{-3|} &amp;\ 2 &amp;\ 7 &amp;\ 4 &amp;\ 9 \\
+&amp; \downarrow  \\
+\hline
+&amp;\ 2 &amp;\ \phantom{-15} &amp;\ \phantom{15} &amp;\ \textcolor{red}{\boxed{\phantom{0}}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B-3%257C%257D%2520%2526%255C%25202%2520%2526%255C%25207%2520%2526%255C%25204%2520%2526%255C%25209%2520%255C%255C%250A%2526%2520%255Cdownarrow%2520%2520%255C%255C%250A%255Chline%250A%2526%255C%25202%2520%2526%255C%2520%255Cphantom%257B-15%257D%2520%2526%255C%2520%255Cphantom%257B15%257D%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B%255Cphantom%257B0%257D%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{-3|} &amp;\ 2 &amp;\ 7 &amp;\ 4 &amp;\ 9 \\
+&amp; \downarrow  \\
+\hline
+&amp;\ 2 &amp;\ \phantom{-15} &amp;\ \phantom{15} &amp;\ \textcolor{red}{\boxed{\phantom{0}}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{-3|} &amp;\ 2 &amp;\ 7 &amp;\ 4 &amp;\ 9 \\
+&amp; \downarrow  \\
+\hline
+&amp;\ 2 &amp;\ \phantom{-15} &amp;\ \phantom{15} &amp;\ \textcolor{red}{\boxed{\phantom{0}}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply the coefficient 2 by the root and write the number under the next coefficient. Find the sum and write below the line. Continue the process to the end.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{-3|} &amp;\ 2 &amp;\ 7 &amp;\ 4 &amp;\ 9 \\
+&amp;\ \downarrow &amp;\ -6 &amp;\ -3 &amp;\ -3\\
+\hline
+&amp;\ 2 &amp;\ 1 &amp;\ 1 &amp;\ \textcolor{red}{\boxed{6}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B-3%257C%257D%2520%2526%255C%25202%2520%2526%255C%25207%2520%2526%255C%25204%2520%2526%255C%25209%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%2526%255C%2520-6%2520%2526%255C%2520-3%2520%2526%255C%2520-3%255C%255C%250A%255Chline%250A%2526%255C%25202%2520%2526%255C%25201%2520%2526%255C%25201%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B6%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{-3|} &amp;\ 2 &amp;\ 7 &amp;\ 4 &amp;\ 9 \\
+&amp;\ \downarrow &amp;\ -6 &amp;\ -3 &amp;\ -3\\
+\hline
+&amp;\ 2 &amp;\ 1 &amp;\ 1 &amp;\ \textcolor{red}{\boxed{6}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{-3|} &amp;\ 2 &amp;\ 7 &amp;\ 4 &amp;\ 9 \\
+&amp;\ \downarrow &amp;\ -6 &amp;\ -3 &amp;\ -3\\
+\hline
+&amp;\ 2 &amp;\ 1 &amp;\ 1 &amp;\ \textcolor{red}{\boxed{6}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Use the numbers on the bottom row as the coefficients of the quotient polynomial. The last number is the remainder. Remember, we do not write the one when it is a coefficient. Like <img class="equation_image" title="1x" src="https://optimadomi.instructure.com/equation_images/1x?scale=1" alt="LaTeX: 1x" data-equation-content="1x" data-ignore-a11y-check="" loading="lazy"> we write as <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="2x^2+x+1+\frac{6}{x+3}" src="https://optimadomi.instructure.com/equation_images/2x%255E2%252Bx%252B1%252B%255Cfrac%257B6%257D%257Bx%252B3%257D?scale=1" alt="LaTeX: 2x^2+x+1+\frac{6}{x+3}" data-equation-content="2x^2+x+1+\frac{6}{x+3}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><span style="color: #e59b10;"><br><br>Example 2</span></h4>
+<p>Divide.</p>
+<p><img class="equation_image" title="x^4+5x^3+6x^2+4x+4\div (x+2)" src="https://optimadomi.instructure.com/equation_images/x%255E4%252B5x%255E3%252B6x%255E2%252B4x%252B4%255Cdiv%2520(x%252B2)?scale=1" alt="LaTeX: x^4+5x^3+6x^2+4x+4\div (x+2)" data-equation-content="x^4+5x^3+6x^2+4x+4\div (x+2)" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Identify the root.</p>
+<p><img class="equation_image" title="x+2=0 \\
+x=-2 \\
+root:\; -2" src="https://optimadomi.instructure.com/equation_images/x%252B2%253D0%2520%255C%255C%250Ax%253D-2%2520%255C%255C%250Aroot%253A%255C%253B%2520-2?scale=1" alt="LaTeX: x+2=0 \\
+x=-2 \\
+root:\; -2" data-equation-content="x+2=0 \\
+x=-2 \\
+root:\; -2" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Set up synthetic division with the root and coefficients. Bring down the first coefficient.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{-2|} &amp;\ 1 &amp;\ 5 &amp;\ 6 &amp;\ 4 &amp;\ 4 \\
+&amp;\ \downarrow  \\
+\hline
+&amp;\ 1 &amp;\ \phantom{-15} &amp;\ \phantom{15} &amp;\ \phantom{15} &amp;\ \textcolor{red}{\boxed{\phantom{0}}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B-2%257C%257D%2520%2526%255C%25201%2520%2526%255C%25205%2520%2526%255C%25206%2520%2526%255C%25204%2520%2526%255C%25204%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%2520%255C%255C%250A%255Chline%250A%2526%255C%25201%2520%2526%255C%2520%255Cphantom%257B-15%257D%2520%2526%255C%2520%255Cphantom%257B15%257D%2520%2526%255C%2520%255Cphantom%257B15%257D%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B%255Cphantom%257B0%257D%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{-2|} &amp;\ 1 &amp;\ 5 &amp;\ 6 &amp;\ 4 &amp;\ 4 \\
+&amp;\ \downarrow  \\
+\hline
+&amp;\ 1 &amp;\ \phantom{-15} &amp;\ \phantom{15} &amp;\ \phantom{15} &amp;\ \textcolor{red}{\boxed{\phantom{0}}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{-2|} &amp;\ 1 &amp;\ 5 &amp;\ 6 &amp;\ 4 &amp;\ 4 \\
+&amp;\ \downarrow  \\
+\hline
+&amp;\ 1 &amp;\ \phantom{-15} &amp;\ \phantom{15} &amp;\ \phantom{15} &amp;\ \textcolor{red}{\boxed{\phantom{0}}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply the coefficient 1 by the root and write the number under the next coefficient. Find the sum and write below the line. Continue the process to the end.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{-2|} &amp;\ 1 &amp;\ 5 &amp;\ 6 &amp;\ 4 &amp;\ 4 \\
+&amp;\ \downarrow &amp;\ -2 &amp;\ -6 &amp;\ 0 &amp;\ -8\\
+\hline
+ &amp;\ 1 &amp;\ 3 &amp;\ 0 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{-4}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B-2%257C%257D%2520%2526%255C%25201%2520%2526%255C%25205%2520%2526%255C%25206%2520%2526%255C%25204%2520%2526%255C%25204%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%2526%255C%2520-2%2520%2526%255C%2520-6%2520%2526%255C%25200%2520%2526%255C%2520-8%255C%255C%250A%255Chline%250A%2520%2526%255C%25201%2520%2526%255C%25203%2520%2526%255C%25200%2520%2526%255C%25204%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B-4%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{-2|} &amp;\ 1 &amp;\ 5 &amp;\ 6 &amp;\ 4 &amp;\ 4 \\
+&amp;\ \downarrow &amp;\ -2 &amp;\ -6 &amp;\ 0 &amp;\ -8\\
+\hline
+ &amp;\ 1 &amp;\ 3 &amp;\ 0 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{-4}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{-2|} &amp;\ 1 &amp;\ 5 &amp;\ 6 &amp;\ 4 &amp;\ 4 \\
+&amp;\ \downarrow &amp;\ -2 &amp;\ -6 &amp;\ 0 &amp;\ -8\\
+\hline
+ &amp;\ 1 &amp;\ 3 &amp;\ 0 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{-4}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Use the numbers on the bottom row as the coefficients of the quotient polynomial. The last number is the remainder. Remember, we do not write the one when it is a coefficient. Like <img class="equation_image" title="1x" src="https://optimadomi.instructure.com/equation_images/1x?scale=1" alt="LaTeX: 1x" data-equation-content="1x" data-ignore-a11y-check="" loading="lazy"> we write as <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">. If a coefficient is 0, then we skip that term.</p>
+<p>The first term of the quotient is always one degree less than the original polynomial being divided.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="x^3+3x^2+4+\frac{-4}{x+2}" src="https://optimadomi.instructure.com/equation_images/x%255E3%252B3x%255E2%252B4%252B%255Cfrac%257B-4%257D%257Bx%252B2%257D?scale=1" alt="LaTeX: x^3+3x^2+4+\frac{-4}{x+2}" data-equation-content="x^3+3x^2+4+\frac{-4}{x+2}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>&nbsp;</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>How to Set up Synthetic Division with Missing Terms</strong></h4>
+<p>If the dividend polynomial is missing terms, we fill in 0's to represent these missing terms in the synthetic division.</p>
+<h4><strong>Example</strong></h4>
+<p>Divide.</p>
+<p><img class="equation_image" title="x^4-6x^2+5\div(x-3)" src="https://optimadomi.instructure.com/equation_images/x%255E4-6x%255E2%252B5%255Cdiv(x-3)?scale=1" alt="LaTeX: x^4-6x^2+5\div(x-3)" data-equation-content="x^4-6x^2+5\div(x-3)" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 1: Find the root.</p>
+<p><img class="equation_image" title="x-3=0 \\
+x=3 \\
+root=3" src="https://optimadomi.instructure.com/equation_images/x-3%253D0%2520%255C%255C%250Ax%253D3%2520%255C%255C%250Aroot%253D3?scale=1" alt="LaTeX: x-3=0 \\
+x=3 \\
+root=3" data-equation-content="x-3=0 \\
+x=3 \\
+root=3" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Set up the synthetic division using 0s as placeholders for missing terms.</p>
+<p>Notice that in the dividend polynomial, the <img class="equation_image" title="x^3" src="https://optimadomi.instructure.com/equation_images/x%255E3?scale=1" alt="LaTeX: x^3" data-equation-content="x^3" data-ignore-a11y-check="" loading="lazy"> and <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy"> terms are missing. We will put a 0 in their place when we fill in the coefficients.</p>
+<p><img id="937595" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M04L03bIMGSynthDivSetupEx2.png" alt="MAT11M04L03bIMGSynthDivSetupEx2.png" width="247" height="101" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/937595" data-api-returntype="File" loading="lazy"></p>
+<p>Step 3: Multiply and add using the root and coefficients to fill in the division.</p>
+<p><img id="937596" src="https://optimaondemand.github.io/hs-algebra-2-honors/media/MAT11M04L03bIMGSynthDivAnswerEx2.png" alt="MAT11M04L03bIMGSynthDivAnswerEx2.png" width="242" height="98" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/1377/files/937596" data-api-returntype="File" loading="lazy"></p>
+<p>Step 4: Write the answer using the numbers on the bottom row as the coefficients of the quotient polynomial and the last number as the remainder.</p>
+<p>When writing the quotient polynomial, the first term's degree is always one less than the original polynomial being divided. Since the original polynomial was <img class="equation_image" title="x^4" src="https://optimadomi.instructure.com/equation_images/x%255E4?scale=1" alt="LaTeX: x^4" data-equation-content="x^4" data-ignore-a11y-check="" loading="lazy">, the quotient polynomial will begin with <img class="equation_image" title="x^3" src="https://optimadomi.instructure.com/equation_images/x%255E3?scale=1" alt="LaTeX: x^3" data-equation-content="x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><img class="equation_image" title="x^3+3x^2+3x+9+\frac{32}{x-3}" src="https://optimadomi.instructure.com/equation_images/x%255E3%252B3x%255E2%252B3x%252B9%252B%255Cfrac%257B32%257D%257Bx-3%257D?scale=1" alt="LaTeX: x^3+3x^2+3x+9+\frac{32}{x-3}" data-equation-content="x^3+3x^2+3x+9+\frac{32}{x-3}" data-ignore-a11y-check="" loading="lazy"></p>
+</div>
+<h4><span style="color: #e59b10;">Example 3</span></h4>
+<p>Divide.</p>
+<p><img class="equation_image" title="x^4-2x^2+7\div (x-2)" src="https://optimadomi.instructure.com/equation_images/x%255E4-2x%255E2%252B7%255Cdiv%2520(x-2)?scale=1" alt="LaTeX: x^4-2x^2+7\div (x-2)" data-equation-content="x^4-2x^2+7\div (x-2)" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Identify the root.</p>
+<p><img class="equation_image" title="x-2=0 \\
+x=2 \\
+root:\; 2" src="https://optimadomi.instructure.com/equation_images/x-2%253D0%2520%255C%255C%250Ax%253D2%2520%255C%255C%250Aroot%253A%255C%253B%25202?scale=1" alt="LaTeX: x-2=0 \\
+x=2 \\
+root:\; 2" data-equation-content="x-2=0 \\
+x=2 \\
+root:\; 2" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Set up synthetic division with the root and coefficients. Bring down the first coefficient.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ -2 &amp;\ 0 &amp;\ 7 \\
+&amp;\ \downarrow \\
+\hline
+&amp;\ 1 &amp;\ \phantom{2} &amp;\ \phantom{2} &amp;\ \phantom{4} &amp;\ \textcolor{red}{\boxed{\phantom{15}}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B2%257C%257D%2520%2526%255C%25201%2520%2526%255C%25200%2520%2526%255C%2520-2%2520%2526%255C%25200%2520%2526%255C%25207%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%255C%255C%250A%255Chline%250A%2526%255C%25201%2520%2526%255C%2520%255Cphantom%257B2%257D%2520%2526%255C%2520%255Cphantom%257B2%257D%2520%2526%255C%2520%255Cphantom%257B4%257D%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B%255Cphantom%257B15%257D%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ -2 &amp;\ 0 &amp;\ 7 \\
+&amp;\ \downarrow \\
+\hline
+&amp;\ 1 &amp;\ \phantom{2} &amp;\ \phantom{2} &amp;\ \phantom{4} &amp;\ \textcolor{red}{\boxed{\phantom{15}}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ -2 &amp;\ 0 &amp;\ 7 \\
+&amp;\ \downarrow \\
+\hline
+&amp;\ 1 &amp;\ \phantom{2} &amp;\ \phantom{2} &amp;\ \phantom{4} &amp;\ \textcolor{red}{\boxed{\phantom{15}}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply the coefficient 1 by the root and write the number under the next coefficient. Find the sum and write below the line. Continue the process to the end.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ -2 &amp;\ 0 &amp;\ 7 \\
+&amp;\ \downarrow &amp;\ 2 &amp;\ 4 &amp;\ 4 &amp;\ 8\\
+\hline
+&amp;\ 1 &amp;\ 2 &amp;\ 2 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{15}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B2%257C%257D%2520%2526%255C%25201%2520%2526%255C%25200%2520%2526%255C%2520-2%2520%2526%255C%25200%2520%2526%255C%25207%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%2526%255C%25202%2520%2526%255C%25204%2520%2526%255C%25204%2520%2526%255C%25208%255C%255C%250A%255Chline%250A%2526%255C%25201%2520%2526%255C%25202%2520%2526%255C%25202%2520%2526%255C%25204%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B15%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ -2 &amp;\ 0 &amp;\ 7 \\
+&amp;\ \downarrow &amp;\ 2 &amp;\ 4 &amp;\ 4 &amp;\ 8\\
+\hline
+&amp;\ 1 &amp;\ 2 &amp;\ 2 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{15}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ -2 &amp;\ 0 &amp;\ 7 \\
+&amp;\ \downarrow &amp;\ 2 &amp;\ 4 &amp;\ 4 &amp;\ 8\\
+\hline
+&amp;\ 1 &amp;\ 2 &amp;\ 2 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{15}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Use the numbers on the bottom row as the coefficients of the quotient polynomial. The last number is the remainder. Remember, we do not write the one when it is a coefficient. Like <img class="equation_image" title="1x" src="https://optimadomi.instructure.com/equation_images/1x?scale=1" alt="LaTeX: 1x" data-equation-content="1x" data-ignore-a11y-check="" loading="lazy"> we write as <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>When writing the quotient polynomial, the first term's degree is always one less than the original polynomial being divided. Since the original polynomial was <img class="equation_image" title="x^4" src="https://optimadomi.instructure.com/equation_images/x%255E4?scale=1" alt="LaTeX: x^4" data-equation-content="x^4" data-ignore-a11y-check="" loading="lazy">, the quotient polynomial will begin with <img class="equation_image" title="x^3" src="https://optimadomi.instructure.com/equation_images/x%255E3?scale=1" alt="LaTeX: x^3" data-equation-content="x^3" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="x^3+2x^2+2x+4+\frac{15}{x-2}" src="https://optimadomi.instructure.com/equation_images/x%255E3%252B2x%255E2%252B2x%252B4%252B%255Cfrac%257B15%257D%257Bx-2%257D?scale=1" alt="LaTeX: x^3+2x^2+2x+4+\frac{15}{x-2}" data-equation-content="x^3+2x^2+2x+4+\frac{15}{x-2}" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><span style="color: #e59b10;"><br><br>Example 4</span></h4>
+<p>Divide.</p>
+<p><img class="equation_image" title="x^3-8\div (x-2)" src="https://optimadomi.instructure.com/equation_images/x%255E3-8%255Cdiv%2520(x-2)?scale=1" alt="LaTeX: x^3-8\div (x-2)" data-equation-content="x^3-8\div (x-2)" data-ignore-a11y-check="" loading="lazy"></p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<p>Step 1: Identify the root.</p>
+<p><img class="equation_image" title="x-2=0 \\
+x=2 \\
+root:\; 2" src="https://optimadomi.instructure.com/equation_images/x-2%253D0%2520%255C%255C%250Ax%253D2%2520%255C%255C%250Aroot%253A%255C%253B%25202?scale=1" alt="LaTeX: x-2=0 \\
+x=2 \\
+root:\; 2" data-equation-content="x-2=0 \\
+x=2 \\
+root:\; 2" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Step 2: Set up synthetic division with the root and coefficients. Bring down the first coefficient.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ 0 &amp;\ -8 \\
+&amp;\ \downarrow \\
+\hline
+&amp;\ 1 &amp;\  \phantom{2} &amp;\ \phantom{4} &amp;\ \textcolor{red}{\boxed{\phantom{15}}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B2%257C%257D%2520%2526%255C%25201%2520%2526%255C%25200%2520%2526%255C%25200%2520%2526%255C%2520-8%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%255C%255C%250A%255Chline%250A%2526%255C%25201%2520%2526%255C%2520%2520%255Cphantom%257B2%257D%2520%2526%255C%2520%255Cphantom%257B4%257D%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B%255Cphantom%257B15%257D%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ 0 &amp;\ -8 \\
+&amp;\ \downarrow \\
+\hline
+&amp;\ 1 &amp;\  \phantom{2} &amp;\ \phantom{4} &amp;\ \textcolor{red}{\boxed{\phantom{15}}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ 0 &amp;\ -8 \\
+&amp;\ \downarrow \\
+\hline
+&amp;\ 1 &amp;\  \phantom{2} &amp;\ \phantom{4} &amp;\ \textcolor{red}{\boxed{\phantom{15}}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Multiply the coefficient 1 by the root and write the number under the next coefficient. Find the sum and write below the line. Continue the process to the end.</p>
+<p><img class="equation_image" title="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ 0 &amp;\ -8 \\
+&amp;\ \downarrow &amp;\ 2 &amp;\ 4 &amp;\ 8\\
+\hline
+&amp;\ 1 &amp;\ 2 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{0}}
+\end{array}" src="https://optimadomi.instructure.com/equation_images/%255Cbegin%257Barray%257D%257Brrrrr%257D%250A%255Cunderline%257B2%257C%257D%2520%2526%255C%25201%2520%2526%255C%25200%2520%2526%255C%25200%2520%2526%255C%2520-8%2520%255C%255C%250A%2526%255C%2520%255Cdownarrow%2520%2526%255C%25202%2520%2526%255C%25204%2520%2526%255C%25208%255C%255C%250A%255Chline%250A%2526%255C%25201%2520%2526%255C%25202%2520%2526%255C%25204%2520%2526%255C%2520%255Ctextcolor%257Bred%257D%257B%255Cboxed%257B0%257D%257D%250A%255Cend%257Barray%257D?scale=1" alt="LaTeX: \begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ 0 &amp;\ -8 \\
+&amp;\ \downarrow &amp;\ 2 &amp;\ 4 &amp;\ 8\\
+\hline
+&amp;\ 1 &amp;\ 2 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{0}}
+\end{array}" data-equation-content="\begin{array}{rrrrr}
+\underline{2|} &amp;\ 1 &amp;\ 0 &amp;\ 0 &amp;\ -8 \\
+&amp;\ \downarrow &amp;\ 2 &amp;\ 4 &amp;\ 8\\
+\hline
+&amp;\ 1 &amp;\ 2 &amp;\ 4 &amp;\ \textcolor{red}{\boxed{0}}
+\end{array}" data-ignore-a11y-check="" loading="lazy"></p>
+<p>Use the numbers on the bottom row as the coefficients of the quotient polynomial. The last number is the remainder. Remember, we do not write the one when it is a coefficient. Like <img class="equation_image" title="1x" src="https://optimadomi.instructure.com/equation_images/1x?scale=1" alt="LaTeX: 1x" data-equation-content="1x" data-ignore-a11y-check="" loading="lazy"> we write as <img class="equation_image" title="x" src="https://optimadomi.instructure.com/equation_images/x?scale=1" alt="LaTeX: x" data-equation-content="x" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>When writing the quotient polynomial, the first term's degree is always one less than the original polynomial being divided. Since the original polynomial was <img class="equation_image" title="x^3" src="https://optimadomi.instructure.com/equation_images/x%255E3?scale=1" alt="LaTeX: x^3" data-equation-content="x^3" data-ignore-a11y-check="" loading="lazy">, the quotient polynomial will begin with <img class="equation_image" title="x^2" src="https://optimadomi.instructure.com/equation_images/x%255E2?scale=1" alt="LaTeX: x^2" data-equation-content="x^2" data-ignore-a11y-check="" loading="lazy">.</p>
+<p>When there is a remainder of 0, you do not write a remainder fraction.</p>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="x^2+2x+4" src="https://optimadomi.instructure.com/equation_images/x%255E2%252B2x%252B4?scale=1" alt="LaTeX: x^2+2x+4" data-equation-content="x^2+2x+4" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="2665" data-end="2681"><strong><br><br>Conclusion</strong></h4>
+<p data-start="2682" data-end="3127">In this lesson, you learned how to use <strong data-start="2721" data-end="2743">synthetic division</strong> to divide polynomials by linear binomials of the form <img class="equation_image" title="x+c" src="https://optimadomi.instructure.com/equation_images/x%252Bc?scale=1" alt="LaTeX: x+c" data-equation-content="x+c" data-ignore-a11y-check="" loading="lazy"> or <img class="equation_image" title="x-c" src="https://optimadomi.instructure.com/equation_images/x-c?scale=1" alt="LaTeX: x-c" data-equation-content="x-c" data-ignore-a11y-check="" loading="lazy">. You saw how to identify the root from the divisor, use placeholders for missing terms, and interpret both the quotient and remainder. This technique will be especially important as we connect division to the <strong data-start="3026" data-end="3047">Remainder Theorem</strong>, the <strong data-start="3053" data-end="3071">Factor Theorem</strong>, and solving polynomial equations by finding factors.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p data-start="838" data-end="902">1. How do you divide one polynomial by another using long division?</p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">2. When is it appropriate to use synthetic division instead of long division?</span></p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">3. What do the quotient and remainder represent in polynomial division?</span></p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">4. How can you verify your result after dividing polynomials?</span></p>
+<p data-start="838" data-end="902"><span style="font-size: 1rem;">5. How does dividing polynomials compare to dividing numbers?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.03b &middot; Dividing Polynomials - Synthetic Division</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

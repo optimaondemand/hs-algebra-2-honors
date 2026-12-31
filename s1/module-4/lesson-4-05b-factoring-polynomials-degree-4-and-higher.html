@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.05b Factoring Polynomials Degree 4 and Higher</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Polynomial Equations in One Variable</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.05b</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Polynomial Equations in One Variable</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.05b</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Factoring Polynomials Degree 4 and Higher</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong data-start="0" data-end="15">Coefficient</strong>: A numerical factor that multiplies a variable in a term of a polynomial.</p>
+<p><strong data-start="92" data-end="110">Complex Number</strong>: A number in the form<i> <img class="equation_image" title="a+bi" src="https://optimadomi.instructure.com/equation_images/a%252Bbi?scale=1" alt="LaTeX: a+bi" data-equation-content="a+bi" data-ignore-a11y-check="" loading="lazy"></i> where<i> <img class="equation_image" title="a" src="https://optimadomi.instructure.com/equation_images/a?scale=1" alt="LaTeX: a" data-equation-content="a" data-ignore-a11y-check="" loading="lazy"></i> and <img class="equation_image" title="b" src="https://optimadomi.instructure.com/equation_images/b?scale=1" alt="LaTeX: b" data-equation-content="b" data-ignore-a11y-check="" loading="lazy"> are real numbers and <img class="equation_image" title="i" src="https://optimadomi.instructure.com/equation_images/i?scale=1" alt="LaTeX: i" data-equation-content="i" data-ignore-a11y-check="" loading="lazy"> is the imaginary unit defined as <img class="equation_image" title="\sqrt{-1}" src="https://optimadomi.instructure.com/equation_images/%255Csqrt%257B-1%257D?scale=1" alt="LaTeX: \sqrt{-1}" data-equation-content="\sqrt{-1}" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="227" data-end="247">Cubic Polynomial</strong>: A polynomial expression whose highest degree term has an exponent of 3.</p>
+<p><strong data-start="323" data-end="346">Difference of Cubes</strong>: A binomial in the form <img class="equation_image" title="a^3-b^3" src="https://optimadomi.instructure.com/equation_images/a%255E3-b%255E3?scale=1" alt="LaTeX: a^3-b^3" data-equation-content="a^3-b^3" data-ignore-a11y-check="" loading="lazy"> that factors as <img class="equation_image" title="(a-b)(a^2+ab+b^2)" src="https://optimadomi.instructure.com/equation_images/(a-b)(a%255E2%252Bab%252Bb%255E2)?scale=1" alt="LaTeX: (a-b)(a^2+ab+b^2)" data-equation-content="(a-b)(a^2+ab+b^2)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="424" data-end="450">Difference of Quartics</strong>: A binomial in the form <img class="equation_image" title="a^4-b^4" src="https://optimadomi.instructure.com/equation_images/a%255E4-b%255E4?scale=1" alt="LaTeX: a^4-b^4" data-equation-content="a^4-b^4" data-ignore-a11y-check="" loading="lazy"> that factors as<i> <img class="equation_image" title="(a^2-b^2)(a^2+b^2)" src="https://optimadomi.instructure.com/equation_images/(a%255E2-b%255E2)(a%255E2%252Bb%255E2)?scale=1" alt="LaTeX: (a^2-b^2)(a^2+b^2)" data-equation-content="(a^2-b^2)(a^2+b^2)" data-ignore-a11y-check="" loading="lazy"></i> and can be factored further.</p>
+<p><strong data-start="553" data-end="577">Degree of Polynomial</strong>: The highest exponent of the variable when the polynomial is written in standard form.</p>
+<p><strong data-start="667" data-end="680">Factoring</strong>: The process of rewriting an expression as a product of simpler expressions.</p>
+<p><strong data-start="760" data-end="792">Greatest Common Factor (GCF)</strong>: The largest factor that divides all terms of a polynomial.</p>
+<p><strong data-start="855" data-end="867">Grouping</strong>: A factoring technique that rearranges and pairs terms to create common factors.</p>
+<p><strong data-start="951" data-end="965">Polynomial</strong>: An expression made of terms consisting of variables, coefficients, and exponents combined with addition, subtraction, or multiplication.</p>
+<p><strong data-start="1106" data-end="1128">Quartic Polynomial</strong>: A polynomial expression whose highest degree term has an exponent of 4.</p>
+<p><strong data-start="1204" data-end="1219">Real Number</strong>: Any number that can be located on the number line, including rational and irrational numbers.</p>
+<p><strong data-start="1317" data-end="1333">Sum of Cubes</strong>: A binomial in the form <img class="equation_image" title="a^3+b^3" src="https://optimadomi.instructure.com/equation_images/a%255E3%252Bb%255E3?scale=1" alt="LaTeX: a^3+b^3" data-equation-content="a^3+b^3" data-ignore-a11y-check="" loading="lazy"> that factors as <img class="equation_image" title="(a+b)(a^2-ab+b^2)" src="https://optimadomi.instructure.com/equation_images/(a%252Bb)(a%255E2-ab%252Bb%255E2)?scale=1" alt="LaTeX: (a+b)(a^2-ab+b^2)" data-equation-content="(a+b)(a^2-ab+b^2)" data-ignore-a11y-check="" loading="lazy">.</p>
+<p><strong data-start="1554" data-end="1567">Trinomial</strong>: A polynomial with exactly three terms.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will be exploring <strong data-start="1740" data-end="1803">factoring techniques for quartic and 5th-degree polynomials</strong>. Factoring is an essential algebraic skill that breaks down complex polynomial expressions into simpler factors. By the end of this lesson, you will be able to apply a variety of methods, including factoring out the greatest common factor (GCF), grouping, recognizing quadratic structures in quartics, and identifying special products such as differences of squares and perfect square trinomials. We will also extend these skills to 5th-degree polynomials by using grouping and GCFs to reduce them into lower-degree expressions that can then be factored further.</p>
+<div style="border: 3px solid #3C8C4C; background-color: #dff5e1; padding: 20px; border-radius: 8px;">
+<h4 style="color: #3c8c4c; margin-top: 0;"><strong>Factoring Tips and Techniques</strong></h4>
+<p>This is a helpful note for your students. You can include tips, clarifications, or extra information here.</p>
+<h4 data-start="274" data-end="314">1. <strong data-start="281" data-end="312">Always Look for a GCF First</strong></h4>
+<p data-start="315" data-end="529">Before using any other technique, check whether all the terms share a greatest common factor (number, variable, or both). Pulling out the GCF simplifies the expression and often reveals hidden factoring patterns.</p>
+<p data-start="315" data-end="529">Example: <img class="equation_image" title="6x^3+12x^2 \\
+6x^2(x+2)" src="https://optimadomi.instructure.com/equation_images/6x%255E3%252B12x%255E2%2520%255C%255C%250A6x%255E2(x%252B2)?scale=1" alt="LaTeX: 6x^3+12x^2 \\
+6x^2(x+2)" data-equation-content="6x^3+12x^2 \\
+6x^2(x+2)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="581" data-end="631"><br>2. <strong data-start="588" data-end="629">Check the Structure of the Polynomial</strong></h4>
+<p data-start="632" data-end="670">Recognize common factoring patterns:</p>
+<ul data-start="671" data-end="1008">
+<li data-start="671" data-end="767">
+<p data-start="673" data-end="767"><strong data-start="673" data-end="696">Quadratic structure</strong>: Quartics like <img class="equation_image" title="x^4-5x^2+6" src="https://optimadomi.instructure.com/equation_images/x%255E4-5x%255E2%252B6?scale=1" alt="LaTeX: x^4-5x^2+6" data-equation-content="x^4-5x^2+6" data-ignore-a11y-check="" loading="lazy"> behave and factor like quadratics.</p>
+</li>
+<li data-start="768" data-end="826">
+<p data-start="770" data-end="826"><strong data-start="770" data-end="795">Difference of squares</strong>: <img class="equation_image" title="a^2-b^2=(a+b)(a-b)" src="https://optimadomi.instructure.com/equation_images/a%255E2-b%255E2%253D(a%252Bb)(a-b)?scale=1" alt="LaTeX: a^2-b^2=(a+b)(a-b)" data-equation-content="a^2-b^2=(a+b)(a-b)" data-ignore-a11y-check="" loading="lazy"> which can also happen in quartics <img class="equation_image" title="a^4-b^4=(a^2+b^2)(a^2-b^2)" src="https://optimadomi.instructure.com/equation_images/a%255E4-b%255E4%253D(a%255E2%252Bb%255E2)(a%255E2-b%255E2)?scale=1" alt="LaTeX: a^4-b^4=(a^2+b^2)(a^2-b^2)" data-equation-content="a^4-b^4=(a^2+b^2)(a^2-b^2)" data-ignore-a11y-check="" loading="lazy">.</p>
+</li>
+<li data-start="827" data-end="892">
+<p data-start="829" data-end="892"><strong data-start="829" data-end="858">Perfect square trinomials</strong>: <img class="equation_image" title="a^2+2ab+b^2=(a+b)^2" src="https://optimadomi.instructure.com/equation_images/a%255E2%252B2ab%252Bb%255E2%253D(a%252Bb)%255E2?scale=1" alt="LaTeX: a^2+2ab+b^2=(a+b)^2" data-equation-content="a^2+2ab+b^2=(a+b)^2" data-ignore-a11y-check="" loading="lazy"> which can also be seen in quartics <img class="equation_image" title="a^4+2a^2b^2+b^4=(a^2+b^2)^2" src="https://optimadomi.instructure.com/equation_images/a%255E4%252B2a%255E2b%255E2%252Bb%255E4%253D(a%255E2%252Bb%255E2)%255E2?scale=1" alt="LaTeX: a^4+2a^2b^2+b^4=(a^2+b^2)^2" data-equation-content="a^4+2a^2b^2+b^4=(a^2+b^2)^2" data-ignore-a11y-check="" loading="lazy">.</p>
+</li>
+<li data-start="893" data-end="1008">
+<p data-start="895" data-end="928"><strong data-start="895" data-end="925">Sum or difference of cubes</strong>:</p>
+<ul data-start="671" data-end="1008">
+<li data-start="893" data-end="1008"><img class="equation_image" title="(a^3+b^3)=(a+b)(a^2-ab+b^2)" src="https://optimadomi.instructure.com/equation_images/(a%255E3%252Bb%255E3)%253D(a%252Bb)(a%255E2-ab%252Bb%255E2)?scale=1" alt="LaTeX: (a^3+b^3)=(a+b)(a^2-ab+b^2)" data-equation-content="(a^3+b^3)=(a+b)(a^2-ab+b^2)" data-ignore-a11y-check="" loading="lazy"></li>
+<li data-start="893" data-end="1008"><img class="equation_image" title="(a^3-b^3)=(a-b)(a^2+ab+b^2)" src="https://optimadomi.instructure.com/equation_images/(a%255E3-b%255E3)%253D(a-b)(a%255E2%252Bab%252Bb%255E2)?scale=1" alt="LaTeX: (a^3-b^3)=(a-b)(a^2+ab+b^2)" data-equation-content="(a^3-b^3)=(a-b)(a^2+ab+b^2)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<h4 data-start="1015" data-end="1067"><br>3. <strong data-start="1022" data-end="1065">When There Are Four Terms, Try Grouping</strong></h4>
+<p data-start="1068" data-end="1148">If a polynomial has 4 terms, see if it can be factored by grouping into pairs.</p>
+<ul data-start="1149" data-end="1379">
+<li data-start="1149" data-end="1192">
+<p data-start="1151" data-end="1192">Group the first two and last two terms.</p>
+</li>
+<li data-start="1193" data-end="1232">
+<p data-start="1195" data-end="1232">Factor out the GCF from each group.</p>
+</li>
+<li data-start="1233" data-end="1284">
+<p data-start="1235" data-end="1284">If the binomial factors match, factor them out.</p>
+</li>
+</ul>
+<p>Be careful with signs when factoring by grouping. Watch out for negative signs. Remember there should always be a + in the middle of the two parentheses.</p>
+<p>Example: <img class="equation_image" title="2x^3-6x^2-x+3" src="https://optimadomi.instructure.com/equation_images/2x%255E3-6x%255E2-x%252B3?scale=1" alt="LaTeX: 2x^3-6x^2-x+3" data-equation-content="2x^3-6x^2-x+3" data-ignore-a11y-check="" loading="lazy"> rewrite as <img class="equation_image" title="2x^3-6x^2+-x+3" src="https://optimadomi.instructure.com/equation_images/2x%255E3-6x%255E2%252B-x%252B3?scale=1" alt="LaTeX: 2x^3-6x^2+-x+3" data-equation-content="2x^3-6x^2+-x+3" data-ignore-a11y-check="" loading="lazy">. Then group off as <img class="equation_image" title="(2x^3-6x^2)+(-x+3)" src="https://optimadomi.instructure.com/equation_images/(2x%255E3-6x%255E2)%252B(-x%252B3)?scale=1" alt="LaTeX: (2x^3-6x^2)+(-x+3)" data-equation-content="(2x^3-6x^2)+(-x+3)" data-ignore-a11y-check="" loading="lazy"> so that there is a + in the middle. Remember, if the first term is negative, take out at least a -1.</p>
+<p><img class="equation_image" title="(2x^3-6x^2)+(-x+3) \implies 2x(x-3)-1(x-3) \implies (x-3)(2x-1)" src="https://optimadomi.instructure.com/equation_images/(2x%255E3-6x%255E2)%252B(-x%252B3)%2520%255Cimplies%25202x(x-3)-1(x-3)%2520%255Cimplies%2520(x-3)(2x-1)?scale=1" alt="LaTeX: (2x^3-6x^2)+(-x+3) \implies 2x(x-3)-1(x-3) \implies (x-3)(2x-1)" data-equation-content="(2x^3-6x^2)+(-x+3) \implies 2x(x-3)-1(x-3) \implies (x-3)(2x-1)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="1682" data-end="1753"><br>4. <strong data-start="1689" data-end="1751">Look for Special Arrangements in Higher-Degree Polynomials</strong></h4>
+<ul data-start="1754" data-end="1961">
+<li data-start="1754" data-end="1892">
+<p data-start="1756" data-end="1892">5th-degree and higher polynomials often factor by <strong data-start="1806" data-end="1826">taking out a GCF</strong> first, then factoring what remains (quartic, cubic, quadratic).</p>
+</li>
+<li data-start="1893" data-end="1961">
+<p data-start="1895" data-end="1961">Some can be grouped, others follow quadratic or cube structures.</p>
+</li>
+</ul>
+</div>
+<h4><strong><br>Examples of Factoring Quartics</strong></h4>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Factor.</p>
+<p>\(4x^4+8x^3-12x^2\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>First, look for a GCF. This polynomial has a \(4x^2\) in all three terms.
+<ul>
+<li>Begin by factoring out that GCF.</li>
+<li><img class="equation_image" style="font-size: 1rem;" title="4x^4+8x^3-12x^2 \\
+4x^2(x^2+2x-3)" src="https://optimadomi.instructure.com/equation_images/4x%255E4%252B8x%255E3-12x%255E2%2520%255C%255C%250A4x%255E2(x%255E2%252B2x-3)?scale=1" alt="LaTeX: 4x^4+8x^3-12x^2 \\
+4x^2(x^2+2x-3)" data-equation-content="4x^4+8x^3-12x^2 \\
+4x^2(x^2+2x-3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Next, check the quadratic that is left to see if it can be factored.
+<ul>
+<li>Are there factors of \(-3\) that will combine to make \(2\)? Yes, \(-1\cdot 3 = -3\) and \(-1+3=2\).</li>
+<li>Factor the quadratic, leaving the GCF out front.</li>
+<li><img class="equation_image" style="font-size: 1rem;" title="4x^2(x^2+2x-3) \\
+4x^2(x-1)(x+3)" src="https://optimadomi.instructure.com/equation_images/4x%255E2(x%255E2%252B2x-3)%2520%255C%255C%250A4x%255E2(x-1)(x%252B3)?scale=1" alt="LaTeX: 4x^2(x^2+2x-3) \\
+4x^2(x-1)(x+3)" data-equation-content="4x^2(x^2+2x-3) \\
+4x^2(x-1)(x+3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="4x^2(x-1)(x+3)" src="https://optimadomi.instructure.com/equation_images/4x%255E2(x-1)(x%252B3)?scale=1" alt="LaTeX: 4x^2(x-1)(x+3)" data-equation-content="4x^2(x-1)(x+3)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 2</span></h4>
+<p>Factor.</p>
+<p>\(x^4+2x^3+3x+6\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Check for a GCF first. There is no common factor among all four terms.</li>
+<li>Next, we notice there are 4 terms. We can possibly use grouping.
+<ul>
+<li><img class="equation_image" title="x^4+2x^3+3x+6 \\
+(x^4+2x^3)+(3x+6) \\
+x^3(x+2)+3(x+2) \\
+(x+2)(x^3+3)" src="https://optimadomi.instructure.com/equation_images/x%255E4%252B2x%255E3%252B3x%252B6%2520%255C%255C%250A(x%255E4%252B2x%255E3)%252B(3x%252B6)%2520%255C%255C%250Ax%255E3(x%252B2)%252B3(x%252B2)%2520%255C%255C%250A(x%252B2)(x%255E3%252B3)?scale=1" alt="LaTeX: x^4+2x^3+3x+6 \\
+(x^4+2x^3)+(3x+6) \\
+x^3(x+2)+3(x+2) \\
+(x+2)(x^3+3)" data-equation-content="x^4+2x^3+3x+6 \\
+(x^4+2x^3)+(3x+6) \\
+x^3(x+2)+3(x+2) \\
+(x+2)(x^3+3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Check the cubic that remains to see if it is a sum or difference of cubes.
+<ul>
+<li>Since 3 is not a perfect cube, it is not a sum of cubes.</li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="(x+2)(x^3+3)" src="https://optimadomi.instructure.com/equation_images/(x%252B2)(x%255E3%252B3)?scale=1" alt="LaTeX: (x+2)(x^3+3)" data-equation-content="(x+2)(x^3+3)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 3</span></h4>
+<p>Factor.</p>
+<p>\(x^4-5x^2+6\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Look for a GCF first. There is no common factor among all 3 terms.</li>
+<li>Check the structure of the quartic. We notice that it is structured like a quadratic.
+<ul>
+<li>\((x^2)^2-5(x^2)+6\)</li>
+</ul>
+</li>
+<li>Look for factors of \(6\) that will combine to make \(-5\).
+<ul>
+<li>We find that \(-2\cdot -3=6\) and \(-2+-3=-5\).</li>
+</ul>
+</li>
+<li>Factor.
+<ul>
+<li><img class="equation_image" title="x^4-5x^2+6 \\
+(x^2-2)(x^2-3)" src="https://optimadomi.instructure.com/equation_images/x%255E4-5x%255E2%252B6%2520%255C%255C%250A(x%255E2-2)(x%255E2-3)?scale=1" alt="LaTeX: x^4-5x^2+6 \\
+(x^2-2)(x^2-3)" data-equation-content="x^4-5x^2+6 \\
+(x^2-2)(x^2-3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Check the factors for the difference of squares.
+<ul>
+<li>Since 2 and 3 are not perfect squares, this is as far as it can be factored.</li>
+</ul>
+</li>
+</ul>
+<p>Answer: <img class="equation_image" title="(x^2-2)(x^2-3)" src="https://optimadomi.instructure.com/equation_images/(x%255E2-2)(x%255E2-3)?scale=1" alt="LaTeX: (x^2-2)(x^2-3)" data-equation-content="(x^2-2)(x^2-3)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 4</span></h4>
+<p>Factor.</p>
+<p>\(x^4-16\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>There is no GCF among the two terms. However, we do notice that it is in quadratic structure and both terms are perfect squares.
+<ul>
+<li>We can use difference of squares structure.</li>
+<li><img class="equation_image" title="x^4-16 \\
+(x^2+4)(x^2-4)" src="https://optimadomi.instructure.com/equation_images/x%255E4-16%2520%255C%255C%250A(x%255E2%252B4)(x%255E2-4)?scale=1" alt="LaTeX: x^4-16 \\
+(x^2+4)(x^2-4)" data-equation-content="x^4-16 \\
+(x^2+4)(x^2-4)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Next, notice that the second factor \(x^2-4\) is a difference of squares as well.
+<ul>
+<li>So, we need to factor that down as well.</li>
+<li><img class="equation_image" title="(x^2+4)(x^2-4) \\
+(x^2+4)(x+2)(x-2)" src="https://optimadomi.instructure.com/equation_images/(x%255E2%252B4)(x%255E2-4)%2520%255C%255C%250A(x%255E2%252B4)(x%252B2)(x-2)?scale=1" alt="LaTeX: (x^2+4)(x^2-4) \\
+(x^2+4)(x+2)(x-2)" data-equation-content="(x^2+4)(x^2-4) \\
+(x^2+4)(x+2)(x-2)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="(x^2+4)(x+2)(x-2)" src="https://optimadomi.instructure.com/equation_images/(x%255E2%252B4)(x%252B2)(x-2)?scale=1" alt="LaTeX: (x^2+4)(x+2)(x-2)" data-equation-content="(x^2+4)(x+2)(x-2)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><strong>Factoring 5th-Degree Polynomials</strong></h4>
+<h4><span style="color: #e59b10;">Example 1</span></h4>
+<p>Factor.</p>
+<p>\(5x^5-20x^3+15x\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>Look for a GCF.
+<ul>
+<li>We find that all three terms have 5x in common.</li>
+<li>Factor out the 5x.</li>
+<li><img class="equation_image" title="5x^5-20x^3+15x \\
+5x(x^4-4x^2+3)" src="https://optimadomi.instructure.com/equation_images/5x%255E5-20x%255E3%252B15x%2520%255C%255C%250A5x(x%255E4-4x%255E2%252B3)?scale=1" alt="LaTeX: 5x^5-20x^3+15x \\
+5x(x^4-4x^2+3)" data-equation-content="5x^5-20x^3+15x \\
+5x(x^4-4x^2+3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Check the remaining quartic for quadratic structures.
+<ul>
+<li>We notice that there are 3 terms and the first is \(x^4\), the second has \(x^2\), and the last is a constant. This is a quadratic structure.</li>
+<li>We will factor like a quadratic. What are the factors of \(3\) that will combine to make \(-4\)?</li>
+<li>We find that \(-1\cdot -3=3\) and \(-1+-3=-4\).</li>
+<li><img class="equation_image" title="5x(x^4-4x^2+3) \\
+5x(x^2-1)(x^2-3)" src="https://optimadomi.instructure.com/equation_images/5x(x%255E4-4x%255E2%252B3)%2520%255C%255C%250A5x(x%255E2-1)(x%255E2-3)?scale=1" alt="LaTeX: 5x(x^4-4x^2+3) \\
+5x(x^2-1)(x^2-3)" data-equation-content="5x(x^4-4x^2+3) \\
+5x(x^2-1)(x^2-3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Last, we want to check the two quadratic factors for difference of squares.
+<ul>
+<li>We see that \(1\) is a perfect square. So, we can factor \(x^2-1\) using difference of squares.</li>
+<li><img class="equation_image" title="5x(x+1)(x-1)(x^2-3)" src="https://optimadomi.instructure.com/equation_images/5x(x%252B1)(x-1)(x%255E2-3)?scale=1" alt="LaTeX: 5x(x+1)(x-1)(x^2-3)" data-equation-content="5x(x+1)(x-1)(x^2-3)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer</strong></span>: <img class="equation_image" title="5x(x+1)(x-1)(x^2-3)" src="https://optimadomi.instructure.com/equation_images/5x(x%252B1)(x-1)(x%255E2-3)?scale=1" alt="LaTeX: 5x(x+1)(x-1)(x^2-3)" data-equation-content="5x(x+1)(x-1)(x^2-3)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4><br><br><span style="color: #e59b10;">Example 2</span></h4>
+<p>Factor.</p>
+<p>\(x^5+2x^4+3x+6\)</p>
+<p><span style="color: #e62429;"><strong>Solution:</strong></span></p>
+<ul>
+<li>There is no GCF among all 4 terms. However, since there are 4 terms, we can try factor by grouping.
+<ul>
+<li><img class="equation_image" title="x^5+2x^4+3x+6 \\
+(x^5+2x^4)+(3x+6) \\
+x^4(x+2)+3(x+2) \\
+(x^4+3)(x+2)" src="https://optimadomi.instructure.com/equation_images/x%255E5%252B2x%255E4%252B3x%252B6%2520%255C%255C%250A(x%255E5%252B2x%255E4)%252B(3x%252B6)%2520%255C%255C%250Ax%255E4(x%252B2)%252B3(x%252B2)%2520%255C%255C%250A(x%255E4%252B3)(x%252B2)?scale=1" alt="LaTeX: x^5+2x^4+3x+6 \\
+(x^5+2x^4)+(3x+6) \\
+x^4(x+2)+3(x+2) \\
+(x^4+3)(x+2)" data-equation-content="x^5+2x^4+3x+6 \\
+(x^5+2x^4)+(3x+6) \\
+x^4(x+2)+3(x+2) \\
+(x^4+3)(x+2)" data-ignore-a11y-check="" loading="lazy"></li>
+</ul>
+</li>
+<li>Check the quartic factor for a difference of squares quadratic structure.
+<ul>
+<li>Since it is a sum and 3 is not a perfect square, this is as far as it can be factored.</li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #e62429;"><strong>Answer:</strong></span> <img class="equation_image" title="(x^4+3)(x+2)" src="https://optimadomi.instructure.com/equation_images/(x%255E4%252B3)(x%252B2)?scale=1" alt="LaTeX: (x^4+3)(x+2)" data-equation-content="(x^4+3)(x+2)" data-ignore-a11y-check="" loading="lazy"></p>
+<h4 data-start="4070" data-end="4085"><strong><br><br>Conclusion</strong></h4>
+<p data-start="4086" data-end="4742">In this lesson, we examined multiple factoring techniques for quartics and 5th-degree polynomials. We learned how to identify and factor out the greatest common factor, use grouping, recognize quadratic structures, and apply special product formulas like the difference of squares and perfect square trinomials. We also extended these techniques to 5th-degree polynomials by factoring with a GCF and grouping to reduce the polynomial into simpler components. These factoring methods form the foundation for the next step: <strong data-start="4608" data-end="4656">solving polynomial equations in one variable</strong>, where factoring allows us to set each factor equal to zero and find the solutions.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can a polynomial expression be rewritten as a product of polynomials?</p>
+<p>2. What strategies are used to factor polynomials of higher degrees?</p>
+<p>3. How do you recognize when to use special factoring formulas like the sum or difference of cubes?</p>
+<p>4. What does it mean to factor a polynomial over the real or complex number system?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; ALGEBRA 2 &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.05b &middot; Factoring Polynomials Degree 4 and Higher</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>
